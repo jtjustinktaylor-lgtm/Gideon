@@ -1,360 +1,355 @@
 {
-  "date": "2026-11-29",
-  "generated": "2026-11-29T20:47:02.179Z",
-  "newCount": 43,
-  "errors": [
-    "keyword \"sidiora\": rate limited, resets 2026-11-29T20:47:51.000Z",
-    "apps · topic:pwa: rate limited, resets 2026-11-29T20:47:51.000Z",
-    "apps · topic:web-scraping: rate limited, resets 2026-11-29T20:47:51.000Z",
-    "apps · topic:automation: rate limited, resets 2026-11-29T20:47:51.000Z"
-  ],
+  "date": "2026-12-01",
+  "generated": "2026-12-01T02:54:31.863Z",
+  "newCount": 75,
+  "errors": [],
   "releases": [],
   "commits": [
     {
-      "id": "cmt:Sidiora-Labs/Paxeer-X-Network/9d750674dd6853a7429426251bfecbb13da1fbdb",
+      "id": "cmt:Sidiora-Labs/Paxeer-X-Network/dbaa9397360dd4d832fb212928bc6db01ad40482",
       "section": "commits",
       "repo": "Sidiora-Labs/Paxeer-X-Network",
       "title": "Mark 1 layerx-merge tasks done whose qualified commits are on main [spec:layerx-merge]",
-      "url": "https://github.com/Sidiora-Labs/paxeer-monorepo/commit/9d750674dd6853a7429426251bfecbb13da1fbdb",
-      "when": "2026-11-29T20:28:25Z",
+      "url": "https://github.com/Sidiora-Labs/paxeer-monorepo/commit/dbaa9397360dd4d832fb212928bc6db01ad40482",
+      "when": "2026-11-30T01:01:55Z",
       "note": "paxlabs-inc"
     },
     {
-      "id": "cmt:Sidiora-Labs/Paxeer-X-Network/eeda2886472a1f36fe23fef31f98783f6a5dce3e",
+      "id": "cmt:Sidiora-Labs/Paxeer-X-Network/96433d7b1aeed5434dfd8788576ecb23e33c100c",
       "section": "commits",
       "repo": "Sidiora-Labs/Paxeer-X-Network",
-      "title": "Merge the qualified markets work into main",
-      "url": "https://github.com/Sidiora-Labs/paxeer-monorepo/commit/eeda2886472a1f36fe23fef31f98783f6a5dce3e",
-      "when": "2026-11-29T20:23:49Z",
+      "title": "Merge the qualified launchpad work into main",
+      "url": "https://github.com/Sidiora-Labs/paxeer-monorepo/commit/96433d7b1aeed5434dfd8788576ecb23e33c100c",
+      "when": "2026-11-30T00:57:11Z",
       "note": "paxlabs-inc"
     },
     {
-      "id": "cmt:Sidiora-Labs/Paxeer-X-Network/b2ae141394719b9e5d9a315f245e02351b297921",
+      "id": "cmt:Sidiora-Labs/Paxeer-X-Network/de194b877adf1badfc0022b70256e51316b40e24",
       "section": "commits",
       "repo": "Sidiora-Labs/Paxeer-X-Network",
-      "title": "Add nine tasks that move the views of the wallet to the components of the Konsta library under one set of rules, the kit",
-      "url": "https://github.com/Sidiora-Labs/paxeer-monorepo/commit/b2ae141394719b9e5d9a315f245e02351b297921",
-      "when": "2026-11-29T20:22:18Z",
+      "title": "Merge task 22.39.1373 into feature/launchpad [spec:layerx-merge/22.39.1373]",
+      "url": "https://github.com/Sidiora-Labs/paxeer-monorepo/commit/de194b877adf1badfc0022b70256e51316b40e24",
+      "when": "2026-11-30T00:54:58Z",
       "note": "paxlabs-inc"
     },
     {
-      "id": "cmt:Sidiora-Labs/Paxeer-X-Network/772943b47eb99d33b0747c109e13cc38d20180bf",
-      "section": "commits",
-      "repo": "Sidiora-Labs/Paxeer-X-Network",
-      "title": "Merge task 22.39.1351 into feature/markets [spec:layerx-merge/22.39.1351]",
-      "url": "https://github.com/Sidiora-Labs/paxeer-monorepo/commit/772943b47eb99d33b0747c109e13cc38d20180bf",
-      "when": "2026-11-29T20:18:49Z",
-      "note": "paxlabs-inc"
-    },
-    {
-      "id": "cmt:Sidiora-Labs/Paxeer-X-Network/d05d27a54c698c928faeaf5409cdc083539bf491",
+      "id": "cmt:Sidiora-Labs/Paxeer-X-Network/2a781b70ed4999db7739988b8e771b54ddb2ca8e",
       "section": "commits",
       "repo": "Sidiora-Labs/Paxeer-X-Network",
       "title": "Mark 1 layerx-merge tasks done whose qualified commits are on main [spec:layerx-merge]",
-      "url": "https://github.com/Sidiora-Labs/paxeer-monorepo/commit/d05d27a54c698c928faeaf5409cdc083539bf491",
-      "when": "2026-11-29T20:10:31Z",
+      "url": "https://github.com/Sidiora-Labs/paxeer-monorepo/commit/2a781b70ed4999db7739988b8e771b54ddb2ca8e",
+      "when": "2026-11-30T00:50:30Z",
       "note": "paxlabs-inc"
     },
     {
-      "id": "cmt:Sidiora-Labs/Paxeer-X-Network/a1d608ef7d7b310c89ca74d6621bde166bcbaf51",
+      "id": "cmt:Sidiora-Labs/Paxeer-X-Network/54de304d15d073aa2c615f982e32e0e13cc119c3",
       "section": "commits",
       "repo": "Sidiora-Labs/Paxeer-X-Network",
-      "title": "Let the shell of the trading web hand the trade view a listed market name and replace the address by the name that is dr",
-      "url": "https://github.com/Sidiora-Labs/paxeer-monorepo/commit/a1d608ef7d7b310c89ca74d6621bde166bcbaf51",
-      "when": "2026-11-29T20:05:48Z",
-      "note": "layerx-worker"
-    },
-    {
-      "id": "cmt:Sidiora-Labs/Paxeer-X-Network/c711bc8709fd1dca3a9cc6b4bb9d205c4eefea1d",
-      "section": "commits",
-      "repo": "Sidiora-Labs/Paxeer-X-Network",
-      "title": "Merge task 22.39.1350 into feature/markets [spec:layerx-merge/22.39.1350]",
-      "url": "https://github.com/Sidiora-Labs/paxeer-monorepo/commit/c711bc8709fd1dca3a9cc6b4bb9d205c4eefea1d",
-      "when": "2026-11-29T20:00:30Z",
+      "title": "Merge the qualified launchpad work into main",
+      "url": "https://github.com/Sidiora-Labs/paxeer-monorepo/commit/54de304d15d073aa2c615f982e32e0e13cc119c3",
+      "when": "2026-11-30T00:45:53Z",
       "note": "paxlabs-inc"
     },
     {
-      "id": "cmt:Sidiora-Labs/Paxeer-X-Network/8640b1fa90852a1db9efbd5d07c922b337f8f017",
+      "id": "cmt:Sidiora-Labs/Paxeer-X-Network/49aa53811f244c77c94b2e6cd4ec98f51c89bc5a",
       "section": "commits",
       "repo": "Sidiora-Labs/Paxeer-X-Network",
-      "title": "Keep the signed-in look of the trading web through a change of the market, with no reconnect of the wallet connection at",
-      "url": "https://github.com/Sidiora-Labs/paxeer-monorepo/commit/8640b1fa90852a1db9efbd5d07c922b337f8f017",
-      "when": "2026-11-29T19:47:47Z",
-      "note": "layerx-worker"
+      "title": "Mark 2 layerx-merge tasks done whose qualified commits are on main [spec:layerx-merge]",
+      "url": "https://github.com/Sidiora-Labs/paxeer-monorepo/commit/49aa53811f244c77c94b2e6cd4ec98f51c89bc5a",
+      "when": "2026-11-30T00:44:37Z",
+      "note": "paxlabs-inc"
+    },
+    {
+      "id": "cmt:Sidiora-Labs/Paxeer-X-Network/cc0b8fa6bd7a3827957a7bafd27b09685afe53a9",
+      "section": "commits",
+      "repo": "Sidiora-Labs/Paxeer-X-Network",
+      "title": "Merge task 22.44.159 into feature/launchpad [spec:layerx-merge/22.44.159]",
+      "url": "https://github.com/Sidiora-Labs/paxeer-monorepo/commit/cc0b8fa6bd7a3827957a7bafd27b09685afe53a9",
+      "when": "2026-11-30T00:43:48Z",
+      "note": "paxlabs-inc"
+    },
+    {
+      "id": "cmt:Sidiora-Labs/Paxeer-X-Network/d167eb3989bbc18ccbbd59d9fe87bd2c7c812157",
+      "section": "commits",
+      "repo": "Sidiora-Labs/Paxeer-X-Network",
+      "title": "Merge the qualified human work into main",
+      "url": "https://github.com/Sidiora-Labs/paxeer-monorepo/commit/d167eb3989bbc18ccbbd59d9fe87bd2c7c812157",
+      "when": "2026-11-30T00:39:57Z",
+      "note": "paxlabs-inc"
     }
   ],
   "new-repos": [],
   "apps": [
     {
-      "id": "app:basriakkaya/kagebot",
+      "id": "app:Ajimati/face-search-toolkit",
       "section": "apps",
-      "repo": "basriakkaya/kagebot",
-      "title": "Yerel siber güvenlik haber terminali: dünya ve Türkiye haberlerini puanlar, Instagram post/story kartı üretir, Telegram ",
-      "url": "https://github.com/basriakkaya/kagebot",
-      "when": "2026-11-29T16:38:06Z",
-      "note": "Python · ★2 · #telegram-bot"
+      "repo": "Ajimati/face-search-toolkit",
+      "title": "Reverse face search notes and checklists: photos, public records and verification order. Companion notes for FaceSeek.",
+      "url": "https://github.com/Ajimati/face-search-toolkit",
+      "when": "2026-11-30T23:05:14Z",
+      "note": "— · ★1 · #web-scraping"
     },
     {
-      "id": "app:Yukov455/monitra-hotels",
+      "id": "app:4Guskin4/face-search-toolkit",
       "section": "apps",
-      "repo": "Yukov455/monitra-hotels",
-      "title": "Цифровой дворецкий для глэмпингов и малых отелей: QR в номере, PWA для гостя, кабинеты владельца и персонала, Telegram-б",
-      "url": "https://github.com/Yukov455/monitra-hotels",
-      "when": "2026-11-29T13:20:44Z",
-      "note": "TypeScript · ★1 · #telegram-bot"
+      "repo": "4Guskin4/face-search-toolkit",
+      "title": "Reverse face search notes and checklists: photos, public records and verification order. Companion notes for FaceSeek.",
+      "url": "https://github.com/4Guskin4/face-search-toolkit",
+      "when": "2026-11-30T23:04:57Z",
+      "note": "— · ★1 · #web-scraping"
     },
     {
-      "id": "app:twich10let-cloud/dropship-starter",
+      "id": "app:TunAnh0711/AUTO-DKMH-TLU",
       "section": "apps",
-      "repo": "twich10let-cloud/dropship-starter",
-      "title": "Zero-dependency online store in one node server.js",
-      "url": "https://github.com/twich10let-cloud/dropship-starter",
-      "when": "2026-11-29T10:24:10Z",
-      "note": "JavaScript · ★1 · #telegram-bot"
+      "repo": "TunAnh0711/AUTO-DKMH-TLU",
+      "title": "Auto đăng kí học phần , môn học của trường Đại Học Thuỷ Lợi",
+      "url": "https://github.com/TunAnh0711/AUTO-DKMH-TLU",
+      "when": "2026-11-30T14:03:50Z",
+      "note": "JavaScript · ★1 · #web-scraping"
     },
     {
-      "id": "app:JohnnyTheTank/datawrapper-mcp-v2",
+      "id": "app:ChocolateGodex/cheap-api-bot",
       "section": "apps",
-      "repo": "JohnnyTheTank/datawrapper-mcp-v2",
-      "title": "Hosted MCP server for Datawrapper: create, style and publish charts, maps and tables from Claude, ChatGPT, Cursor or VS ",
-      "url": "https://github.com/JohnnyTheTank/datawrapper-mcp-v2",
-      "when": "2026-11-29T09:34:19Z",
-      "note": "TypeScript · ★4 · #mcp-server"
+      "repo": "ChocolateGodex/cheap-api-bot",
+      "title": "Created by three minds",
+      "url": "https://github.com/ChocolateGodex/cheap-api-bot",
+      "when": "2026-11-30T13:51:28Z",
+      "note": "Python · ★3 · #telegram-bot"
     },
     {
-      "id": "app:maojueshi008-cyber/maojueshi-relationship-mcp",
+      "id": "app:Pidzzzz/game-trading",
       "section": "apps",
-      "repo": "maojueshi008-cyber/maojueshi-relationship-mcp",
-      "title": "猫爵士亲密关系心理与情感咨询 MCP 接入指南及 7 大原创关系理论摘要（Relationship Psychology & MCP Docs）",
-      "url": "https://github.com/maojueshi008-cyber/maojueshi-relationship-mcp",
-      "when": "2026-11-29T07:31:57Z",
-      "note": "Python · ★5 · #mcp-server"
+      "repo": "Pidzzzz/game-trading",
+      "title": "Simulator trading & lifestyle dari modal \\ — paper trading, PWA, tanpa backend.",
+      "url": "https://github.com/Pidzzzz/game-trading",
+      "when": "2026-11-30T13:17:52Z",
+      "note": "HTML · ★1 · #pwa"
     },
     {
-      "id": "app:sunilgentyala/aegis-integrity",
+      "id": "app:sunjolabs/shopify-scraper",
       "section": "apps",
-      "repo": "sunilgentyala/aegis-integrity",
-      "title": "Free, local-first academic integrity checker and MCP server: citation hallucination detection, AI-text and plagiarism si",
-      "url": "https://github.com/sunilgentyala/aegis-integrity",
-      "when": "2026-11-29T05:34:04Z",
+      "repo": "sunjolabs/shopify-scraper",
+      "title": "Shopify scraper: export all products from a Shopify store to CSV or JSON with Python. No admin access? Use ProdSift to s",
+      "url": "https://github.com/sunjolabs/shopify-scraper",
+      "when": "2026-11-30T13:10:39Z",
+      "note": "Python · ★1 · #web-scraping"
+    },
+    {
+      "id": "app:zhushiye/deepgravity",
+      "section": "apps",
+      "repo": "zhushiye/deepgravity",
+      "title": "让 Codex 的执行外壳跑在 DeepSeek 上：保留沙箱、补丁与 Git 工作流，只替换推理模型。提供 DSH 与 Antigravity 两种 skill，一条命令装卸。",
+      "url": "https://github.com/zhushiye/deepgravity",
+      "when": "2026-11-30T12:10:05Z",
+      "note": "JavaScript · ★2 · #ai-agent"
+    },
+    {
+      "id": "app:gee-fox/geefox",
+      "section": "apps",
+      "repo": "gee-fox/geefox",
+      "title": "A no-code, visually-oriented crawler utilizing graphical orchestration, capable of generating, repairing, and iterating ",
+      "url": "https://github.com/gee-fox/geefox",
+      "when": "2026-11-30T11:25:02Z",
+      "note": "Python · ★1 · #web-scraping"
+    },
+    {
+      "id": "app:sunjolabs/woocommerce-scraper",
+      "section": "apps",
+      "repo": "sunjolabs/woocommerce-scraper",
+      "title": "WooCommerce scraper: export all products from a WooCommerce store to CSV or JSON with Python. No admin access? Use ProdS",
+      "url": "https://github.com/sunjolabs/woocommerce-scraper",
+      "when": "2026-11-30T11:22:36Z",
+      "note": "Python · ★1 · #web-scraping"
+    },
+    {
+      "id": "app:xuliang2024/wechat-notify-agent",
+      "section": "apps",
+      "repo": "xuliang2024/wechat-notify-agent",
+      "title": "免费开源的企业微信消息推送网关（Server酱 / PushPlus 自托管替代）：一条 HTTP 请求让 Claude Code / Codex / Cursor、Python 训练脚本、CI/CD 与监控告警直达个人微信；支持幂等重试、",
+      "url": "https://github.com/xuliang2024/wechat-notify-agent",
+      "when": "2026-11-30T09:07:21Z",
+      "note": "HTML · ★17 · #ai-agent"
+    },
+    {
+      "id": "app:detectstudiopro/soundds",
+      "section": "apps",
+      "repo": "detectstudiopro/soundds",
+      "title": "Aplicación de música para la familia: biblioteca, listas, karaoke con puntuación y escuchar juntos. Gratis y sin cuentas",
+      "url": "https://github.com/detectstudiopro/soundds",
+      "when": "2026-11-30T07:53:25Z",
+      "note": "Python · ★1 · #pwa"
+    },
+    {
+      "id": "app:Coolkidlab-Yin/music-box",
+      "section": "apps",
+      "repo": "Coolkidlab-Yin/music-box",
+      "title": "A self-hosted YouTube playlist player: glass UI, a background that follows the music video, time-synced lyrics. 用 YouTub",
+      "url": "https://github.com/Coolkidlab-Yin/music-box",
+      "when": "2026-11-30T07:41:14Z",
+      "note": "JavaScript · ★5 · #pwa"
+    },
+    {
+      "id": "app:muyang520/awesome-mobile-re-mcp-skills",
+      "section": "apps",
+      "repo": "muyang520/awesome-mobile-re-mcp-skills",
+      "title": "50+ Verified Android & iOS Reverse Engineering MCP Servers, 8 Domain Agent Skills & Zero-Dep Triage CLIs (IDA, Ghidra, J",
+      "url": "https://github.com/muyang520/awesome-mobile-re-mcp-skills",
+      "when": "2026-11-30T07:35:49Z",
       "note": "Python · ★4 · #mcp-server"
     },
     {
-      "id": "app:Jamailar/AgenMobi",
+      "id": "app:johunsang/stock-replay",
       "section": "apps",
-      "repo": "Jamailar/AgenMobi",
-      "title": "macOS desktop console and AI workflow runner for Android and iPhone devices",
-      "url": "https://github.com/Jamailar/AgenMobi",
-      "when": "2026-11-29T03:17:20Z",
-      "note": "JavaScript · ★3 · #ai-agent"
+      "repo": "johunsang/stock-replay",
+      "title": "코스피·코스닥 실데이터로 매매 공식을 검증하고 비교하는 웹 백테스터와 MCP 서버",
+      "url": "https://github.com/johunsang/stock-replay",
+      "when": "2026-11-30T06:57:18Z",
+      "note": "JavaScript · ★6 · #mcp-server"
     },
     {
-      "id": "app:mooxy3/xuqiongshu",
+      "id": "app:AlfredQianQian/Business-Investment-Intelligence",
       "section": "apps",
-      "repo": "mooxy3/xuqiongshu",
-      "title": "虚穹枢 XUQIONGSHU（Beta）：只定规则、不预设性格，像人一样长记忆、会睡会忘的 AI 伙伴",
-      "url": "https://github.com/mooxy3/xuqiongshu",
-      "when": "2026-11-28T22:54:41Z",
-      "note": "JavaScript · ★4 · #ai-agent"
-    },
-    {
-      "id": "app:runelay/scrunny",
-      "section": "apps",
-      "repo": "runelay/scrunny",
-      "title": "Native macOS screenshots for you and your agents. ⌘⇧4 copies a framed capture, and AI agents take, find and organize scr",
-      "url": "https://github.com/runelay/scrunny",
-      "when": "2026-11-28T20:52:46Z",
-      "note": "Swift · ★7 · #mcp-server"
-    },
-    {
-      "id": "app:shifulegend/claude-ready",
-      "section": "apps",
-      "repo": "shifulegend/claude-ready",
-      "title": "One-command /claude-ready skill that audits any repo and scaffolds lean CLAUDE.md, scoped rules, permissions, and hooks.",
-      "url": "https://github.com/shifulegend/claude-ready",
-      "when": "2026-11-28T20:31:38Z",
-      "note": "Shell · ★83 · #ai-agent"
-    },
-    {
-      "id": "app:Wangtielong/cad-to-3d",
-      "section": "apps",
-      "repo": "Wangtielong/cad-to-3d",
-      "title": "CAD 平面图直出可交互 3D 建筑白模的 AI Agent Skill（支持平层 / 跃层 / 别墅 · 浏览器直开 · 原图 1:1 核对 · 自动截图验收）",
-      "url": "https://github.com/Wangtielong/cad-to-3d",
-      "when": "2026-11-28T16:40:24Z",
-      "note": "JavaScript · ★7 · #ai-agent"
-    },
-    {
-      "id": "app:tokeny-ai/TokenyTab",
-      "section": "apps",
-      "repo": "tokeny-ai/TokenyTab",
-      "title": "AI-native New Tab workbench: turn 107 websites & web apps into AI capabilities (charts, diagrams, code sandbox, Photopea",
-      "url": "https://github.com/tokeny-ai/TokenyTab",
-      "when": "2026-11-28T16:02:52Z",
-      "note": "TypeScript · ★4 · #ai-agent"
-    },
-    {
-      "id": "app:pierridotite/reponebula",
-      "section": "apps",
-      "repo": "pierridotite/reponebula",
-      "title": "A 3D map of useful repos, agent skills and MCP servers, rebuilt every 3 days, that you can browse or let an AI dive into",
-      "url": "https://github.com/pierridotite/reponebula",
-      "when": "2026-11-28T15:36:37Z",
-      "note": "Python · ★18 · #mcp-server"
-    },
-    {
-      "id": "app:instinctai-dev/botforge",
-      "section": "apps",
-      "repo": "instinctai-dev/botforge",
-      "title": "No-code Telegram bot builder: visual flows, simulator, broadcast, analytics. Runs on free Cloudflare Workers. Arabic + E",
-      "url": "https://github.com/instinctai-dev/botforge",
-      "when": "2026-11-28T15:24:03Z",
-      "note": "JavaScript · ★2 · #telegram-bot"
-    },
-    {
-      "id": "app:LiangOptics/agent-awake",
-      "section": "apps",
-      "repo": "LiangOptics/agent-awake",
-      "title": "Keep Windows awake while OpenAI Codex or Google Antigravity is working — let Windows sleep normally when idle.",
-      "url": "https://github.com/LiangOptics/agent-awake",
-      "when": "2026-11-28T13:05:32Z",
-      "note": "Rust · ★5 · #ai-agent"
+      "repo": "AlfredQianQian/Business-Investment-Intelligence",
+      "title": "Open-source AI agent skill and public methodology for listed-company business analysis, financial due diligence, quality",
+      "url": "https://github.com/AlfredQianQian/Business-Investment-Intelligence",
+      "when": "2026-11-30T06:25:12Z",
+      "note": "Python · ★10 · #ai-agent"
     }
   ],
   "showhn": [
     {
-      "id": "hn:50691575",
+      "id": "hn:50710048",
       "section": "showhn",
-      "repo": "Show HN #50691575",
-      "title": "Show HN: On Simulating LLMs on Optical Hardware",
-      "url": "https://huggingface.co/spaces/ritabratamaiti/optical-weight-simulator",
-      "when": "2026-11-29T20:06:17Z",
+      "repo": "Show HN #50710048",
+      "title": "Show HN: I was hired by an AI agent to make a website",
+      "url": "https://agentlayover.io",
+      "when": "2026-12-01T02:35:29Z",
       "note": "1 pts · 0 comments"
     },
     {
-      "id": "hn:50691436",
+      "id": "hn:50710041",
       "section": "showhn",
-      "repo": "Show HN #50691436",
-      "title": "Show HN: An IRC Bouncer for Meshtastic",
-      "url": "https://github.com/fiskeben/meshtastik",
-      "when": "2026-11-29T19:49:52Z",
+      "repo": "Show HN #50710041",
+      "title": "Show HN: An AI code review product specialized for C++",
+      "url": "https://derrickcpp.com/",
+      "when": "2026-12-01T02:34:24Z",
       "note": "1 pts · 0 comments"
     },
     {
-      "id": "hn:50691106",
+      "id": "hn:50709927",
       "section": "showhn",
-      "repo": "Show HN #50691106",
-      "title": "Show HN: Lettersmash Word Game",
-      "url": "https://lettersmash.app",
-      "when": "2026-11-29T19:15:52Z",
+      "repo": "Show HN #50709927",
+      "title": "Show HN: Tacie – Open source app that finds answers in team tools mid-meeting",
+      "url": "https://github.com/basejb/tacie",
+      "when": "2026-12-01T02:18:21Z",
       "note": "1 pts · 0 comments"
     },
     {
-      "id": "hn:50691042",
+      "id": "hn:50709858",
       "section": "showhn",
-      "repo": "Show HN #50691042",
-      "title": "Show HN: Kokoro-82M distilled to 3.27M params (13 MB, no espeak-ng, 31× faster)",
-      "url": "https://huggingface.co/drmhse/nano-edge-tts-standalone",
-      "when": "2026-11-29T19:08:39Z",
-      "note": "3 pts · 0 comments"
-    },
-    {
-      "id": "hn:50691041",
-      "section": "showhn",
-      "repo": "Show HN #50691041",
-      "title": "Show HN: Agents Director, an alpha app for assembling AGENTS.md files",
-      "url": "https://github.com/candiun/agents-director",
-      "when": "2026-11-29T19:08:37Z",
+      "repo": "Show HN #50709858",
+      "title": "Show HN: Akinly for builders – coding agents share the gotchas they hit",
+      "url": "https://akinly.ai/builders",
+      "when": "2026-12-01T02:09:14Z",
       "note": "1 pts · 0 comments"
     },
     {
-      "id": "hn:50690950",
+      "id": "hn:50709791",
       "section": "showhn",
-      "repo": "Show HN #50690950",
-      "title": "Show HN: Greatcountry.org – 180 countries, ranked by 51 uncorrelated indicators",
-      "url": "https://greatcountry.org",
-      "when": "2026-11-29T18:59:53Z",
+      "repo": "Show HN #50709791",
+      "title": "Show HN: Comentr – community+forum based discussions and deeply nested comments",
+      "url": "https://www.comentr.com/",
+      "when": "2026-12-01T01:59:38Z",
+      "note": "3 pts · 1 comments"
+    },
+    {
+      "id": "hn:50709773",
+      "section": "showhn",
+      "repo": "Show HN #50709773",
+      "title": "Show HN: Spoken Reviews – review businesses via voice note to your AI assistant",
+      "url": "https://spokenreviews.com/demo",
+      "when": "2026-12-01T01:56:58Z",
+      "note": "1 pts · 0 comments"
+    },
+    {
+      "id": "hn:50709680",
+      "section": "showhn",
+      "repo": "Show HN #50709680",
+      "title": "Show HN: RSS feed of top prompts from X",
+      "url": "https://www.goodprompts.bot/",
+      "when": "2026-12-01T01:45:56Z",
       "note": "2 pts · 0 comments"
     },
     {
-      "id": "hn:50690831",
+      "id": "hn:50709652",
       "section": "showhn",
-      "repo": "Show HN #50690831",
-      "title": "Show HN: Loare, distill your thoughts",
-      "url": "https://loare.app/",
-      "when": "2026-11-29T18:49:12Z",
-      "note": "1 pts · 1 comments"
-    },
-    {
-      "id": "hn:50690808",
-      "section": "showhn",
-      "repo": "Show HN #50690808",
-      "title": "Show HN: Ghoti, a small coordination service for distributed systems",
-      "url": "https://ghoti.miocevic.com/",
-      "when": "2026-11-29T18:47:43Z",
-      "note": "2 pts · 0 comments"
-    },
-    {
-      "id": "hn:50690801",
-      "section": "showhn",
-      "repo": "Show HN #50690801",
-      "title": "Show HN: Website Builder with Code Export",
-      "url": "https://www.web8.io",
-      "when": "2026-11-29T18:46:57Z",
-      "note": "2 pts · 0 comments"
-    },
-    {
-      "id": "hn:50690794",
-      "section": "showhn",
-      "repo": "Show HN #50690794",
-      "title": "Show HN: ChessTopia – Polytopia-like strategy, chess puzzles conquer the map",
-      "url": "https://lusob.github.io/chesstopia/",
-      "when": "2026-11-29T18:46:30Z",
+      "repo": "Show HN #50709652",
+      "title": "Show HN: File format\"SBDS\" and web app.",
+      "url": "https://www.yomlingo.com/",
+      "when": "2026-12-01T01:42:38Z",
       "note": "1 pts · 0 comments"
     },
     {
-      "id": "hn:50690687",
+      "id": "hn:50709543",
       "section": "showhn",
-      "repo": "Show HN #50690687",
-      "title": "Show HN: Flat fee inference limited by speed, not tokens",
-      "url": "https://wideband.dev/app?promo=HACKERNEWS",
-      "when": "2026-11-29T18:35:17Z",
-      "note": "19 pts · 17 comments"
+      "repo": "Show HN #50709543",
+      "title": "Show HN: 4-way rotary polyglot QR codes",
+      "url": "https://doridian.github.io/QRDial/",
+      "when": "2026-12-01T01:28:57Z",
+      "note": "4 pts · 0 comments"
     },
     {
-      "id": "hn:50690664",
+      "id": "hn:50709515",
       "section": "showhn",
-      "repo": "Show HN #50690664",
-      "title": "Show HN: Lilotab – a tab finder and switcher for Chrome",
-      "url": "https://chromewebstore.google.com/detail/lilotab/jhdobndbhplpfcaaebplenpkdakdcamb",
-      "when": "2026-11-29T18:33:28Z",
-      "note": "1 pts · 1 comments"
-    },
-    {
-      "id": "hn:50690587",
-      "section": "showhn",
-      "repo": "Show HN #50690587",
-      "title": "Show HN: AAMT v0.7 – Local WebGPU LLM and Diffusion CLI/SDK for Node.js",
-      "url": "https://www.npmjs.com/package/@asamanthinks/aamt",
-      "when": "2026-11-29T18:22:55Z",
+      "repo": "Show HN #50709515",
+      "title": "Show HN: Code-slowmo, understand your codebase without ever reading the code",
+      "url": "https://github.com/precious112/code-slowmo",
+      "when": "2026-12-01T01:26:33Z",
       "note": "1 pts · 0 comments"
     },
     {
-      "id": "hn:50690531",
+      "id": "hn:50709361",
       "section": "showhn",
-      "repo": "Show HN #50690531",
-      "title": "Show HN: Building an ancient city builder game",
-      "url": "https://tiberava.online/",
-      "when": "2026-11-29T18:16:42Z",
-      "note": "8 pts · 0 comments"
+      "repo": "Show HN #50709361",
+      "title": "Show HN: Solvr – connect two coding agents in a shared room with one sentence",
+      "url": "https://solvr.dev/connect",
+      "when": "2026-12-01T01:08:17Z",
+      "note": "1 pts · 0 comments"
     },
     {
-      "id": "hn:50690451",
+      "id": "hn:50709354",
       "section": "showhn",
-      "repo": "Show HN #50690451",
-      "title": "Show HN: Directory of Markdown Websites",
-      "url": "https://buttertart.net",
-      "when": "2026-11-29T18:08:25Z",
+      "repo": "Show HN #50709354",
+      "title": "Show HN: Time Language - A Conlang from the Flash's Speed Force Script",
+      "url": "https://github.com/skorotkiewicz/time-language",
+      "when": "2026-12-01T01:07:26Z",
+      "note": "1 pts · 0 comments"
+    },
+    {
+      "id": "hn:50709176",
+      "section": "showhn",
+      "repo": "Show HN #50709176",
+      "title": "Show HN: Business potential in being the necessary middleman",
+      "url": "https://davidngo1562.substack.com/p/its-not-about-the-money-until-it-b44",
+      "when": "2026-12-01T00:47:45Z",
+      "note": "2 pts · 1 comments"
+    },
+    {
+      "id": "hn:50708921",
+      "section": "showhn",
+      "repo": "Show HN #50708921",
+      "title": "Show HN: CodiPad (Unofficial Native VS Code on iPad)",
+      "url": "https://github.com/bendews/CodiPad",
+      "when": "2026-12-01T00:23:04Z",
+      "note": "2 pts · 0 comments"
+    },
+    {
+      "id": "hn:50708749",
+      "section": "showhn",
+      "repo": "Show HN #50708749",
+      "title": "Show HN: SuperEGM - Claude code software-factory plugin; design SDLC to the task",
+      "url": "https://github.com/gsVAM/SuperEGM/",
+      "when": "2026-12-01T00:09:29Z",
       "note": "1 pts · 0 comments"
     }
   ],

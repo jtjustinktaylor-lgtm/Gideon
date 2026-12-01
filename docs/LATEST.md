@@ -1,6 +1,6 @@
-# GitHub Radar — 2026-11-29
+# GitHub Radar — 2026-12-01
 
-_43 new item(s) since last run · generated 2026-11-29T20:47:02.179Z_
+_75 new item(s) since last run · generated 2026-12-01T02:54:31.863Z_
 
 ## 🚀 Releases
 
@@ -8,14 +8,14 @@ _Nothing new._
 
 ## 🔨 Fresh commits
 
-- **[Mark 1 layerx-merge tasks done whose qualified commits are on main [spec:layerx-merge]](https://github.com/Sidiora-Labs/paxeer-monorepo/commit/9d750674dd6853a7429426251bfecbb13da1fbdb)** `Sidiora-Labs/Paxeer-X-Network` — paxlabs-inc · 2026-11-29
-- **[Merge the qualified markets work into main](https://github.com/Sidiora-Labs/paxeer-monorepo/commit/eeda2886472a1f36fe23fef31f98783f6a5dce3e)** `Sidiora-Labs/Paxeer-X-Network` — paxlabs-inc · 2026-11-29
-- **[Add nine tasks that move the views of the wallet to the components of the Konsta library under one set of rules, the kit](https://github.com/Sidiora-Labs/paxeer-monorepo/commit/b2ae141394719b9e5d9a315f245e02351b297921)** `Sidiora-Labs/Paxeer-X-Network` — paxlabs-inc · 2026-11-29
-- **[Merge task 22.39.1351 into feature/markets [spec:layerx-merge/22.39.1351]](https://github.com/Sidiora-Labs/paxeer-monorepo/commit/772943b47eb99d33b0747c109e13cc38d20180bf)** `Sidiora-Labs/Paxeer-X-Network` — paxlabs-inc · 2026-11-29
-- **[Mark 1 layerx-merge tasks done whose qualified commits are on main [spec:layerx-merge]](https://github.com/Sidiora-Labs/paxeer-monorepo/commit/d05d27a54c698c928faeaf5409cdc083539bf491)** `Sidiora-Labs/Paxeer-X-Network` — paxlabs-inc · 2026-11-29
-- **[Let the shell of the trading web hand the trade view a listed market name and replace the address by the name that is dr](https://github.com/Sidiora-Labs/paxeer-monorepo/commit/a1d608ef7d7b310c89ca74d6621bde166bcbaf51)** `Sidiora-Labs/Paxeer-X-Network` — layerx-worker · 2026-11-29
-- **[Merge task 22.39.1350 into feature/markets [spec:layerx-merge/22.39.1350]](https://github.com/Sidiora-Labs/paxeer-monorepo/commit/c711bc8709fd1dca3a9cc6b4bb9d205c4eefea1d)** `Sidiora-Labs/Paxeer-X-Network` — paxlabs-inc · 2026-11-29
-- **[Keep the signed-in look of the trading web through a change of the market, with no reconnect of the wallet connection at](https://github.com/Sidiora-Labs/paxeer-monorepo/commit/8640b1fa90852a1db9efbd5d07c922b337f8f017)** `Sidiora-Labs/Paxeer-X-Network` — layerx-worker · 2026-11-29
+- **[Mark 1 layerx-merge tasks done whose qualified commits are on main [spec:layerx-merge]](https://github.com/Sidiora-Labs/paxeer-monorepo/commit/dbaa9397360dd4d832fb212928bc6db01ad40482)** `Sidiora-Labs/Paxeer-X-Network` — paxlabs-inc · 2026-11-30
+- **[Merge the qualified launchpad work into main](https://github.com/Sidiora-Labs/paxeer-monorepo/commit/96433d7b1aeed5434dfd8788576ecb23e33c100c)** `Sidiora-Labs/Paxeer-X-Network` — paxlabs-inc · 2026-11-30
+- **[Merge task 22.39.1373 into feature/launchpad [spec:layerx-merge/22.39.1373]](https://github.com/Sidiora-Labs/paxeer-monorepo/commit/de194b877adf1badfc0022b70256e51316b40e24)** `Sidiora-Labs/Paxeer-X-Network` — paxlabs-inc · 2026-11-30
+- **[Mark 1 layerx-merge tasks done whose qualified commits are on main [spec:layerx-merge]](https://github.com/Sidiora-Labs/paxeer-monorepo/commit/2a781b70ed4999db7739988b8e771b54ddb2ca8e)** `Sidiora-Labs/Paxeer-X-Network` — paxlabs-inc · 2026-11-30
+- **[Merge the qualified launchpad work into main](https://github.com/Sidiora-Labs/paxeer-monorepo/commit/54de304d15d073aa2c615f982e32e0e13cc119c3)** `Sidiora-Labs/Paxeer-X-Network` — paxlabs-inc · 2026-11-30
+- **[Mark 2 layerx-merge tasks done whose qualified commits are on main [spec:layerx-merge]](https://github.com/Sidiora-Labs/paxeer-monorepo/commit/49aa53811f244c77c94b2e6cd4ec98f51c89bc5a)** `Sidiora-Labs/Paxeer-X-Network` — paxlabs-inc · 2026-11-30
+- **[Merge task 22.44.159 into feature/launchpad [spec:layerx-merge/22.44.159]](https://github.com/Sidiora-Labs/paxeer-monorepo/commit/cc0b8fa6bd7a3827957a7bafd27b09685afe53a9)** `Sidiora-Labs/Paxeer-X-Network` — paxlabs-inc · 2026-11-30
+- **[Merge the qualified human work into main](https://github.com/Sidiora-Labs/paxeer-monorepo/commit/d167eb3989bbc18ccbbd59d9fe87bd2c7c812157)** `Sidiora-Labs/Paxeer-X-Network` — paxlabs-inc · 2026-11-30
 
 ## 🆕 New repos on the radar
 
@@ -23,50 +23,43 @@ _Nothing new._
 
 ## 🧰 Fresh apps & tools
 
-- **[Yerel siber güvenlik haber terminali: dünya ve Türkiye haberlerini puanlar, Instagram post/story kartı üretir, Telegram ](https://github.com/basriakkaya/kagebot)** `basriakkaya/kagebot` — Python · ★2 · #telegram-bot · 2026-11-29
-- **[Цифровой дворецкий для глэмпингов и малых отелей: QR в номере, PWA для гостя, кабинеты владельца и персонала, Telegram-б](https://github.com/Yukov455/monitra-hotels)** `Yukov455/monitra-hotels` — TypeScript · ★1 · #telegram-bot · 2026-11-29
-- **[Zero-dependency online store in one node server.js](https://github.com/twich10let-cloud/dropship-starter)** `twich10let-cloud/dropship-starter` — JavaScript · ★1 · #telegram-bot · 2026-11-29
-- **[Hosted MCP server for Datawrapper: create, style and publish charts, maps and tables from Claude, ChatGPT, Cursor or VS ](https://github.com/JohnnyTheTank/datawrapper-mcp-v2)** `JohnnyTheTank/datawrapper-mcp-v2` — TypeScript · ★4 · #mcp-server · 2026-11-29
-- **[猫爵士亲密关系心理与情感咨询 MCP 接入指南及 7 大原创关系理论摘要（Relationship Psychology & MCP Docs）](https://github.com/maojueshi008-cyber/maojueshi-relationship-mcp)** `maojueshi008-cyber/maojueshi-relationship-mcp` — Python · ★5 · #mcp-server · 2026-11-29
-- **[Free, local-first academic integrity checker and MCP server: citation hallucination detection, AI-text and plagiarism si](https://github.com/sunilgentyala/aegis-integrity)** `sunilgentyala/aegis-integrity` — Python · ★4 · #mcp-server · 2026-11-29
-- **[macOS desktop console and AI workflow runner for Android and iPhone devices](https://github.com/Jamailar/AgenMobi)** `Jamailar/AgenMobi` — JavaScript · ★3 · #ai-agent · 2026-11-29
-- **[虚穹枢 XUQIONGSHU（Beta）：只定规则、不预设性格，像人一样长记忆、会睡会忘的 AI 伙伴](https://github.com/mooxy3/xuqiongshu)** `mooxy3/xuqiongshu` — JavaScript · ★4 · #ai-agent · 2026-11-28
-- **[Native macOS screenshots for you and your agents. ⌘⇧4 copies a framed capture, and AI agents take, find and organize scr](https://github.com/runelay/scrunny)** `runelay/scrunny` — Swift · ★7 · #mcp-server · 2026-11-28
-- **[One-command /claude-ready skill that audits any repo and scaffolds lean CLAUDE.md, scoped rules, permissions, and hooks.](https://github.com/shifulegend/claude-ready)** `shifulegend/claude-ready` — Shell · ★83 · #ai-agent · 2026-11-28
-- **[CAD 平面图直出可交互 3D 建筑白模的 AI Agent Skill（支持平层 / 跃层 / 别墅 · 浏览器直开 · 原图 1:1 核对 · 自动截图验收）](https://github.com/Wangtielong/cad-to-3d)** `Wangtielong/cad-to-3d` — JavaScript · ★7 · #ai-agent · 2026-11-28
-- **[AI-native New Tab workbench: turn 107 websites & web apps into AI capabilities (charts, diagrams, code sandbox, Photopea](https://github.com/tokeny-ai/TokenyTab)** `tokeny-ai/TokenyTab` — TypeScript · ★4 · #ai-agent · 2026-11-28
-- **[A 3D map of useful repos, agent skills and MCP servers, rebuilt every 3 days, that you can browse or let an AI dive into](https://github.com/pierridotite/reponebula)** `pierridotite/reponebula` — Python · ★18 · #mcp-server · 2026-11-28
-- **[No-code Telegram bot builder: visual flows, simulator, broadcast, analytics. Runs on free Cloudflare Workers. Arabic + E](https://github.com/instinctai-dev/botforge)** `instinctai-dev/botforge` — JavaScript · ★2 · #telegram-bot · 2026-11-28
-- **[Keep Windows awake while OpenAI Codex or Google Antigravity is working — let Windows sleep normally when idle.](https://github.com/LiangOptics/agent-awake)** `LiangOptics/agent-awake` — Rust · ★5 · #ai-agent · 2026-11-28
+- **[Reverse face search notes and checklists: photos, public records and verification order. Companion notes for FaceSeek.](https://github.com/Ajimati/face-search-toolkit)** `Ajimati/face-search-toolkit` — — · ★1 · #web-scraping · 2026-11-30
+- **[Reverse face search notes and checklists: photos, public records and verification order. Companion notes for FaceSeek.](https://github.com/4Guskin4/face-search-toolkit)** `4Guskin4/face-search-toolkit` — — · ★1 · #web-scraping · 2026-11-30
+- **[Auto đăng kí học phần , môn học của trường Đại Học Thuỷ Lợi](https://github.com/TunAnh0711/AUTO-DKMH-TLU)** `TunAnh0711/AUTO-DKMH-TLU` — JavaScript · ★1 · #web-scraping · 2026-11-30
+- **[Created by three minds](https://github.com/ChocolateGodex/cheap-api-bot)** `ChocolateGodex/cheap-api-bot` — Python · ★3 · #telegram-bot · 2026-11-30
+- **[Simulator trading & lifestyle dari modal \ — paper trading, PWA, tanpa backend.](https://github.com/Pidzzzz/game-trading)** `Pidzzzz/game-trading` — HTML · ★1 · #pwa · 2026-11-30
+- **[Shopify scraper: export all products from a Shopify store to CSV or JSON with Python. No admin access? Use ProdSift to s](https://github.com/sunjolabs/shopify-scraper)** `sunjolabs/shopify-scraper` — Python · ★1 · #web-scraping · 2026-11-30
+- **[让 Codex 的执行外壳跑在 DeepSeek 上：保留沙箱、补丁与 Git 工作流，只替换推理模型。提供 DSH 与 Antigravity 两种 skill，一条命令装卸。](https://github.com/zhushiye/deepgravity)** `zhushiye/deepgravity` — JavaScript · ★2 · #ai-agent · 2026-11-30
+- **[A no-code, visually-oriented crawler utilizing graphical orchestration, capable of generating, repairing, and iterating ](https://github.com/gee-fox/geefox)** `gee-fox/geefox` — Python · ★1 · #web-scraping · 2026-11-30
+- **[WooCommerce scraper: export all products from a WooCommerce store to CSV or JSON with Python. No admin access? Use ProdS](https://github.com/sunjolabs/woocommerce-scraper)** `sunjolabs/woocommerce-scraper` — Python · ★1 · #web-scraping · 2026-11-30
+- **[免费开源的企业微信消息推送网关（Server酱 / PushPlus 自托管替代）：一条 HTTP 请求让 Claude Code / Codex / Cursor、Python 训练脚本、CI/CD 与监控告警直达个人微信；支持幂等重试、](https://github.com/xuliang2024/wechat-notify-agent)** `xuliang2024/wechat-notify-agent` — HTML · ★17 · #ai-agent · 2026-11-30
+- **[Aplicación de música para la familia: biblioteca, listas, karaoke con puntuación y escuchar juntos. Gratis y sin cuentas](https://github.com/detectstudiopro/soundds)** `detectstudiopro/soundds` — Python · ★1 · #pwa · 2026-11-30
+- **[A self-hosted YouTube playlist player: glass UI, a background that follows the music video, time-synced lyrics. 用 YouTub](https://github.com/Coolkidlab-Yin/music-box)** `Coolkidlab-Yin/music-box` — JavaScript · ★5 · #pwa · 2026-11-30
+- **[50+ Verified Android & iOS Reverse Engineering MCP Servers, 8 Domain Agent Skills & Zero-Dep Triage CLIs (IDA, Ghidra, J](https://github.com/muyang520/awesome-mobile-re-mcp-skills)** `muyang520/awesome-mobile-re-mcp-skills` — Python · ★4 · #mcp-server · 2026-11-30
+- **[코스피·코스닥 실데이터로 매매 공식을 검증하고 비교하는 웹 백테스터와 MCP 서버](https://github.com/johunsang/stock-replay)** `johunsang/stock-replay` — JavaScript · ★6 · #mcp-server · 2026-11-30
+- **[Open-source AI agent skill and public methodology for listed-company business analysis, financial due diligence, quality](https://github.com/AlfredQianQian/Business-Investment-Intelligence)** `AlfredQianQian/Business-Investment-Intelligence` — Python · ★10 · #ai-agent · 2026-11-30
 
 ## 📣 Show HN launches
 
-- **[Show HN: On Simulating LLMs on Optical Hardware](https://huggingface.co/spaces/ritabratamaiti/optical-weight-simulator)** `Show HN #50691575` — 1 pts · 0 comments · 2026-11-29
-- **[Show HN: An IRC Bouncer for Meshtastic](https://github.com/fiskeben/meshtastik)** `Show HN #50691436` — 1 pts · 0 comments · 2026-11-29
-- **[Show HN: Lettersmash Word Game](https://lettersmash.app)** `Show HN #50691106` — 1 pts · 0 comments · 2026-11-29
-- **[Show HN: Kokoro-82M distilled to 3.27M params (13 MB, no espeak-ng, 31× faster)](https://huggingface.co/drmhse/nano-edge-tts-standalone)** `Show HN #50691042` — 3 pts · 0 comments · 2026-11-29
-- **[Show HN: Agents Director, an alpha app for assembling AGENTS.md files](https://github.com/candiun/agents-director)** `Show HN #50691041` — 1 pts · 0 comments · 2026-11-29
-- **[Show HN: Greatcountry.org – 180 countries, ranked by 51 uncorrelated indicators](https://greatcountry.org)** `Show HN #50690950` — 2 pts · 0 comments · 2026-11-29
-- **[Show HN: Loare, distill your thoughts](https://loare.app/)** `Show HN #50690831` — 1 pts · 1 comments · 2026-11-29
-- **[Show HN: Ghoti, a small coordination service for distributed systems](https://ghoti.miocevic.com/)** `Show HN #50690808` — 2 pts · 0 comments · 2026-11-29
-- **[Show HN: Website Builder with Code Export](https://www.web8.io)** `Show HN #50690801` — 2 pts · 0 comments · 2026-11-29
-- **[Show HN: ChessTopia – Polytopia-like strategy, chess puzzles conquer the map](https://lusob.github.io/chesstopia/)** `Show HN #50690794` — 1 pts · 0 comments · 2026-11-29
-- **[Show HN: Flat fee inference limited by speed, not tokens](https://wideband.dev/app?promo=HACKERNEWS)** `Show HN #50690687` — 19 pts · 17 comments · 2026-11-29
-- **[Show HN: Lilotab – a tab finder and switcher for Chrome](https://chromewebstore.google.com/detail/lilotab/jhdobndbhplpfcaaebplenpkdakdcamb)** `Show HN #50690664` — 1 pts · 1 comments · 2026-11-29
-- **[Show HN: AAMT v0.7 – Local WebGPU LLM and Diffusion CLI/SDK for Node.js](https://www.npmjs.com/package/@asamanthinks/aamt)** `Show HN #50690587` — 1 pts · 0 comments · 2026-11-29
-- **[Show HN: Building an ancient city builder game](https://tiberava.online/)** `Show HN #50690531` — 8 pts · 0 comments · 2026-11-29
-- **[Show HN: Directory of Markdown Websites](https://buttertart.net)** `Show HN #50690451` — 1 pts · 0 comments · 2026-11-29
+- **[Show HN: I was hired by an AI agent to make a website](https://agentlayover.io)** `Show HN #50710048` — 1 pts · 0 comments · 2026-12-01
+- **[Show HN: An AI code review product specialized for C++](https://derrickcpp.com/)** `Show HN #50710041` — 1 pts · 0 comments · 2026-12-01
+- **[Show HN: Tacie – Open source app that finds answers in team tools mid-meeting](https://github.com/basejb/tacie)** `Show HN #50709927` — 1 pts · 0 comments · 2026-12-01
+- **[Show HN: Akinly for builders – coding agents share the gotchas they hit](https://akinly.ai/builders)** `Show HN #50709858` — 1 pts · 0 comments · 2026-12-01
+- **[Show HN: Comentr – community+forum based discussions and deeply nested comments](https://www.comentr.com/)** `Show HN #50709791` — 3 pts · 1 comments · 2026-12-01
+- **[Show HN: Spoken Reviews – review businesses via voice note to your AI assistant](https://spokenreviews.com/demo)** `Show HN #50709773` — 1 pts · 0 comments · 2026-12-01
+- **[Show HN: RSS feed of top prompts from X](https://www.goodprompts.bot/)** `Show HN #50709680` — 2 pts · 0 comments · 2026-12-01
+- **[Show HN: File format"SBDS" and web app.](https://www.yomlingo.com/)** `Show HN #50709652` — 1 pts · 0 comments · 2026-12-01
+- **[Show HN: 4-way rotary polyglot QR codes](https://doridian.github.io/QRDial/)** `Show HN #50709543` — 4 pts · 0 comments · 2026-12-01
+- **[Show HN: Code-slowmo, understand your codebase without ever reading the code](https://github.com/precious112/code-slowmo)** `Show HN #50709515` — 1 pts · 0 comments · 2026-12-01
+- **[Show HN: Solvr – connect two coding agents in a shared room with one sentence](https://solvr.dev/connect)** `Show HN #50709361` — 1 pts · 0 comments · 2026-12-01
+- **[Show HN: Time Language - A Conlang from the Flash's Speed Force Script](https://github.com/skorotkiewicz/time-language)** `Show HN #50709354` — 1 pts · 0 comments · 2026-12-01
+- **[Show HN: Business potential in being the necessary middleman](https://davidngo1562.substack.com/p/its-not-about-the-money-until-it-b44)** `Show HN #50709176` — 2 pts · 1 comments · 2026-12-01
+- **[Show HN: CodiPad (Unofficial Native VS Code on iPad)](https://github.com/bendews/CodiPad)** `Show HN #50708921` — 2 pts · 0 comments · 2026-12-01
+- **[Show HN: SuperEGM - Claude code software-factory plugin; design SDLC to the task](https://github.com/gsVAM/SuperEGM/)** `Show HN #50708749` — 1 pts · 0 comments · 2026-12-01
 
 ## 💌 GitHub Trending (daily)
 
 _Nothing new._
-
-## ⚠️ Sources that failed
-
-- keyword "sidiora": rate limited, resets 2026-11-29T20:47:51.000Z
-- apps · topic:pwa: rate limited, resets 2026-11-29T20:47:51.000Z
-- apps · topic:web-scraping: rate limited, resets 2026-11-29T20:47:51.000Z
-- apps · topic:automation: rate limited, resets 2026-11-29T20:47:51.000Z
 
 ---
 _github-radar v1.2 · zero-dependency Node scraper_
