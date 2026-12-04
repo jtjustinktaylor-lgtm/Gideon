@@ -1,6 +1,6 @@
-# GitHub Radar — 2026-12-03
+# GitHub Radar — 2026-12-04
 
-_61 new item(s) since last run · generated 2026-12-03T15:13:35.689Z_
+_74 new item(s) since last run · generated 2026-12-04T21:05:31.948Z_
 
 ## 🚀 Releases
 
@@ -8,58 +8,70 @@ _Nothing new._
 
 ## 🔨 Fresh commits
 
-- **[Mark 1 layerx-merge tasks done whose qualified commits are on main [spec:layerx-merge]](https://github.com/Sidiora-Labs/paxeer-monorepo/commit/4af587aae64fb24d032c19802b2fc94fd729a24e)** `Sidiora-Labs/Paxeer-X-Network` — paxlabs-inc · 2026-12-02
-- **[Merge the qualified wallet work into main](https://github.com/Sidiora-Labs/paxeer-monorepo/commit/78df56452d35243fcc036078e261c529563c8c70)** `Sidiora-Labs/Paxeer-X-Network` — paxlabs-inc · 2026-12-02
-- **[Mark 1 layerx-merge tasks done whose qualified commits are on main [spec:layerx-merge]](https://github.com/Sidiora-Labs/paxeer-monorepo/commit/c02184fc0fef4b07514345865b7dc5fa7d95de54)** `Sidiora-Labs/Paxeer-X-Network` — paxlabs-inc · 2026-12-02
-- **[Merge task 22.44.279 into feature/wallet [spec:layerx-merge/22.44.279]](https://github.com/Sidiora-Labs/paxeer-monorepo/commit/28ee20d50cc34da098fe9baa45e11354c460e3a1)** `Sidiora-Labs/Paxeer-X-Network` — paxlabs-inc · 2026-12-02
-- **[Merge the qualified wallet work into main](https://github.com/Sidiora-Labs/paxeer-monorepo/commit/70770f4bf327109b33af454ff8d8def422a3de2f)** `Sidiora-Labs/Paxeer-X-Network` — paxlabs-inc · 2026-12-02
-- **[Add five tasks and their record: an unlocked wallet stays unlocked across reloads, tabs and views until a lock by the us](https://github.com/Sidiora-Labs/paxeer-monorepo/commit/3aec2564306a890e1a1e785d5d03174938e5febd)** `Sidiora-Labs/Paxeer-X-Network` — paxlabs-inc · 2026-12-02
-- **[Merge task 22.44.270 into feature/wallet [spec:layerx-merge/22.44.270]](https://github.com/Sidiora-Labs/paxeer-monorepo/commit/9e97fa61e5af3035b9d0160be77907698c1f2a20)** `Sidiora-Labs/Paxeer-X-Network` — paxlabs-inc · 2026-12-02
-- **[Mark 3 layerx-merge tasks done whose qualified commits are on main [spec:layerx-merge]](https://github.com/Sidiora-Labs/paxeer-monorepo/commit/5f34c2d985aeef23cafc67459c2fd6fc76428603)** `Sidiora-Labs/Paxeer-X-Network` — paxlabs-inc · 2026-12-02
+- **[Rename codify.kvx to hyperfide.kvx](https://github.com/Sidiora-Labs/paxeer-monorepo/commit/4e16b031085d93251f04108172d29b33bb29e022)** `Sidiora-Labs/Paxeer-X-Network` — Sidiora Dev Team Account · 2026-12-03
+- **[Update codify.kvx (#2128)](https://github.com/Sidiora-Labs/paxeer-monorepo/commit/622958d87632ad3763140614fd3a917b66e29d55)** `Sidiora-Labs/Paxeer-X-Network` — Sidiora Dev Team Account · 2026-12-03
+- **[Add .hyperfideignore file](https://github.com/Sidiora-Labs/paxeer-monorepo/commit/8a615e39b7f346a069d80b32b25c63efdd7279ed)** `Sidiora-Labs/Paxeer-X-Network` — Sidiora Dev Team Account · 2026-12-03
+- **[Mark 1 layerx-merge tasks done whose qualified commits are on main [spec:layerx-merge]](https://github.com/Sidiora-Labs/paxeer-monorepo/commit/69dcc7da6d91383cc00eb5931e7a85ddcb49ac52)** `Sidiora-Labs/Paxeer-X-Network` — paxlabs-inc · 2026-12-03
+- **[Merge task 22.44.338 into feature/wallet [spec:layerx-merge/22.44.338]](https://github.com/Sidiora-Labs/paxeer-monorepo/commit/1e37b6462577a816776fc98bc25d918f47fd6a14)** `Sidiora-Labs/Paxeer-X-Network` — paxlabs-inc · 2026-12-03
+- **[Wallet send path: the gateway reads no count at the pending tag, bounds its re-send window and leaves the answers of ear](https://github.com/Sidiora-Labs/paxeer-monorepo/commit/ffc5fadbb7ed022957ec7aa7167edddc4b55fe78)** `Sidiora-Labs/Paxeer-X-Network` — layerx-worker · 2026-12-03
 
 ## 🆕 New repos on the radar
 
-- **[(no description)](https://github.com/layerx-anzu/gtimer)** `layerx-anzu/gtimer` — Swift · ★0 · via "layerx" · 2026-12-03
+_Nothing new._
 
 ## 🧰 Fresh apps & tools
 
-- **[Agent-native local job search runtime, dual-layer state machine, live SSE UI, and silent Safari/Chrome driver for BOSS Z](https://github.com/MaTouNB/JobPilot)** `MaTouNB/JobPilot` — Python · ★9 · #ai-agent · 2026-12-03
-- **[Ad Library API & Export: Google Ads Transparency Center, LinkedIn Ad Library, TikTok Creative Center, Meta](https://github.com/Spectre-Scrape/ad-library-api)** `Spectre-Scrape/ad-library-api` — — · ★2 · #web-scraping · 2026-12-03
-- **[Autonomous Telegram bot for scraping 3D models (MakerWorld, Printables) and AI-powered commercial scoring via Gemini](https://github.com/medfusian/triformax-3d-radar)** `medfusian/triformax-3d-radar` — Python · ★1 · #telegram-bot · 2026-12-03
-- **[Your agents, now in your chats: put Claude Code Web, GrokBot and other AI agents into Telegram groups with the people yo](https://github.com/useswitchboard/switchboard)** `useswitchboard/switchboard` — Python · ★1 · #telegram-bot · 2026-12-03
-- **[Hisaabdaar (हिसाबदार): private, self-hosted personal finance app for India. Tracks spending, investments and your daily ](https://github.com/MarkVI2/hisaabdaar)** `MarkVI2/hisaabdaar` — JavaScript · ★2 · #pwa · 2026-12-03
-- **[Curated website design inspiration gallery, open zero-auth MCP server for AI agents, and shareable moodboard lists.](https://github.com/ethanplusai/designtaste)** `ethanplusai/designtaste` — JavaScript · ★16 · #mcp-server · 2026-12-03
-- **[Open-source terminal AI agent for coding, research, and automation. Supports multiple LLM providers, local models, and M](https://github.com/daniilperestoronin/ulmi)** `daniilperestoronin/ulmi` — Go · ★4 · #ai-agent · 2026-12-03
-- **[把 Android 手机上的重复点按流程做成脚本：adb 注入点击 + uiautomator 读屏，附 AutoJs6 MCP 客户端与踩坑清单](https://github.com/zxfsadly/android-ui-automation-skill)** `zxfsadly/android-ui-automation-skill` — PowerShell · ★15 · #automation · 2026-12-03
-- **[Teach any AI to use the web properly: a model-agnostic playbook, per-site notes and a zero-dependency page-to-text tool.](https://github.com/DulalDas/webwise-ai)** `DulalDas/webwise-ai` — Python · ★1 · #web-scraping · 2026-12-03
-- **[Encrypted memory and knowledge base for AI agents: OKF markdown bundles in PostgreSQL with pgvector, served over MCP.](https://github.com/svetlovtech/capsa)** `svetlovtech/capsa` — Go · ★41 · #mcp-server · 2026-12-02
-- **[Fortnite-Skin-Swapper: Standalone 2026 Setup, Ready to Run](https://github.com/Binaryium78597/fortnite-skin-resp-swapper)** `Binaryium78597/fortnite-skin-resp-swapper` — HTML · ★57 · #automation · 2026-12-02
-- **[The real world as an open-world game map: real places, live departures and routes for Vienna, Austria and the globe.](https://github.com/marselnenaj/tiny-maps)** `marselnenaj/tiny-maps` — JavaScript · ★8 · #pwa · 2026-12-02
-- **[OMNI-SADA 全域安全攻防智能体：兼容 Agent Skills 开放格式的授权安全测试智能体，覆盖 Web/API 渗透、微信小程序审计、SRC 漏洞赏金、九语言源码白盒四大入口，zc1-zc5 五阶段 × 五轮递进交付证据化报告与](https://github.com/Solitude-Echoes/OMNI-SADA)** `Solitude-Echoes/OMNI-SADA` — Python · ★4 · #ai-agent · 2026-12-02
-- **[Config Analysis & Censorship-Circumvention Toolkit — single-file, offline-first, telemetry-free](https://github.com/SeyedZellollahi/Manshoor)** `SeyedZellollahi/Manshoor` — HTML · ★2 · #pwa · 2026-12-02
-- **[Python 爬虫作品集：13 个实战项目，覆盖静态页面解析、浏览器自动化、接口签名逆向、数据清洗与可视化大屏](https://github.com/guohongming666/spider-portfolio)** `guohongming666/spider-portfolio` — HTML · ★1 · #web-scraping · 2026-12-02
+- **[A silent specter watching your infrastructure from the shadows. Real-time Linux & WHM/cPanel server monitoring Telegram ](https://github.com/ArianPashae/NodeSpecter)** `ArianPashae/NodeSpecter` — Python · ★1 · #telegram-bot · 2026-12-04
+- **[AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude](https://github.com/okimesem1983/blender-ai-mcp-addon)** `okimesem1983/blender-ai-mcp-addon` — — · ★163 · #mcp-server · 2026-12-04
+- **[An AI-powered financial market assistant for monitoring, extracting, and analyzing gold, coin, cryptocurrency, and preci](https://github.com/milad-zarei/AI-agent-for-financial-market-analysis-django)** `milad-zarei/AI-agent-for-financial-market-analysis-django` — HTML · ★1 · #web-scraping · 2026-12-04
+- **[Animated kinetic lyrics screen agent (Node.js + HTML/CSS/JS) for phones, tablets, TVs, second monitors & bedside night m](https://github.com/BlackArtyom/LyricsBox)** `BlackArtyom/LyricsBox` — HTML · ★3 · #pwa · 2026-12-04
+- **[Own Your Memory. Local-first Rust MCP temporal memory server that distills AI coding sessions into versioned, traceable ](https://github.com/847850277/shrimp-memory)** `847850277/shrimp-memory` — Rust · ★10 · #ai-agent · 2026-12-04
+- **[Turn QQ group discussions into a searchable community knowledge base & MCP server (self-hosted Node.js + SQLite)](https://github.com/Joye-Co/qqbot)** `Joye-Co/qqbot` — TypeScript · ★21 · #ai-agent · 2026-12-04
+- **[🔎 Парсер каталога Telegram-ботов TGDYK на Python. Фильтры по категориям и аудитории, выгрузка в Excel и CSV, база SQLit](https://github.com/xelsing1991-maker/tgdyk-parser)** `xelsing1991-maker/tgdyk-parser` — Python · ★1 · #web-scraping · 2026-12-04
+- **[Self-hosted whale alerts and on-chain evidence. Reliable Telegram, exchange flows, bilingual dashboard and a no-key inte](https://github.com/Elsa-is-My-Muse/crypto-whale-monitor)** `Elsa-is-My-Muse/crypto-whale-monitor` — Python · ★1 · #telegram-bot · 2026-12-04
+- **[Local-First AI Short-Video Studio & MCP Server — Parse, Transcribe, Deconstruct Viral Hooks, Auto-Clip Livestreams & Mul](https://github.com/pddamq/ReelFlow)** `pddamq/ReelFlow` — Python · ★37 · #ai-agent · 2026-12-04
+- **[Community fork of phonebox — turn an old Android phone into a desk panel and touch control deck for Windows, Linux and m](https://github.com/NinjaStation/phonebox-pro)** `NinjaStation/phonebox-pro` — — · ★214 · #automation · 2026-12-04
+- **[Extended community fork of kiri — the fast-growing open-source agent built in Rust, with extra provider support, memory ](https://github.com/scarletdonorhovel/kiri-agent-extended)** `scarletdonorhovel/kiri-agent-extended` — — · ★210 · #ai-agent · 2026-12-04
+- **[CVE scanning for Ubuntu servers (packages, kernel, lockfiles, Docker images) triaged by a Hermes agent that files one Gi](https://github.com/ilanoh/cve-agent)** `ilanoh/cve-agent` — Python · ★2 · #telegram-bot · 2026-12-03
+- **[Telegram Dictator for Linux and Windows: a community port of Telegram's AI agent. Self-hosted, runs in an isolated VM, a](https://github.com/tribune-project/tribune-port)** `tribune-project/tribune-port` — Python · ★2 · #telegram-bot · 2026-12-03
+- **[Free Ethiopian Grade 12 (EUEE) university entrance exam practice: 4,559 past-paper questions with answers and explanatio](https://github.com/keyrulebell/Ethiopian-Grade-12-entrance-exam)** `keyrulebell/Ethiopian-Grade-12-entrance-exam` — HTML · ★2 · #pwa · 2026-12-03
+- **[Zero-dependency local multi-agent Telegram group orchestrator — let OpenClaw, Hermes, jcode, Claude & Ollama bots talk t](https://github.com/sovit79/telegram-agent-live-chat)** `sovit79/telegram-agent-live-chat` — JavaScript · ★1 · #telegram-bot · 2026-12-03
 
 ## 📣 Show HN launches
 
-- **[Show HN: Imp – a workflow engine for coding agents](https://github.com/jpoimboe/imp)** `Show HN #50746912` — 1 pts · 0 comments · 2026-12-03
-- **[Show HN: Cubicle – A pixel campus where AI agents work on your repo as a team](https://github.com/JustVugg/cubicle)** `Show HN #50746897` — 1 pts · 0 comments · 2026-12-03
-- **[Show HN: SkillUnit – build your agent skill from your tests](https://github.com/Elecash/skillunit)** `Show HN #50746821` — 1 pts · 0 comments · 2026-12-03
-- **[Show HN: Snowglobe.ski – A Ski and Snowboarding Trip Planner](https://snowglobe.ski)** `Show HN #50746757` — 1 pts · 1 comments · 2026-12-03
-- **[Show HN: I built a coding agent to learn Harness Engineering](https://github.com/getagni/agni)** `Show HN #50746752` — 2 pts · 0 comments · 2026-12-03
-- **[Show HN: Fuck it – how I surrendered my privacy to agents](https://dthree.github.io/posts/surrendered-my-privacy-to-agents/)** `Show HN #50746660` — 3 pts · 0 comments · 2026-12-03
-- **[Show HN: Sisoco One – UK company checks for AI agents, no API key to try](https://api.sisoco.co.uk/)** `Show HN #50746615` — 1 pts · 0 comments · 2026-12-03
-- **[Show HN: SlashLink: Pay-as-you-go Amazon affiliate links that route by country](https://slashlink.app/)** `Show HN #50746555` — 1 pts · 0 comments · 2026-12-03
-- **[Show HN: Terraform provider for App Store Connect – a fastlane match alternative](https://github.com/AhmedOsman00/terraform-provider-apple)** `Show HN #50746522` — 1 pts · 0 comments · 2026-12-03
-- **[Show HN: ShopTools.one – Local-first Shopify CSV validator](https://www.shoptools.one)** `Show HN #50746512` — 1 pts · 0 comments · 2026-12-03
-- **[Show HN: Who owes whom in the AI buildout, mapped from SEC filings](https://data.beetl.io/ai-bubble/)** `Show HN #50746400` — 2 pts · 0 comments · 2026-12-03
-- **[Show HN: Loops – ad buying and making on autopilot](https://loopsads.com/)** `Show HN #50746388` — 1 pts · 0 comments · 2026-12-03
-- **[Show HN: AG-UI, An open protocol for connecting AI agents to front ends](https://github.com/akshaypalekar15/ag-ui-inspector)** `Show HN #50746304` — 1 pts · 0 comments · 2026-12-03
-- **[Show HN: CloudSlash Horizon – Local-First Infra Graph and FinOps TUI in Go](https://github.com/wearedevilabs/CloudSlash-Core)** `Show HN #50746244` — 1 pts · 0 comments · 2026-12-03
-- **[Show HN: RawTrail, what Claude Code ran on my Mac, as seen by OS](https://github.com/RawTrail/RawTrail)** `Show HN #50746166` — 3 pts · 0 comments · 2026-12-03
+- **[Show HN: Client-side PDF/CSV parser for HVAC supply-house warranty credits](https://hopscotchbuilt.com/scanner/)** `Show HN #50766762` — 1 pts · 0 comments · 2026-12-04
+- **[Show HN: AI tools that run in browser via WebGPU with no uploads](https://offlaneai.com/)** `Show HN #50766754` — 1 pts · 0 comments · 2026-12-04
+- **[Show HN: MacBlaze: Edit big cloud files on your Mac without downloading](https://macblaze.space/)** `Show HN #50766013` — 1 pts · 1 comments · 2026-12-04
+- **[Show HN: Takehome-check – see what a take-home project runs before you open it](https://github.com/noobmaster69/takehomeprojectchecker)** `Show HN #50765922` — 1 pts · 0 comments · 2026-12-04
+- **[Show HN: Chrome TLS Client for Go](https://github.com/phuslu/chrometls)** `Show HN #50765917` — 1 pts · 1 comments · 2026-12-04
+- **[Show HN: Tempera – Piano Tuner](https://apps.apple.com/us/app/piano-tuner-tempera/id6760261505)** `Show HN #50765908` — 1 pts · 0 comments · 2026-12-04
+- **[Show HN: Can AI agents secretly play chess?](https://infotheorylab.github.io/Covert_Chess/)** `Show HN #50765872` — 5 pts · 2 comments · 2026-12-04
+- **[Show HN: GhostNote – secure anonymous feedback messages](https://ghostnote.labwork.workers.dev)** `Show HN #50765779` — 1 pts · 0 comments · 2026-12-04
+- **[Show HN: Find Movies Near You](https://news.ycombinator.com/item?id=50765699)** `Show HN #50765699` — 1 pts · 0 comments · 2026-12-04
+- **[Show HN: Sinterl 4 persistent LLM engine in Rust (3.1x mlx-lm on Qwen4)](https://github.com/srbryers/sinter)** `Show HN #50765511` — 1 pts · 0 comments · 2026-12-04
+- **[Show HN: Plastic disk force chain simulator](https://forcechains.jkool.dev/)** `Show HN #50765469` — 8 pts · 2 comments · 2026-12-04
+- **[Show HN: YouTube Neutral Thumbnails](https://github.com/aburkard/youtube-thumbnails)** `Show HN #50765457` — 2 pts · 1 comments · 2026-12-04
+- **[Show HN: Pappkin – a store for apps that run inside your own Claude](https://pappkin.com)** `Show HN #50765441` — 1 pts · 0 comments · 2026-12-04
+- **[Show HN: My attempt to make legible the emotion of AI Displacement](https://endwork.ai/why)** `Show HN #50765408` — 2 pts · 0 comments · 2026-12-04
+- **[Show HN: Product Story Testsuite – Which language makes the cheapest CRUD apps?](https://product-story-testsuite.wasmer.app/)** `Show HN #50765403` — 1 pts · 0 comments · 2026-12-04
 
 ## 💌 GitHub Trending (daily)
 
-_Nothing new._
+- **[sponsors/mattpocock](https://github.com/sponsors/mattpocock)** `sponsors/mattpocock` — Shell
+- **[bitcoin/bitcoin](https://github.com/bitcoin/bitcoin)** `bitcoin/bitcoin` — C++
+- **[thesysdev/openui](https://github.com/thesysdev/openui)** `thesysdev/openui` — TypeScript
+- **[andrewyng/openworker](https://github.com/andrewyng/openworker)** `andrewyng/openworker` — Python
+- **[Universidade-Livre/ciencia-da-computacao](https://github.com/Universidade-Livre/ciencia-da-computacao)** `Universidade-Livre/ciencia-da-computacao` — overall
+- **[ravindu644/Droidspaces-OSS](https://github.com/ravindu644/Droidspaces-OSS)** `ravindu644/Droidspaces-OSS` — Kotlin
+- **[sponsors/Infisical](https://github.com/sponsors/Infisical)** `sponsors/Infisical` — TypeScript
+- **[ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)** `ChromeDevTools/chrome-devtools-mcp` — TypeScript
+- **[TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents)** `TauricResearch/TradingAgents` — TypeScript
+- **[CopilotKit/CopilotKit](https://github.com/CopilotKit/CopilotKit)** `CopilotKit/CopilotKit` — TypeScript
+- **[stablyai/orca](https://github.com/stablyai/orca)** `stablyai/orca` — TypeScript
+- **[meta/astryx](https://github.com/meta/astryx)** `meta/astryx` — TypeScript
+- **[margelo/nitro-ui](https://github.com/margelo/nitro-ui)** `margelo/nitro-ui` — TypeScript
+- **[e2e-inc/e2e](https://github.com/e2e-inc/e2e)** `e2e-inc/e2e` — TypeScript
+- **[sponsors/likec4](https://github.com/sponsors/likec4)** `sponsors/likec4` — TypeScript
 
 ---
 _github-radar v1.2 · zero-dependency Node scraper_
