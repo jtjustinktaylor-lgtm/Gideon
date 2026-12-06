@@ -1,6 +1,150 @@
 {
   "apps": [
     {
+      "id": "app:TarelGo/tarelgo-aia-plugins",
+      "name": "tarelgo-aia-plugins",
+      "repo": "TarelGo/tarelgo-aia-plugins",
+      "desc": "Free, MIT-licensed plugins for the TarelGo AIA orchestrator. Manifest-driven, stdlib-only, minimal network allowlists.",
+      "url": "https://github.com/TarelGo/tarelgo-aia-plugins",
+      "when": "2026-12-06T17:34:18Z",
+      "note": "Python · ★1 · #telegram-bot"
+    },
+    {
+      "id": "app:ill520/TgPhotoLy",
+      "name": "TgPhotoLy",
+      "repo": "ill520/TgPhotoLy",
+      "desc": "将tg变成你的 实时 免费 安全 的云相册",
+      "url": "https://github.com/ill520/TgPhotoLy",
+      "when": "2026-12-06T15:33:04Z",
+      "note": "Kotlin · ★3 · #telegram-bot"
+    },
+    {
+      "id": "app:vasylhlodan/paper-notebook",
+      "name": "paper-notebook",
+      "repo": "vasylhlodan/paper-notebook",
+      "desc": "A realistic paper notebook in your browser — 3D page turning, A4 paper, handwriting fonts, leather covers with gold foil",
+      "url": "https://github.com/vasylhlodan/paper-notebook",
+      "when": "2026-12-06T15:32:39Z",
+      "note": "HTML · ★3 · #pwa"
+    },
+    {
+      "id": "app:piperland/priced",
+      "name": "priced",
+      "repo": "piperland/priced",
+      "desc": "Extract prices and currencies from unstructured text in Go.",
+      "url": "https://github.com/piperland/priced",
+      "when": "2026-12-06T14:58:37Z",
+      "note": "Go · ★1 · #web-scraping"
+    },
+    {
+      "id": "app:Yottasaboom74/topaz-gigapixel",
+      "name": "topaz-gigapixel",
+      "repo": "Yottasaboom74/topaz-gigapixel",
+      "desc": "Topaz Gigapixel is an artificial intelligence image upscaling application designed for enlarging low-resolution photos w",
+      "url": "https://github.com/Yottasaboom74/topaz-gigapixel",
+      "when": "2026-12-06T12:35:20Z",
+      "note": "C · ★16 · #automation"
+    },
+    {
+      "id": "app:jzPPP3333/MailLite",
+      "name": "MailLite",
+      "repo": "jzPPP3333/MailLite",
+      "desc": "轻量多邮箱实时对话看信与隐私接码终端 · 零 AI 读信 · 纯 Go 单文件（Lite 极简纯收件版 & Full 完整功能版）",
+      "url": "https://github.com/jzPPP3333/MailLite",
+      "when": "2026-12-06T08:08:06Z",
+      "note": "TypeScript · ★12 · #pwa"
+    },
+    {
+      "id": "app:YujxZJCN/HiDesign",
+      "name": "HiDesign",
+      "repo": "YujxZJCN/HiDesign",
+      "desc": "Open-source prototyping workspace for product teams — from rough ideas to live HTML.",
+      "url": "https://github.com/YujxZJCN/HiDesign",
+      "when": "2026-12-06T06:52:53Z",
+      "note": "TypeScript · ★27 · #ai-agent"
+    },
+    {
+      "id": "app:jinghan-yu/personalAIstudio",
+      "name": "personalAIstudio",
+      "repo": "jinghan-yu/personalAIstudio",
+      "desc": "Mobile-first self-hosted AI Workbench for Antigravity (agy), Codex & Claude Code — iOS PWA push, scheduled patrols & Per",
+      "url": "https://github.com/jinghan-yu/personalAIstudio",
+      "when": "2026-12-06T06:00:55Z",
+      "note": "TypeScript · ★3 · #pwa"
+    },
+    {
+      "id": "app:smokecrickettype/Ink-Game-Autofarm-Portable",
+      "name": "Ink-Game-Autofarm-Portable",
+      "repo": "smokecrickettype/Ink-Game-Autofarm-Portable",
+      "desc": "Ink Game Autofarm Script is a standalone Windows utility for Ink Game players that stores settings locally and supports ",
+      "url": "https://github.com/smokecrickettype/Ink-Game-Autofarm-Portable",
+      "when": "2026-12-06T00:10:50Z",
+      "note": "— · ★89 · #automation"
+    },
+    {
+      "id": "app:shapedragonchill86/Ink-Game-Autofarm-Windows",
+      "name": "Ink-Game-Autofarm-Windows",
+      "repo": "shapedragonchill86/Ink-Game-Autofarm-Windows",
+      "desc": "Ink Game Autofarm Script provides Ink Game players with a portable Windows x64 package and locally managed settings.",
+      "url": "https://github.com/shapedragonchill86/Ink-Game-Autofarm-Windows",
+      "when": "2026-12-06T00:05:55Z",
+      "note": "— · ★89 · #automation"
+    },
+    {
+      "id": "app:Routeaucanal/Ink-Game-Autofarm",
+      "name": "Ink-Game-Autofarm",
+      "repo": "Routeaucanal/Ink-Game-Autofarm",
+      "desc": "Ink Game Autofarm Script is a portable Windows x64 utility for Ink Game players, with local configuration and profile ma",
+      "url": "https://github.com/Routeaucanal/Ink-Game-Autofarm",
+      "when": "2026-12-06T00:05:45Z",
+      "note": "— · ★89 · #automation"
+    },
+    {
+      "id": "app:dark-ps/Titan",
+      "name": "Titan",
+      "repo": "dark-ps/Titan",
+      "desc": "An autonomous AI agent that works, not just chats. Run commands, edit files, browse the web, and build things inside you",
+      "url": "https://github.com/dark-ps/Titan",
+      "when": "2026-12-05T23:40:51Z",
+      "note": "Python · ★21 · #ai-agent"
+    },
+    {
+      "id": "app:BerkeOS/BerkeOS-WebOS",
+      "name": "BerkeOS-WebOS",
+      "repo": "BerkeOS/BerkeOS-WebOS",
+      "desc": "🇹🇷 Türk WebOS: browser-based desktop OS with BIOS, 80+ apps, 25+ games and built-in AI",
+      "url": "https://github.com/BerkeOS/BerkeOS-WebOS",
+      "when": "2026-12-05T19:43:24Z",
+      "note": "JavaScript · ★4 · #pwa"
+    },
+    {
+      "id": "app:aloproducao2/webuild",
+      "name": "webuild",
+      "repo": "aloproducao2/webuild",
+      "desc": "The TDD gate for AI-built software. Any AI agent, tests decide what ships. Multilingual (EN/PT/ES), AGPL-3.0, Rust deskt",
+      "url": "https://github.com/aloproducao2/webuild",
+      "when": "2026-12-05T19:39:39Z",
+      "note": "Rust · ★3 · #automation"
+    },
+    {
+      "id": "app:AhmedAsh4/Omarti",
+      "name": "Omarti",
+      "repo": "AhmedAsh4/Omarti",
+      "desc": "Offline, Arabic-first bookkeeping for small building owners' associations: expenses, dues, WhatsApp messages and PDF sta",
+      "url": "https://github.com/AhmedAsh4/Omarti",
+      "when": "2026-12-05T18:44:10Z",
+      "note": "HTML · ★4 · #pwa"
+    },
+    {
+      "id": "app:Fabrizio9898/job-radar",
+      "name": "job-radar",
+      "repo": "Fabrizio9898/job-radar",
+      "desc": "Búsqueda laboral en piloto automático: revisa ~6.000 ofertas por día con una tarea programada de Windows (o GitHub Actio",
+      "url": "https://github.com/Fabrizio9898/job-radar",
+      "when": "2026-12-05T18:23:21Z",
+      "note": "Python · ★11 · #automation"
+    },
+    {
       "id": "app:irdanish11/hadoop-spark-kafka-pipelines",
       "name": "hadoop-spark-kafka-pipelines",
       "repo": "irdanish11/hadoop-spark-kafka-pipelines",
@@ -8,6 +152,33 @@
       "url": "https://github.com/irdanish11/hadoop-spark-kafka-pipelines",
       "when": "2026-12-05T18:08:50Z",
       "note": "Python · ★1 · #web-scraping"
+    },
+    {
+      "id": "app:gm0682020-hue/subflow-public",
+      "name": "subflow-public",
+      "repo": "gm0682020-hue/subflow-public",
+      "desc": "Self-hosted Telegram Bot, Compact Zero-Leak Mini App & Bilingual (FA/EN) Web Admin Panel for 3x-ui, PasarGuard, SolidLay",
+      "url": "https://github.com/gm0682020-hue/subflow-public",
+      "when": "2026-12-05T16:14:22Z",
+      "note": "TypeScript · ★2 · #telegram-bot"
+    },
+    {
+      "id": "app:crawlapi-dev/crawl",
+      "name": "crawl",
+      "repo": "crawlapi-dev/crawl",
+      "desc": "crawl: turn any web page into clean markdown or structured JSON, from your terminal or your AI agent (CLI + MCP server)",
+      "url": "https://github.com/crawlapi-dev/crawl",
+      "when": "2026-12-05T14:43:36Z",
+      "note": "Rust · ★1 · #web-scraping"
+    },
+    {
+      "id": "app:Sh1fuIs/E.A.S.Y-J.A.R.V.I.S",
+      "name": "E.A.S.Y-J.A.R.V.I.S",
+      "repo": "Sh1fuIs/E.A.S.Y-J.A.R.V.I.S",
+      "desc": "A free AI assistant that floats at the top of your Windows screen like a Dynamic Island. Type a task in plain English an",
+      "url": "https://github.com/Sh1fuIs/E.A.S.Y-J.A.R.V.I.S",
+      "when": "2026-12-05T14:28:10Z",
+      "note": "Python · ★3 · #automation"
     },
     {
       "id": "app:DrakesBot12/music-player",
@@ -46,6 +217,24 @@
       "note": "Python · ★16 · #automation"
     },
     {
+      "id": "app:Richard5087/taste-atlas",
+      "name": "taste-atlas",
+      "repo": "Richard5087/taste-atlas",
+      "desc": "An atlas of human beauty, craft, and timeless ideas across 7 pillars, 21 domains, and 81 motifs — connected by reasoned ",
+      "url": "https://github.com/Richard5087/taste-atlas",
+      "when": "2026-12-05T11:48:18Z",
+      "note": "HTML · ★45 · #ai-agent"
+    },
+    {
+      "id": "app:Fanzy27/AnywhereAI",
+      "name": "AnywhereAI",
+      "repo": "Fanzy27/AnywhereAI",
+      "desc": "Self-hosted personal AI workspace — coordinate Claude Code, Codex & 28+ local/SSH coding agents, live Markdown vault, an",
+      "url": "https://github.com/Fanzy27/AnywhereAI",
+      "when": "2026-12-05T11:20:23Z",
+      "note": "TypeScript · ★22 · #ai-agent"
+    },
+    {
       "id": "app:Sakura-0311/Gemini-computeruse",
       "name": "Gemini-computeruse",
       "repo": "Sakura-0311/Gemini-computeruse",
@@ -64,6 +253,15 @@
       "note": "— · ★15 · #telegram-bot"
     },
     {
+      "id": "app:KaelLee335/agent-evaluation-platform",
+      "name": "agent-evaluation-platform",
+      "repo": "KaelLee335/agent-evaluation-platform",
+      "desc": "A black-box evaluation platform for tool-calling agents: benchmark cases, deterministic evaluators, replayable traces, r",
+      "url": "https://github.com/KaelLee335/agent-evaluation-platform",
+      "when": "2026-12-05T06:08:50Z",
+      "note": "Python · ★16 · #ai-agent"
+    },
+    {
       "id": "app:Oiltheexemplify/ai-crypto-signals",
       "name": "ai-crypto-signals",
       "repo": "Oiltheexemplify/ai-crypto-signals",
@@ -73,6 +271,33 @@
       "note": "— · ★180 · #telegram-bot"
     },
     {
+      "id": "app:AlscarB/vic-election-2026",
+      "name": "vic-election-2026",
+      "repo": "AlscarB/vic-election-2026",
+      "desc": "Victorian 2026 state election: Python scraper, MySQL database, SQL swing analysis, 2021 Census rebuilt on new boundaries",
+      "url": "https://github.com/AlscarB/vic-election-2026",
+      "when": "2026-12-05T03:00:48Z",
+      "note": "Python · ★1 · #web-scraping"
+    },
+    {
+      "id": "app:mgram-web/mgram-web.github.io",
+      "name": "mgram-web.github.io",
+      "repo": "mgram-web/mgram-web.github.io",
+      "desc": "MGRAM open source: Telegram bot monetization templates in 6 languages + Python SDK",
+      "url": "https://github.com/mgram-web/mgram-web.github.io",
+      "when": "2026-12-05T02:44:06Z",
+      "note": "HTML · ★1 · #telegram-bot"
+    },
+    {
+      "id": "app:mgram-web/ganhar-dinheiro-bot-telegram",
+      "name": "ganhar-dinheiro-bot-telegram",
+      "repo": "mgram-web/ganhar-dinheiro-bot-telegram",
+      "desc": "Ganhe dinheiro com seu bot do Telegram: inscrição obrigatória (tarefas de patrocinadores) e Reply Ads para aiogram 3 em ",
+      "url": "https://github.com/mgram-web/ganhar-dinheiro-bot-telegram",
+      "when": "2026-12-05T02:31:11Z",
+      "note": "Python · ★1 · #telegram-bot"
+    },
+    {
       "id": "app:mgram-web/monetizaciya-telegram-bota",
       "name": "monetizaciya-telegram-bota",
       "repo": "mgram-web/monetizaciya-telegram-bota",
@@ -80,6 +305,15 @@
       "url": "https://github.com/mgram-web/monetizaciya-telegram-bota",
       "when": "2026-12-05T02:30:58Z",
       "note": "Python · ★11 · #telegram-bot"
+    },
+    {
+      "id": "app:razhran/Darahim",
+      "name": "Darahim",
+      "repo": "razhran/Darahim",
+      "desc": "A simple, privacy-first personal finance app designed for Arabic-speaking users.",
+      "url": "https://github.com/razhran/Darahim",
+      "when": "2026-12-05T02:25:06Z",
+      "note": "HTML · ★2 · #pwa"
     },
     {
       "id": "app:mcxiaoyang-dev/mxy-litespider",
@@ -145,6 +379,15 @@
       "note": "Go · ★28 · #mcp-server"
     },
     {
+      "id": "app:selim163/reel-lens-mcp",
+      "name": "reel-lens-mcp",
+      "repo": "selim163/reel-lens-mcp",
+      "desc": "Let Claude watch videos: a free, local MCP server for TikTok, Instagram Reels, YouTube and X links or local files. Trans",
+      "url": "https://github.com/selim163/reel-lens-mcp",
+      "when": "2026-12-04T19:49:13Z",
+      "note": "Python · ★6 · #mcp-server"
+    },
+    {
       "id": "app:hypersniper05/MCP-Private-Browser",
       "name": "MCP-Private-Browser",
       "repo": "hypersniper05/MCP-Private-Browser",
@@ -161,6 +404,15 @@
       "url": "https://github.com/mattmezza/chat",
       "when": "2026-12-04T17:28:16Z",
       "note": "C · ★2 · #pwa"
+    },
+    {
+      "id": "app:gongzhang9396-ui/windows-computer-use",
+      "name": "windows-computer-use",
+      "repo": "gongzhang9396-ui/windows-computer-use",
+      "desc": "Lightweight Windows desktop Computer Use MCP engine (~20ms capture, UIA SoM, native WinRT OCR, zero-OpenCV icon matching",
+      "url": "https://github.com/gongzhang9396-ui/windows-computer-use",
+      "when": "2026-12-04T16:14:48Z",
+      "note": "Python · ★8 · #mcp-server"
     },
     {
       "id": "app:BauHeng/VNUK-Calendar-Sync",
@@ -287,6 +539,15 @@
       "url": "https://github.com/DavePodosyan/telegram-laravel-rust",
       "when": "2026-12-04T02:17:09Z",
       "note": "Rust · ★5 · #telegram-bot"
+    },
+    {
+      "id": "app:synvia-corp/Open-Higgsfield",
+      "name": "Open-Higgsfield",
+      "repo": "synvia-corp/Open-Higgsfield",
+      "desc": "Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seedance, Kling, Veo, FL",
+      "url": "https://github.com/synvia-corp/Open-Higgsfield",
+      "when": "2026-12-04T00:36:38Z",
+      "note": "JavaScript · ★82 · #ai-agent"
     },
     {
       "id": "app:NinjaStation/phonebox-pro",
@@ -1538,268 +1799,7 @@
       "url": "https://github.com/Fetchlingg/fetchling",
       "when": "2026-11-29T18:13:20Z",
       "note": "Python · ★19 · #telegram-bot"
-    },
-    {
-      "id": "app:pupu755/appxanh",
-      "name": "appxanh",
-      "repo": "pupu755/appxanh",
-      "desc": "Sổ Tay Xanh PWA — Ứng dụng di động quản lý Thu Chi, Thống Kê, Lịch Hẹn, Két Mật Khẩu mã hóa AES-GCM & Bảo Dưỡng Xe (Full",
-      "url": "https://github.com/pupu755/appxanh",
-      "when": "2026-11-29T17:12:07Z",
-      "note": "HTML · ★1 · #pwa"
-    },
-    {
-      "id": "app:basriakkaya/kagebot",
-      "name": "kagebot",
-      "repo": "basriakkaya/kagebot",
-      "desc": "Yerel siber güvenlik haber terminali: dünya ve Türkiye haberlerini puanlar, Instagram post/story kartı üretir, Telegram ",
-      "url": "https://github.com/basriakkaya/kagebot",
-      "when": "2026-11-29T16:38:06Z",
-      "note": "Python · ★2 · #telegram-bot"
-    },
-    {
-      "id": "app:redstone-md/Muse",
-      "name": "Muse",
-      "repo": "redstone-md/Muse",
-      "desc": "MCP server that finds design and concept-art references on Pinterest, Behance, Dribbble, ArtStation, Are.na, Cosmos and ",
-      "url": "https://github.com/redstone-md/Muse",
-      "when": "2026-11-29T15:33:41Z",
-      "note": "Rust · ★4 · #mcp-server"
-    },
-    {
-      "id": "app:cryals/stopco-worker",
-      "name": "stopco-worker",
-      "repo": "cryals/stopco-worker",
-      "desc": "Low-resource Rust worker for distributed node, tunnel and proxy health with mTLS, WireGuard and Telegram.",
-      "url": "https://github.com/cryals/stopco-worker",
-      "when": "2026-11-29T14:21:44Z",
-      "note": "Rust · ★2 · #telegram-bot"
-    },
-    {
-      "id": "app:kardsgaowan/MeshHUD",
-      "name": "MeshHUD",
-      "repo": "kardsgaowan/MeshHUD",
-      "desc": "MeshHUD — 精简版多 Agent HUD | 已移除更新/订阅/局域网/远程",
-      "url": "https://github.com/kardsgaowan/MeshHUD",
-      "when": "2026-11-29T13:39:37Z",
-      "note": "Python · ★2 · #ai-agent"
-    },
-    {
-      "id": "app:Yukov455/monitra-hotels",
-      "name": "monitra-hotels",
-      "repo": "Yukov455/monitra-hotels",
-      "desc": "Цифровой дворецкий для глэмпингов и малых отелей: QR в номере, PWA для гостя, кабинеты владельца и персонала, Telegram-б",
-      "url": "https://github.com/Yukov455/monitra-hotels",
-      "when": "2026-11-29T13:20:44Z",
-      "note": "TypeScript · ★1 · #telegram-bot"
-    },
-    {
-      "id": "app:ojytebuwolakoru/reddit-scraper",
-      "name": "reddit-scraper",
-      "repo": "ojytebuwolakoru/reddit-scraper",
-      "desc": "Search Reddit posts and comments by keyword or paste a public Reddit link. Export comment threads, subreddit posts, user",
-      "url": "https://github.com/ojytebuwolakoru/reddit-scraper",
-      "when": "2026-11-29T12:22:18Z",
-      "note": "JavaScript · ★97 · #web-scraping"
-    },
-    {
-      "id": "app:loop474/league-of-legends-client-toolkit",
-      "name": "league-of-legends-client-toolkit",
-      "repo": "loop474/league-of-legends-client-toolkit",
-      "desc": "Free open-source League of Legends client manager, LCU API toolkit, automation and desktop utilities for Windows.",
-      "url": "https://github.com/loop474/league-of-legends-client-toolkit",
-      "when": "2026-11-29T12:05:18Z",
-      "note": "TypeScript · ★895 · #automation"
-    },
-    {
-      "id": "app:Wispbyte8777/unreal-engine-lua-modding-toolkit",
-      "name": "unreal-engine-lua-modding-toolkit",
-      "repo": "Wispbyte8777/unreal-engine-lua-modding-toolkit",
-      "desc": "Free Windows Unreal Engine 4/5 mod loader, Lua scripting framework, SDK generator and game debugging toolkit.",
-      "url": "https://github.com/Wispbyte8777/unreal-engine-lua-modding-toolkit",
-      "when": "2026-11-29T12:03:33Z",
-      "note": "C++ · ★901 · #automation"
-    },
-    {
-      "id": "app:ghost075364/luau-windows-runtime",
-      "name": "luau-windows-runtime",
-      "repo": "ghost075364/luau-windows-runtime",
-      "desc": "Free standalone Luau runtime for Windows with async APIs, scripting tools, filesystem and networking support.",
-      "url": "https://github.com/ghost075364/luau-windows-runtime",
-      "when": "2026-11-29T11:49:38Z",
-      "note": "Rust · ★902 · #automation"
-    },
-    {
-      "id": "app:jayaelliot/jetward",
-      "name": "jetward",
-      "repo": "jayaelliot/jetward",
-      "desc": "Self-hosted flight tracker PWA on Cloudflare's free tier: live alerts, ADS-B maps, lifetime log.",
-      "url": "https://github.com/jayaelliot/jetward",
-      "when": "2026-11-29T10:52:47Z",
-      "note": "TypeScript · ★3 · #pwa"
-    },
-    {
-      "id": "app:Nova0684/ffxiv-windows-launcher",
-      "name": "ffxiv-windows-launcher",
-      "repo": "Nova0684/ffxiv-windows-launcher",
-      "desc": "Free open-source FFXIV launcher for Windows with faster login, auto-login, Discord integration and game enhancements.",
-      "url": "https://github.com/Nova0684/ffxiv-windows-launcher",
-      "when": "2026-11-29T10:34:54Z",
-      "note": "C# · ★894 · #automation"
-    },
-    {
-      "id": "app:pixel-1396/oldschool-runescape-client",
-      "name": "oldschool-runescape-client",
-      "repo": "pixel-1396/oldschool-runescape-client",
-      "desc": "Free open-source Old School RuneScape client for Windows with plugins, game enhancements, overlays and customization.",
-      "url": "https://github.com/pixel-1396/oldschool-runescape-client",
-      "when": "2026-11-29T10:33:07Z",
-      "note": "Java · ★875 · #automation"
-    },
-    {
-      "id": "app:willow58-lab/path-of-exile-price-checker",
-      "name": "path-of-exile-price-checker",
-      "repo": "willow58-lab/path-of-exile-price-checker",
-      "desc": "Free open-source Path of Exile trade tool for instant item price checking, market values and in-game overlays on Windows",
-      "url": "https://github.com/willow58-lab/path-of-exile-price-checker",
-      "when": "2026-11-29T10:31:12Z",
-      "note": "TypeScript · ★875 · #automation"
-    },
-    {
-      "id": "app:Flintcode12-gif/windows-game-modlist-installer",
-      "name": "windows-game-modlist-installer",
-      "repo": "Flintcode12-gif/windows-game-modlist-installer",
-      "desc": "Free Windows modlist installer and mod manager for automated Skyrim, Fallout, and Oblivion modding setups.",
-      "url": "https://github.com/Flintcode12-gif/windows-game-modlist-installer",
-      "when": "2026-11-29T10:24:54Z",
-      "note": "C# · ★877 · #automation"
-    },
-    {
-      "id": "app:twich10let-cloud/dropship-starter",
-      "name": "dropship-starter",
-      "repo": "twich10let-cloud/dropship-starter",
-      "desc": "Zero-dependency online store in one node server.js",
-      "url": "https://github.com/twich10let-cloud/dropship-starter",
-      "when": "2026-11-29T10:24:10Z",
-      "note": "JavaScript · ★1 · #telegram-bot"
-    },
-    {
-      "id": "app:indigo621/kerbal-mod-manager",
-      "name": "kerbal-mod-manager",
-      "repo": "indigo621/kerbal-mod-manager",
-      "desc": "Free Windows mod manager for Kerbal Space Program and KSP 2 with one-click installs, dependency management and updates.",
-      "url": "https://github.com/indigo621/kerbal-mod-manager",
-      "when": "2026-11-29T10:10:16Z",
-      "note": "C# · ★882 · #automation"
-    },
-    {
-      "id": "app:Luna44493/dwarf-fortress-tools",
-      "name": "dwarf-fortress-tools",
-      "repo": "Luna44493/dwarf-fortress-tools",
-      "desc": "Free open-source Dwarf Fortress toolkit for Windows with memory access, game automation, plugins, mods, and utility scri",
-      "url": "https://github.com/Luna44493/dwarf-fortress-tools",
-      "when": "2026-11-29T10:08:11Z",
-      "note": "C++ · ★882 · #automation"
-    },
-    {
-      "id": "app:JohnnyTheTank/kleinanzeigen-mcp-v2",
-      "name": "kleinanzeigen-mcp-v2",
-      "repo": "JohnnyTheTank/kleinanzeigen-mcp-v2",
-      "desc": "MCP-Server für Kleinanzeigen.de: Anzeigen suchen und eigene Anzeigen veröffentlichen (MCP-Spezifikation 2026-07-28)",
-      "url": "https://github.com/JohnnyTheTank/kleinanzeigen-mcp-v2",
-      "when": "2026-11-29T09:47:49Z",
-      "note": "TypeScript · ★3 · #mcp-server"
-    },
-    {
-      "id": "app:Ivory-73/cyberpunk-2077-modding-framework",
-      "name": "cyberpunk-2077-modding-framework",
-      "repo": "Ivory-73/cyberpunk-2077-modding-framework",
-      "desc": "Free Cyberpunk 2077 modding framework for Windows with Lua scripting, developer console, mod tools and game customizatio",
-      "url": "https://github.com/Ivory-73/cyberpunk-2077-modding-framework",
-      "when": "2026-11-29T09:36:49Z",
-      "note": "C++ · ★885 · #automation"
-    },
-    {
-      "id": "app:JohnnyTheTank/datawrapper-mcp-v2",
-      "name": "datawrapper-mcp-v2",
-      "repo": "JohnnyTheTank/datawrapper-mcp-v2",
-      "desc": "Hosted MCP server for Datawrapper: create, style and publish charts, maps and tables from Claude, ChatGPT, Cursor or VS ",
-      "url": "https://github.com/JohnnyTheTank/datawrapper-mcp-v2",
-      "when": "2026-11-29T09:34:19Z",
-      "note": "TypeScript · ★4 · #mcp-server"
-    },
-    {
-      "id": "app:c7xto/ZevMovies-AutoFilter-Bot",
-      "name": "ZevMovies-AutoFilter-Bot",
-      "repo": "c7xto/ZevMovies-AutoFilter-Bot",
-      "desc": "🎬 Zev Movies: self-hosted Telegram movie & series auto-filter bot with a 📱 mini app, multi-cluster MongoDB search and ",
-      "url": "https://github.com/c7xto/ZevMovies-AutoFilter-Bot",
-      "when": "2026-11-29T08:25:39Z",
-      "note": "Python · ★1 · #telegram-bot"
-    },
-    {
-      "id": "app:anxkhn/cadence-web",
-      "name": "cadence-web",
-      "repo": "anxkhn/cadence-web",
-      "desc": "Tap to identify music offline. Song recognition that runs entirely inside your browser tab with WebAssembly, no internet",
-      "url": "https://github.com/anxkhn/cadence-web",
-      "when": "2026-11-29T08:17:25Z",
-      "note": "JavaScript · ★2 · #pwa"
-    },
-    {
-      "id": "app:maojueshi008-cyber/maojueshi-relationship-mcp",
-      "name": "maojueshi-relationship-mcp",
-      "repo": "maojueshi008-cyber/maojueshi-relationship-mcp",
-      "desc": "猫爵士亲密关系心理与情感咨询 MCP 接入指南及 7 大原创关系理论摘要（Relationship Psychology & MCP Docs）",
-      "url": "https://github.com/maojueshi008-cyber/maojueshi-relationship-mcp",
-      "when": "2026-11-29T07:31:57Z",
-      "note": "Python · ★5 · #mcp-server"
-    },
-    {
-      "id": "app:kanaworksai-hue/kagibari",
-      "name": "kagibari",
-      "repo": "kanaworksai-hue/kagibari",
-      "desc": "Free Blender add-on: any mesh → a crocheted amigurumi doll or a fluffy plush toy in one click. Real crochet rounds, yarn",
-      "url": "https://github.com/kanaworksai-hue/kagibari",
-      "when": "2026-11-29T05:58:35Z",
-      "note": "Python · ★2 · #ai-agent"
-    },
-    {
-      "id": "app:poliucode/antigravity-codex-mcp",
-      "name": "antigravity-codex-mcp",
-      "repo": "poliucode/antigravity-codex-mcp",
-      "desc": "Local OpenAI Codex MCP server & live MCP App monitor for Google Antigravity Orchestrator",
-      "url": "https://github.com/poliucode/antigravity-codex-mcp",
-      "when": "2026-11-29T05:48:06Z",
-      "note": "Python · ★14 · #mcp-server"
-    },
-    {
-      "id": "app:sunilgentyala/aegis-integrity",
-      "name": "aegis-integrity",
-      "repo": "sunilgentyala/aegis-integrity",
-      "desc": "Free, local-first academic integrity checker and MCP server: citation hallucination detection, AI-text and plagiarism si",
-      "url": "https://github.com/sunilgentyala/aegis-integrity",
-      "when": "2026-11-29T05:34:04Z",
-      "note": "Python · ★4 · #mcp-server"
-    },
-    {
-      "id": "app:senitheknath/infolanka",
-      "name": "infolanka",
-      "repo": "senitheknath/infolanka",
-      "desc": "A mobile-friendly guide to Sri Lankan government services, with interactive steps, document and official booking and con",
-      "url": "https://github.com/senitheknath/infolanka",
-      "when": "2026-11-29T04:30:05Z",
-      "note": "— · ★1 · #web-scraping"
-    },
-    {
-      "id": "app:Jamailar/AgenMobi",
-      "name": "AgenMobi",
-      "repo": "Jamailar/AgenMobi",
-      "desc": "macOS desktop console and AI workflow runner for Android and iPhone devices",
-      "url": "https://github.com/Jamailar/AgenMobi",
-      "when": "2026-11-29T03:17:20Z",
-      "note": "JavaScript · ★3 · #ai-agent"
     }
   ],
-  "updated": "2026-12-05T20:47:49.933Z"
+  "updated": "2026-12-06T20:49:39.126Z"
 }
