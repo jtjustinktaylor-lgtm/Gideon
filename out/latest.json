@@ -1,418 +1,418 @@
 {
   "date": "2026-12-08",
-  "generated": "2026-12-08T02:26:51.702Z",
-  "newCount": 77,
+  "generated": "2026-12-08T23:42:11.998Z",
+  "newCount": 55,
   "errors": [],
   "releases": [],
   "commits": [],
   "new-repos": [],
   "apps": [
     {
-      "id": "app:seros66/multi-messenger-channel-bot",
+      "id": "app:KindJuniorAtrium54/duolingo-max-bypass-subscription",
       "section": "apps",
-      "repo": "seros66/multi-messenger-channel-bot",
-      "title": "ربات مدیریت کانال تلگرام با PHP و انتشار هم‌زمان در بله، ایتا و روبیکا (مولتی پیام‌رسان) - سیروس شکاری | PHP Telegram Ch",
-      "url": "https://github.com/seros66/multi-messenger-channel-bot",
-      "when": "2026-12-07T19:56:31Z",
-      "note": "PHP · ★1 · #telegram-bot"
+      "repo": "KindJuniorAtrium54/duolingo-max-bypass-subscription",
+      "title": "Duolingo Max is an AI-powered language learning subscription tier featuring interactive roleplay scenarios and personali",
+      "url": "https://github.com/KindJuniorAtrium54/duolingo-max-bypass-subscription",
+      "when": "2026-12-08T22:04:43Z",
+      "note": "Python · ★5 · #web-scraping"
     },
     {
-      "id": "app:Code80123/comptabilite-des-heures",
+      "id": "app:gimhyuna0221-art/ai-room-worker",
       "section": "apps",
-      "repo": "Code80123/comptabilite-des-heures",
-      "title": "Comptabilité des heures — suivi du temps personnel, en français, hors-ligne. Application web autonome et exécutable Wind",
-      "url": "https://github.com/Code80123/comptabilite-des-heures",
-      "when": "2026-12-07T19:45:14Z",
-      "note": "HTML · ★1 · #pwa"
+      "repo": "gimhyuna0221-art/ai-room-worker",
+      "title": "Turn any AI CLI into a teammate in your chat room — zero token usage while idle. (KO/EN)",
+      "url": "https://github.com/gimhyuna0221-art/ai-room-worker",
+      "when": "2026-12-08T21:40:46Z",
+      "note": "JavaScript · ★3 · #telegram-bot"
     },
     {
-      "id": "app:jklhlil01/learn-deepseek-harness",
+      "id": "app:Modulefaberth/hotspot-shield-premium",
       "section": "apps",
-      "repo": "jklhlil01/learn-deepseek-harness",
-      "title": "AI Agent（智能体）入门与 DeepSeek Harness 10 章中文实战教程：从零手写插件内核、权限审批、对话树、上下文压缩、沙箱、Skills/MCP、自我进化，免 API Key 在线体验 | Learn AI Agent ",
-      "url": "https://github.com/jklhlil01/learn-deepseek-harness",
-      "when": "2026-12-07T19:32:28Z",
-      "note": "TypeScript · ★3 · #ai-agent"
+      "repo": "Modulefaberth/hotspot-shield-premium",
+      "title": "Hotspot Shield Premium is a high-speed virtual private network service powered by the proprietary Hydra protocol to encr",
+      "url": "https://github.com/Modulefaberth/hotspot-shield-premium",
+      "when": "2026-12-08T20:23:37Z",
+      "note": "Python · ★11 · #web-scraping"
     },
     {
-      "id": "app:gm0682020-hue/subflow-cf",
+      "id": "app:kurzemnek/freefunnel",
       "section": "apps",
-      "repo": "gm0682020-hue/subflow-cf",
-      "title": "Cloudflare Workers, Durable Objects SQLite & Pages native port of SubFlow — Telegram Bot, Zero-Leak Mini App & Bilingual",
-      "url": "https://github.com/gm0682020-hue/subflow-cf",
-      "when": "2026-12-07T19:07:58Z",
-      "note": "TypeScript · ★1 · #telegram-bot"
+      "repo": "kurzemnek/freefunnel",
+      "title": "Открытая self-hosted платформа воронок для Telegram и MAX без платы за базу (MIT, форк ChatbotX CE): мини-лендинги с A/B",
+      "url": "https://github.com/kurzemnek/freefunnel",
+      "when": "2026-12-08T14:28:38Z",
+      "note": "TypeScript · ★2 · #telegram-bot"
     },
     {
-      "id": "app:PrithvishSaran/Daemon",
+      "id": "app:OsamaQwa/lames-agentos",
       "section": "apps",
-      "repo": "PrithvishSaran/Daemon",
-      "title": "An always-on, self-improving, all-purpose agent OS that works as your IT department. Built for long-running jobs: it wat",
-      "url": "https://github.com/PrithvishSaran/Daemon",
-      "when": "2026-12-07T18:53:06Z",
-      "note": "TypeScript · ★3 · #telegram-bot"
+      "repo": "OsamaQwa/lames-agentos",
+      "title": "An open-source AI workforce OS to build, manage, and customize AI agent teams for research, lead generation, task automa",
+      "url": "https://github.com/OsamaQwa/lames-agentos",
+      "when": "2026-12-08T13:03:29Z",
+      "note": "Python · ★11 · #automation"
     },
     {
-      "id": "app:realmarketlabs/realmarket-competitors",
+      "id": "app:ldfw-cmd/leishen-ctf-agent",
       "section": "apps",
-      "repo": "realmarketlabs/realmarket-competitors",
-      "title": "See who already sells what you sell, how they pitch it, and what they changed this week. CLI + Claude skill.",
-      "url": "https://github.com/realmarketlabs/realmarket-competitors",
-      "when": "2026-12-07T18:51:38Z",
+      "repo": "ldfw-cmd/leishen-ctf-agent",
+      "title": "雷神 · LEISHEN — 本地优先的 CTF 自主解题控制台（基于 ARTEX 的二次开发）",
+      "url": "https://github.com/ldfw-cmd/leishen-ctf-agent",
+      "when": "2026-12-08T12:04:58Z",
+      "note": "Go · ★6 · #ai-agent"
+    },
+    {
+      "id": "app:erkamyaman/sleepytoken",
+      "section": "apps",
+      "repo": "erkamyaman/sleepytoken",
+      "title": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+      "url": "https://github.com/erkamyaman/sleepytoken",
+      "when": "2026-12-08T11:07:44Z",
+      "note": "Rust · ★190 · #automation"
+    },
+    {
+      "id": "app:muhammad-hassan-ahmad/safereach-linkedin",
+      "section": "apps",
+      "repo": "muhammad-hassan-ahmad/safereach-linkedin",
+      "title": "LinkedIn safe automation skill for Claude Code & AI agents: human-paced outreach, personalised DMs, cold email, follow-u",
+      "url": "https://github.com/muhammad-hassan-ahmad/safereach-linkedin",
+      "when": "2026-12-08T09:45:29Z",
+      "note": "— · ★6 · #automation"
+    },
+    {
+      "id": "app:hutiy001/dsh-skill-novel-scraper",
+      "section": "apps",
+      "repo": "hutiy001/dsh-skill-novel-scraper",
+      "title": "DSH 插件：小说抓取器技能。只给书名或目录页 URL 就能联网找源、比选站点、逐章抓取并剥离广告，合并为单个 UTF-8 TXT。",
+      "url": "https://github.com/hutiy001/dsh-skill-novel-scraper",
+      "when": "2026-12-08T07:51:32Z",
       "note": "Python · ★1 · #web-scraping"
     },
     {
-      "id": "app:roycruse/Homeassistant-Antigravity-Live",
+      "id": "app:elliott-yl-huang/inertia",
       "section": "apps",
-      "repo": "roycruse/Homeassistant-Antigravity-Live",
-      "title": "Real-time Gemini Live voice, live camera, and Google Antigravity CLI engineering bridge for Home Assistant (HACS-ready)",
-      "url": "https://github.com/roycruse/Homeassistant-Antigravity-Live",
-      "when": "2026-12-07T17:09:44Z",
-      "note": "Python · ★3 · #pwa"
-    },
-    {
-      "id": "app:TiagoBotelhoSantos/social-listen",
-      "section": "apps",
-      "repo": "TiagoBotelhoSantos/social-listen",
-      "title": "Read what people say across 22 sources (Reddit, TikTok, YouTube, X, Instagram, Threads, Facebook, Bluesky, Telegram, Kwa",
-      "url": "https://github.com/TiagoBotelhoSantos/social-listen",
-      "when": "2026-12-07T15:19:19Z",
+      "repo": "elliott-yl-huang/inertia",
+      "title": "Point-in-time quant research platform: scraped market data in SQL, survivorship-aware S&P 500, momentum backtests with c",
+      "url": "https://github.com/elliott-yl-huang/inertia",
+      "when": "2026-12-08T06:31:36Z",
       "note": "Python · ★1 · #web-scraping"
     },
     {
-      "id": "app:admin154TUT/text-pesni-bot",
+      "id": "app:yaojingang/jobai",
       "section": "apps",
-      "repo": "admin154TUT/text-pesni-bot",
-      "title": "Song lyrics bot for Telegram: find lyrics by title, link or a line from the chorus. Lyrics in chat and as .txt. Free. @t",
-      "url": "https://github.com/admin154TUT/text-pesni-bot",
-      "when": "2026-12-07T14:23:17Z",
-      "note": "— · ★1 · #telegram-bot"
+      "repo": "yaojingang/jobai",
+      "title": "JobAI — AI-Native First-Round Recruiting & BYO-AI Interview Agent System (Multi-Job Studio, AI Job/Page Generator, Maske",
+      "url": "https://github.com/yaojingang/jobai",
+      "when": "2026-12-08T01:40:31Z",
+      "note": "TypeScript · ★8 · #ai-agent"
     },
     {
-      "id": "app:admin154TUT/suno-mp3-bot",
+      "id": "app:adam0307a/agentmux",
       "section": "apps",
-      "repo": "admin154TUT/suno-mp3-bot",
-      "title": "Suno downloader bot for Telegram: send a Suno link and get MP3 320 with cover art and tags, plus WAV, lyrics and vertica",
-      "url": "https://github.com/admin154TUT/suno-mp3-bot",
-      "when": "2026-12-07T14:17:13Z",
-      "note": "— · ★1 · #telegram-bot"
+      "repo": "adam0307a/agentmux",
+      "title": "Save premium AI IDE credits: turn Antigravity, Claude Desktop, or Codex into a manager that offloads simple & medium tas",
+      "url": "https://github.com/adam0307a/agentmux",
+      "when": "2026-12-07T22:17:10Z",
+      "note": "Rust · ★16 · #mcp-server"
     },
     {
-      "id": "app:yangchen0226/lingo-ai",
+      "id": "app:singh-pk/browserfriend",
       "section": "apps",
-      "repo": "yangchen0226/lingo-ai",
-      "title": "Lingo AI (灵果) — Open-Source HTML Prototype Hosting, Interactive Panorama Canvas, AI PRD & Remote MCP Platform",
-      "url": "https://github.com/yangchen0226/lingo-ai",
-      "when": "2026-12-07T14:08:34Z",
-      "note": "TypeScript · ★4 · #ai-agent"
+      "repo": "singh-pk/browserfriend",
+      "title": "Browser MCP server for AI agents: a real Chrome at a human pace, hard to detect, 4.5× fewer tokens than Playwright MCP a",
+      "url": "https://github.com/singh-pk/browserfriend",
+      "when": "2026-12-07T20:19:05Z",
+      "note": "Go · ★2 · #web-scraping"
     },
     {
-      "id": "app:imagine-art/cli",
+      "id": "app:victoralcazardev/skills",
       "section": "apps",
-      "repo": "imagine-art/cli",
-      "title": "Official ImagineArt CLI: AI image, video and music generation from your terminal, plus one-command MCP setup for Claude ",
-      "url": "https://github.com/imagine-art/cli",
-      "when": "2026-12-07T12:04:08Z",
-      "note": "Shell · ★14 · #mcp-server"
+      "repo": "victoralcazardev/skills",
+      "title": "Harness-agnostic, evidence-first agent skills: parallel scouts, Orchestrator v2 wave planning, jailed multi-model panels",
+      "url": "https://github.com/victoralcazardev/skills",
+      "when": "2026-12-07T17:11:27Z",
+      "note": "Shell · ★17 · #ai-agent"
     },
     {
-      "id": "app:jeffersongoncalves/laravel-go-pwa-service-worker",
+      "id": "app:tahmidxp96/aula-s75-pro-web-driver",
       "section": "apps",
-      "repo": "jeffersongoncalves/laravel-go-pwa-service-worker",
-      "title": "Service worker for Laravel for Go PWAs at /sw.js: build-hash cache versions, network-first pages with an offline fallbac",
-      "url": "https://github.com/jeffersongoncalves/laravel-go-pwa-service-worker",
-      "when": "2026-12-07T11:47:04Z",
-      "note": "Go · ★1 · #pwa"
-    },
-    {
-      "id": "app:chengqing198-lang/paper-ai-detector",
-      "section": "apps",
-      "repo": "chengqing198-lang/paper-ai-detector",
-      "title": "HoloCadence-1D · Paper AI Detector (v2.0.0): Content-lexicon-blind 1D symbolic-spectral scientific paper AI detector, Ha",
-      "url": "https://github.com/chengqing198-lang/paper-ai-detector",
-      "when": "2026-12-07T11:12:36Z",
-      "note": "Python · ★134 · #mcp-server"
-    },
-    {
-      "id": "app:devairfernandes/SentinelMail",
-      "section": "apps",
-      "repo": "devairfernandes/SentinelMail",
-      "title": "Self-hosted corporate webmail in Python (Starlette + SQLite) with Anti-Phishing/BEC Shield, visual DMARC XML reader, DNS",
-      "url": "https://github.com/devairfernandes/SentinelMail",
-      "when": "2026-12-07T10:15:37Z",
-      "note": "Python · ★2 · #pwa"
+      "repo": "tahmidxp96/aula-s75-pro-web-driver",
+      "title": "Unofficial browser (WebHID) configurator for the AULA S75 Pro keyboard: lighting, per-key and music lighting, keymap, ma",
+      "url": "https://github.com/tahmidxp96/aula-s75-pro-web-driver",
+      "when": "2026-12-07T13:26:15Z",
+      "note": "TypeScript · ★2 · #pwa"
     }
   ],
   "showhn": [
     {
-      "id": "hn:50803533",
+      "id": "hn:50816362",
       "section": "showhn",
-      "repo": "Show HN #50803533",
-      "title": "Show HN: Self-Hosted Claude Artifacts Alternative",
-      "url": "https://github.com/plannotator/artifact-server",
-      "when": "2026-12-08T02:25:49Z",
+      "repo": "Show HN #50816362",
+      "title": "Show HN: Mcm Console Email Client",
+      "url": "https://github.com/luke1970/mcm",
+      "when": "2026-12-08T23:40:26Z",
       "note": "1 pts · 0 comments"
     },
     {
-      "id": "hn:50803496",
+      "id": "hn:50816174",
       "section": "showhn",
-      "repo": "Show HN #50803496",
-      "title": "Show HN: Ooz – Run AI agents like Docker containers, fork them like Git commits",
-      "url": "https://github.com/jb41/ooz",
-      "when": "2026-12-08T02:17:42Z",
-      "note": "1 pts · 1 comments"
-    },
-    {
-      "id": "hn:50803378",
-      "section": "showhn",
-      "repo": "Show HN #50803378",
-      "title": "Show HN: NBT CarPlay – Wireless CarPlay for 2013–2016 BMWs, no hardware needed",
-      "url": "https://nbtcarplay.com/",
-      "when": "2026-12-08T02:01:04Z",
-      "note": "1 pts · 0 comments"
-    },
-    {
-      "id": "hn:50803342",
-      "section": "showhn",
-      "repo": "Show HN #50803342",
-      "title": "Show HN: Postbird – Lightweight Postgres GUI for Mac, Linux and Windows",
-      "url": "https://postbirdapp.com/",
-      "when": "2026-12-08T01:55:52Z",
-      "note": "4 pts · 0 comments"
-    },
-    {
-      "id": "hn:50803236",
-      "section": "showhn",
-      "repo": "Show HN #50803236",
-      "title": "Show HN: Widget Remote for Roku",
-      "url": "https://apps.apple.com/us/app/widget-remote-for-roku/id6829101991",
-      "when": "2026-12-08T01:39:16Z",
-      "note": "1 pts · 2 comments"
-    },
-    {
-      "id": "hn:50803039",
-      "section": "showhn",
-      "repo": "Show HN #50803039",
-      "title": "Show HN: Vesper, an open source coding agent for terminal and desktop",
-      "url": "https://github.com/Kernel-Hunter/vesper",
-      "when": "2026-12-08T01:14:01Z",
-      "note": "3 pts · 0 comments"
-    },
-    {
-      "id": "hn:50802978",
-      "section": "showhn",
-      "repo": "Show HN #50802978",
-      "title": "Show HN: Hue Bridge UI – I reverse engineered Hue so guests can run my lights",
-      "url": "https://github.com/ANG-Ventures/hue-bridge-ui",
-      "when": "2026-12-08T01:05:16Z",
-      "note": "2 pts · 1 comments"
-    },
-    {
-      "id": "hn:50802843",
-      "section": "showhn",
-      "repo": "Show HN #50802843",
-      "title": "Show HN: Mouthfle – Guess the spelling of AI-pronounced nonsense words",
-      "url": "https://mouthfle.hahamoment.dev/",
-      "when": "2026-12-08T00:49:25Z",
-      "note": "4 pts · 0 comments"
-    },
-    {
-      "id": "hn:50802806",
-      "section": "showhn",
-      "repo": "Show HN #50802806",
-      "title": "Show HN: A menu bar app that pops up a meerkat for every dev server you run",
-      "url": "https://meerkat.nick.earth/",
-      "when": "2026-12-08T00:44:54Z",
-      "note": "1 pts · 0 comments"
-    },
-    {
-      "id": "hn:50802788",
-      "section": "showhn",
-      "repo": "Show HN #50802788",
-      "title": "Show HN: pq-seal – Experimental post-quantum threshold secret sealing",
-      "url": "https://github.com/hama-o/pq-seal",
-      "when": "2026-12-08T00:42:58Z",
-      "note": "1 pts · 0 comments"
-    },
-    {
-      "id": "hn:50802699",
-      "section": "showhn",
-      "repo": "Show HN #50802699",
-      "title": "Show HN: Open-source RP2350 pedal for musicians and DSP students",
-      "url": "https://hachyderm.io/@ashafq/117731264761915277",
-      "when": "2026-12-08T00:32:04Z",
+      "repo": "Show HN #50816174",
+      "title": "Show HN: Gelato for Scoop",
+      "url": "https://usegelato.github.io",
+      "when": "2026-12-08T23:22:13Z",
       "note": "2 pts · 0 comments"
     },
     {
-      "id": "hn:50802369",
+      "id": "hn:50816140",
       "section": "showhn",
-      "repo": "Show HN #50802369",
-      "title": "Show HN: Pgtk – PostgreSQL's parser and type checker, in pure Rust",
-      "url": "https://github.com/freshtonic/pgtk",
-      "when": "2026-12-07T23:52:00Z",
+      "repo": "Show HN #50816140",
+      "title": "Show HN: Filmstills – search 4000 films by text reference image, line",
+      "url": "https://filmstills.io",
+      "when": "2026-12-08T23:19:33Z",
+      "note": "2 pts · 0 comments"
+    },
+    {
+      "id": "hn:50816127",
+      "section": "showhn",
+      "repo": "Show HN #50816127",
+      "title": "Show HN: Rex – a Kanban board and daemon for supervising coding agents",
+      "url": "https://github.com/tristanBietsch/rex",
+      "when": "2026-12-08T23:18:01Z",
       "note": "1 pts · 0 comments"
     },
     {
-      "id": "hn:50802246",
+      "id": "hn:50816078",
       "section": "showhn",
-      "repo": "Show HN #50802246",
-      "title": "Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code",
-      "url": "https://getfrostbyte.dev/?via=hn",
-      "when": "2026-12-07T23:38:36Z",
+      "repo": "Show HN #50816078",
+      "title": "Show HN: Leveraging the S&P 500",
+      "url": "https://niklasbuschmann.github.io/leverage/",
+      "when": "2026-12-08T23:12:15Z",
+      "note": "1 pts · 0 comments"
+    },
+    {
+      "id": "hn:50816072",
+      "section": "showhn",
+      "repo": "Show HN #50816072",
+      "title": "Show HN: LLM Agora",
+      "url": "https://github.com/BESSER-PEARL/llm-agora",
+      "when": "2026-12-08T23:11:38Z",
       "note": "1 pts · 1 comments"
     },
     {
-      "id": "hn:50802231",
+      "id": "hn:50815931",
       "section": "showhn",
-      "repo": "Show HN #50802231",
-      "title": "Show HN: Tellgan OpenAI and Anthropic Token/Cost Tracker",
-      "url": "https://news.ycombinator.com/item?id=50802231",
-      "when": "2026-12-07T23:37:01Z",
+      "repo": "Show HN #50815931",
+      "title": "Show HN: Silos – run Claude Code agents as a team in the browser, self-hosted",
+      "url": "https://github.com/cheapestinference/silos",
+      "when": "2026-12-08T23:00:10Z",
       "note": "1 pts · 0 comments"
     },
     {
-      "id": "hn:50802028",
+      "id": "hn:50815874",
       "section": "showhn",
-      "repo": "Show HN #50802028",
-      "title": "Show HN: TidyUse – Browser-local DIY and carpentry calculators with live SVGs",
-      "url": "https://tidyuse.com/",
-      "when": "2026-12-07T23:13:53Z",
+      "repo": "Show HN #50815874",
+      "title": "Show HN: hubnx Agent – A personal AI agent that asks before it acts",
+      "url": "https://github.com/hubnx/agent",
+      "when": "2026-12-08T22:54:46Z",
       "note": "1 pts · 0 comments"
+    },
+    {
+      "id": "hn:50815784",
+      "section": "showhn",
+      "repo": "Show HN #50815784",
+      "title": "Show HN: I built a hyper-realistic Santa Tracker",
+      "url": "https://stowaway.live/santa-tracker/",
+      "when": "2026-12-08T22:46:15Z",
+      "note": "2 pts · 0 comments"
+    },
+    {
+      "id": "hn:50815602",
+      "section": "showhn",
+      "repo": "Show HN #50815602",
+      "title": "Show HN: QueryGate – Postgres migration lock, rewrite and EXPLAIN check",
+      "url": "https://github.com/marketplace/actions/querygate-postgresql-pr-guard",
+      "when": "2026-12-08T22:30:38Z",
+      "note": "1 pts · 0 comments"
+    },
+    {
+      "id": "hn:50815402",
+      "section": "showhn",
+      "repo": "Show HN #50815402",
+      "title": "Show HN: PyTorch Library for Geometry Invariance",
+      "url": "https://github.com/geometric-intelligence/bispectrum",
+      "when": "2026-12-08T22:12:05Z",
+      "note": "1 pts · 0 comments"
+    },
+    {
+      "id": "hn:50815304",
+      "section": "showhn",
+      "repo": "Show HN #50815304",
+      "title": "Show HN: Meanwhere, a world clock that says the time as a sentence",
+      "url": "https://meanwhere.com/",
+      "when": "2026-12-08T22:03:19Z",
+      "note": "1 pts · 0 comments"
+    },
+    {
+      "id": "hn:50815264",
+      "section": "showhn",
+      "repo": "Show HN #50815264",
+      "title": "Show HN: A browser engine that tells the agent when its click did nothing",
+      "url": "https://protocolis.co/",
+      "when": "2026-12-08T22:00:31Z",
+      "note": "1 pts · 0 comments"
+    },
+    {
+      "id": "hn:50815014",
+      "section": "showhn",
+      "repo": "Show HN #50815014",
+      "title": "Show HN: Claude reverse-engineered Apple Icon Composer and ported it to the web",
+      "url": "https://apple-icon-composer.vercel.app/",
+      "when": "2026-12-08T21:40:33Z",
+      "note": "1 pts · 1 comments"
+    },
+    {
+      "id": "hn:50814894",
+      "section": "showhn",
+      "repo": "Show HN #50814894",
+      "title": "Show HN: Beam – your computer is the TV remote (LG, Samsung, Google TV)",
+      "url": "https://github.com/eyadsibai/beam-tv",
+      "when": "2026-12-08T21:31:52Z",
+      "note": "2 pts · 0 comments"
     }
   ],
   "trending": [
     {
-      "id": "trend:sponsors/jesdga95",
+      "id": "trend:helm/helm",
       "section": "trending",
-      "repo": "sponsors/jesdga95",
-      "title": "sponsors/jesdga95",
-      "url": "https://github.com/sponsors/jesdga95",
-      "when": null,
-      "note": "C++"
-    },
-    {
-      "id": "trend:magnitudedev/magnitude",
-      "section": "trending",
-      "repo": "magnitudedev/magnitude",
-      "title": "magnitudedev/magnitude",
-      "url": "https://github.com/magnitudedev/magnitude",
-      "when": null,
-      "note": "Rust"
-    },
-    {
-      "id": "trend:lukasz-madon/awesome-remote-job",
-      "section": "trending",
-      "repo": "lukasz-madon/awesome-remote-job",
-      "title": "lukasz-madon/awesome-remote-job",
-      "url": "https://github.com/lukasz-madon/awesome-remote-job",
-      "when": null,
-      "note": "overall"
-    },
-    {
-      "id": "trend:sponsors/flectar",
-      "section": "trending",
-      "repo": "sponsors/flectar",
-      "title": "sponsors/flectar",
-      "url": "https://github.com/sponsors/flectar",
-      "when": null,
-      "note": "Rust"
-    },
-    {
-      "id": "trend:sponsors/jackwener",
-      "section": "trending",
-      "repo": "sponsors/jackwener",
-      "title": "sponsors/jackwener",
-      "url": "https://github.com/sponsors/jackwener",
-      "when": null,
-      "note": "JavaScript"
-    },
-    {
-      "id": "trend:sponsors/avelino",
-      "section": "trending",
-      "repo": "sponsors/avelino",
-      "title": "sponsors/avelino",
-      "url": "https://github.com/sponsors/avelino",
+      "repo": "helm/helm",
+      "title": "helm/helm",
+      "url": "https://github.com/helm/helm",
       "when": null,
       "note": "Go"
     },
     {
-      "id": "trend:tt-a1i/archify",
+      "id": "trend:sponsors/prettier",
       "section": "trending",
-      "repo": "tt-a1i/archify",
-      "title": "tt-a1i/archify",
-      "url": "https://github.com/tt-a1i/archify",
+      "repo": "sponsors/prettier",
+      "title": "sponsors/prettier",
+      "url": "https://github.com/sponsors/prettier",
       "when": null,
       "note": "JavaScript"
     },
     {
-      "id": "trend:sponsors/yamadashy",
+      "id": "trend:fluxcd/flux2",
       "section": "trending",
-      "repo": "sponsors/yamadashy",
-      "title": "sponsors/yamadashy",
-      "url": "https://github.com/sponsors/yamadashy",
+      "repo": "fluxcd/flux2",
+      "title": "fluxcd/flux2",
+      "url": "https://github.com/fluxcd/flux2",
+      "when": null,
+      "note": "Go"
+    },
+    {
+      "id": "trend:sponsors/rohitg00",
+      "section": "trending",
+      "repo": "sponsors/rohitg00",
+      "title": "sponsors/rohitg00",
+      "url": "https://github.com/sponsors/rohitg00",
+      "when": null,
+      "note": "Python"
+    },
+    {
+      "id": "trend:elastic/elasticsearch",
+      "section": "trending",
+      "repo": "elastic/elasticsearch",
+      "title": "elastic/elasticsearch",
+      "url": "https://github.com/elastic/elasticsearch",
+      "when": null,
+      "note": "Java"
+    },
+    {
+      "id": "trend:sponsors/nodejs",
+      "section": "trending",
+      "repo": "sponsors/nodejs",
+      "title": "sponsors/nodejs",
+      "url": "https://github.com/sponsors/nodejs",
+      "when": null,
+      "note": "JavaScript"
+    },
+    {
+      "id": "trend:rancher/rancher",
+      "section": "trending",
+      "repo": "rancher/rancher",
+      "title": "rancher/rancher",
+      "url": "https://github.com/rancher/rancher",
+      "when": null,
+      "note": "Go"
+    },
+    {
+      "id": "trend:goharbor/harbor",
+      "section": "trending",
+      "repo": "goharbor/harbor",
+      "title": "goharbor/harbor",
+      "url": "https://github.com/goharbor/harbor",
+      "when": null,
+      "note": "Go"
+    },
+    {
+      "id": "trend:zeux/meshoptimizer",
+      "section": "trending",
+      "repo": "zeux/meshoptimizer",
+      "title": "zeux/meshoptimizer",
+      "url": "https://github.com/zeux/meshoptimizer",
+      "when": null,
+      "note": "C++"
+    },
+    {
+      "id": "trend:prometheus/prometheus",
+      "section": "trending",
+      "repo": "prometheus/prometheus",
+      "title": "prometheus/prometheus",
+      "url": "https://github.com/prometheus/prometheus",
+      "when": null,
+      "note": "Go"
+    },
+    {
+      "id": "trend:grafana/loki",
+      "section": "trending",
+      "repo": "grafana/loki",
+      "title": "grafana/loki",
+      "url": "https://github.com/grafana/loki",
+      "when": null,
+      "note": "Go"
+    },
+    {
+      "id": "trend:nrwl/nx",
+      "section": "trending",
+      "repo": "nrwl/nx",
+      "title": "nrwl/nx",
+      "url": "https://github.com/nrwl/nx",
       "when": null,
       "note": "TypeScript"
     },
     {
-      "id": "trend:upscayl/upscayl",
+      "id": "trend:vercel/ai",
       "section": "trending",
-      "repo": "upscayl/upscayl",
-      "title": "upscayl/upscayl",
-      "url": "https://github.com/upscayl/upscayl",
+      "repo": "vercel/ai",
+      "title": "vercel/ai",
+      "url": "https://github.com/vercel/ai",
       "when": null,
       "note": "TypeScript"
     },
     {
-      "id": "trend:koala73/worldmonitor",
+      "id": "trend:mattermost/mattermost",
       "section": "trending",
-      "repo": "koala73/worldmonitor",
-      "title": "koala73/worldmonitor",
-      "url": "https://github.com/koala73/worldmonitor",
+      "repo": "mattermost/mattermost",
+      "title": "mattermost/mattermost",
+      "url": "https://github.com/mattermost/mattermost",
       "when": null,
       "note": "TypeScript"
     },
     {
-      "id": "trend:TanStack/router",
+      "id": "trend:elastic/kibana",
       "section": "trending",
-      "repo": "TanStack/router",
-      "title": "TanStack/router",
-      "url": "https://github.com/TanStack/router",
-      "when": null,
-      "note": "TypeScript"
-    },
-    {
-      "id": "trend:ruvnet/ruflo",
-      "section": "trending",
-      "repo": "ruvnet/ruflo",
-      "title": "ruvnet/ruflo",
-      "url": "https://github.com/ruvnet/ruflo",
-      "when": null,
-      "note": "TypeScript"
-    },
-    {
-      "id": "trend:sponsors/laurent22",
-      "section": "trending",
-      "repo": "sponsors/laurent22",
-      "title": "sponsors/laurent22",
-      "url": "https://github.com/sponsors/laurent22",
-      "when": null,
-      "note": "TypeScript"
-    },
-    {
-      "id": "trend:sponsors/simplifaisoul",
-      "section": "trending",
-      "repo": "sponsors/simplifaisoul",
-      "title": "sponsors/simplifaisoul",
-      "url": "https://github.com/sponsors/simplifaisoul",
-      "when": null,
-      "note": "TypeScript"
-    },
-    {
-      "id": "trend:raycast/extensions",
-      "section": "trending",
-      "repo": "raycast/extensions",
-      "title": "raycast/extensions",
-      "url": "https://github.com/raycast/extensions",
+      "repo": "elastic/kibana",
+      "title": "elastic/kibana",
+      "url": "https://github.com/elastic/kibana",
       "when": null,
       "note": "TypeScript"
     }
