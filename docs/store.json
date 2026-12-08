@@ -1,6 +1,213 @@
 {
   "apps": [
     {
+      "id": "app:seros66/multi-messenger-channel-bot",
+      "name": "multi-messenger-channel-bot",
+      "repo": "seros66/multi-messenger-channel-bot",
+      "desc": "ربات مدیریت کانال تلگرام با PHP و انتشار هم‌زمان در بله، ایتا و روبیکا (مولتی پیام‌رسان) - سیروس شکاری | PHP Telegram Ch",
+      "url": "https://github.com/seros66/multi-messenger-channel-bot",
+      "when": "2026-12-07T19:56:31Z",
+      "note": "PHP · ★1 · #telegram-bot"
+    },
+    {
+      "id": "app:Code80123/comptabilite-des-heures",
+      "name": "comptabilite-des-heures",
+      "repo": "Code80123/comptabilite-des-heures",
+      "desc": "Comptabilité des heures — suivi du temps personnel, en français, hors-ligne. Application web autonome et exécutable Wind",
+      "url": "https://github.com/Code80123/comptabilite-des-heures",
+      "when": "2026-12-07T19:45:14Z",
+      "note": "HTML · ★1 · #pwa"
+    },
+    {
+      "id": "app:jklhlil01/learn-deepseek-harness",
+      "name": "learn-deepseek-harness",
+      "repo": "jklhlil01/learn-deepseek-harness",
+      "desc": "AI Agent（智能体）入门与 DeepSeek Harness 10 章中文实战教程：从零手写插件内核、权限审批、对话树、上下文压缩、沙箱、Skills/MCP、自我进化，免 API Key 在线体验 | Learn AI Agent ",
+      "url": "https://github.com/jklhlil01/learn-deepseek-harness",
+      "when": "2026-12-07T19:32:28Z",
+      "note": "TypeScript · ★3 · #ai-agent"
+    },
+    {
+      "id": "app:gm0682020-hue/subflow-cf",
+      "name": "subflow-cf",
+      "repo": "gm0682020-hue/subflow-cf",
+      "desc": "Cloudflare Workers, Durable Objects SQLite & Pages native port of SubFlow — Telegram Bot, Zero-Leak Mini App & Bilingual",
+      "url": "https://github.com/gm0682020-hue/subflow-cf",
+      "when": "2026-12-07T19:07:58Z",
+      "note": "TypeScript · ★1 · #telegram-bot"
+    },
+    {
+      "id": "app:PrithvishSaran/Daemon",
+      "name": "Daemon",
+      "repo": "PrithvishSaran/Daemon",
+      "desc": "An always-on, self-improving, all-purpose agent OS that works as your IT department. Built for long-running jobs: it wat",
+      "url": "https://github.com/PrithvishSaran/Daemon",
+      "when": "2026-12-07T18:53:06Z",
+      "note": "TypeScript · ★3 · #telegram-bot"
+    },
+    {
+      "id": "app:realmarketlabs/realmarket-competitors",
+      "name": "realmarket-competitors",
+      "repo": "realmarketlabs/realmarket-competitors",
+      "desc": "See who already sells what you sell, how they pitch it, and what they changed this week. CLI + Claude skill.",
+      "url": "https://github.com/realmarketlabs/realmarket-competitors",
+      "when": "2026-12-07T18:51:38Z",
+      "note": "Python · ★1 · #web-scraping"
+    },
+    {
+      "id": "app:roycruse/Homeassistant-Antigravity-Live",
+      "name": "Homeassistant-Antigravity-Live",
+      "repo": "roycruse/Homeassistant-Antigravity-Live",
+      "desc": "Real-time Gemini Live voice, live camera, and Google Antigravity CLI engineering bridge for Home Assistant (HACS-ready)",
+      "url": "https://github.com/roycruse/Homeassistant-Antigravity-Live",
+      "when": "2026-12-07T17:09:44Z",
+      "note": "Python · ★3 · #pwa"
+    },
+    {
+      "id": "app:TiagoBotelhoSantos/social-listen",
+      "name": "social-listen",
+      "repo": "TiagoBotelhoSantos/social-listen",
+      "desc": "Read what people say across 22 sources (Reddit, TikTok, YouTube, X, Instagram, Threads, Facebook, Bluesky, Telegram, Kwa",
+      "url": "https://github.com/TiagoBotelhoSantos/social-listen",
+      "when": "2026-12-07T15:19:19Z",
+      "note": "Python · ★1 · #web-scraping"
+    },
+    {
+      "id": "app:admin154TUT/text-pesni-bot",
+      "name": "text-pesni-bot",
+      "repo": "admin154TUT/text-pesni-bot",
+      "desc": "Song lyrics bot for Telegram: find lyrics by title, link or a line from the chorus. Lyrics in chat and as .txt. Free. @t",
+      "url": "https://github.com/admin154TUT/text-pesni-bot",
+      "when": "2026-12-07T14:23:17Z",
+      "note": "— · ★1 · #telegram-bot"
+    },
+    {
+      "id": "app:admin154TUT/suno-mp3-bot",
+      "name": "suno-mp3-bot",
+      "repo": "admin154TUT/suno-mp3-bot",
+      "desc": "Suno downloader bot for Telegram: send a Suno link and get MP3 320 with cover art and tags, plus WAV, lyrics and vertica",
+      "url": "https://github.com/admin154TUT/suno-mp3-bot",
+      "when": "2026-12-07T14:17:13Z",
+      "note": "— · ★1 · #telegram-bot"
+    },
+    {
+      "id": "app:yangchen0226/lingo-ai",
+      "name": "lingo-ai",
+      "repo": "yangchen0226/lingo-ai",
+      "desc": "Lingo AI (灵果) — Open-Source HTML Prototype Hosting, Interactive Panorama Canvas, AI PRD & Remote MCP Platform",
+      "url": "https://github.com/yangchen0226/lingo-ai",
+      "when": "2026-12-07T14:08:34Z",
+      "note": "TypeScript · ★4 · #ai-agent"
+    },
+    {
+      "id": "app:imagine-art/cli",
+      "name": "cli",
+      "repo": "imagine-art/cli",
+      "desc": "Official ImagineArt CLI: AI image, video and music generation from your terminal, plus one-command MCP setup for Claude ",
+      "url": "https://github.com/imagine-art/cli",
+      "when": "2026-12-07T12:04:08Z",
+      "note": "Shell · ★14 · #mcp-server"
+    },
+    {
+      "id": "app:jeffersongoncalves/laravel-go-pwa-service-worker",
+      "name": "laravel-go-pwa-service-worker",
+      "repo": "jeffersongoncalves/laravel-go-pwa-service-worker",
+      "desc": "Service worker for Laravel for Go PWAs at /sw.js: build-hash cache versions, network-first pages with an offline fallbac",
+      "url": "https://github.com/jeffersongoncalves/laravel-go-pwa-service-worker",
+      "when": "2026-12-07T11:47:04Z",
+      "note": "Go · ★1 · #pwa"
+    },
+    {
+      "id": "app:chengqing198-lang/paper-ai-detector",
+      "name": "paper-ai-detector",
+      "repo": "chengqing198-lang/paper-ai-detector",
+      "desc": "HoloCadence-1D · Paper AI Detector (v2.0.0): Content-lexicon-blind 1D symbolic-spectral scientific paper AI detector, Ha",
+      "url": "https://github.com/chengqing198-lang/paper-ai-detector",
+      "when": "2026-12-07T11:12:36Z",
+      "note": "Python · ★134 · #mcp-server"
+    },
+    {
+      "id": "app:devairfernandes/SentinelMail",
+      "name": "SentinelMail",
+      "repo": "devairfernandes/SentinelMail",
+      "desc": "Self-hosted corporate webmail in Python (Starlette + SQLite) with Anti-Phishing/BEC Shield, visual DMARC XML reader, DNS",
+      "url": "https://github.com/devairfernandes/SentinelMail",
+      "when": "2026-12-07T10:15:37Z",
+      "note": "Python · ★2 · #pwa"
+    },
+    {
+      "id": "app:Misty-Star/OpenWangShen",
+      "name": "OpenWangShen",
+      "repo": "Misty-Star/OpenWangShen",
+      "desc": "面向 AI Agent 与本地终端的开源校招网申（WangShen）自动化引擎：基于可溯源本地档案与持久化 Chromium 完成北森、Moka 等网申表单自动填写与复核",
+      "url": "https://github.com/Misty-Star/OpenWangShen",
+      "when": "2026-12-07T08:55:09Z",
+      "note": "TypeScript · ★3 · #ai-agent"
+    },
+    {
+      "id": "app:MENGUEDAVIS/scrapy-context-dev",
+      "name": "scrapy-context-dev",
+      "repo": "MENGUEDAVIS/scrapy-context-dev",
+      "desc": "An independent Scrapy download handler with keyless web extraction, optional API key authentication, and OAuth support t",
+      "url": "https://github.com/MENGUEDAVIS/scrapy-context-dev",
+      "when": "2026-12-07T07:26:20Z",
+      "note": "Python · ★3 · #web-scraping"
+    },
+    {
+      "id": "app:florichdev/wb-fbs-stocks-sync",
+      "name": "wb-fbs-stocks-sync",
+      "repo": "florichdev/wb-fbs-stocks-sync",
+      "desc": "Fault-tolerant Wildberries API v3 FBS stock sync & Chestny ZNAK (SGTIN) marking service with FastAPI dashboard, 409 batc",
+      "url": "https://github.com/florichdev/wb-fbs-stocks-sync",
+      "when": "2026-12-07T05:29:37Z",
+      "note": "Python · ★5 · #automation"
+    },
+    {
+      "id": "app:Mahmoud-K-tech/Trendyol-Laptop-Price-Scraper",
+      "name": "Trendyol-Laptop-Price-Scraper",
+      "repo": "Mahmoud-K-tech/Trendyol-Laptop-Price-Scraper",
+      "desc": "Automated web scraper and REST API for tracking laptop prices on Trendyol, built with Scrapy, FastAPI and MongoDB.",
+      "url": "https://github.com/Mahmoud-K-tech/Trendyol-Laptop-Price-Scraper",
+      "when": "2026-12-07T04:17:20Z",
+      "note": "Python · ★1 · #web-scraping"
+    },
+    {
+      "id": "app:heebots/plain-notes",
+      "name": "plain-notes",
+      "repo": "heebots/plain-notes",
+      "desc": "A minimal, open-source, local-first note app with cross-device sync using your own cloud storage.",
+      "url": "https://github.com/heebots/plain-notes",
+      "when": "2026-12-07T03:32:08Z",
+      "note": "JavaScript · ★2 · #pwa"
+    },
+    {
+      "id": "app:liebridunin1973/meshmuse",
+      "name": "meshmuse",
+      "repo": "liebridunin1973/meshmuse",
+      "desc": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in y",
+      "url": "https://github.com/liebridunin1973/meshmuse",
+      "when": "2026-12-07T01:16:07Z",
+      "note": "— · ★449 · #mcp-server"
+    },
+    {
+      "id": "app:moritzfuch1/gh-trending-calc",
+      "name": "gh-trending-calc",
+      "repo": "moritzfuch1/gh-trending-calc",
+      "desc": "2026 GitHub Trending daily/weekly velocity thresholds, fork-ratio skew checker, stdio MCP server, and MIT benchmark data",
+      "url": "https://github.com/moritzfuch1/gh-trending-calc",
+      "when": "2026-12-06T20:14:26Z",
+      "note": "TypeScript · ★54 · #mcp-server"
+    },
+    {
+      "id": "app:m0ney0nline7arn-afk/product-data-scraper",
+      "name": "product-data-scraper",
+      "repo": "m0ney0nline7arn-afk/product-data-scraper",
+      "desc": "Python web scraper for automated product data extraction, processing, validation, and CSV/Excel export.",
+      "url": "https://github.com/m0ney0nline7arn-afk/product-data-scraper",
+      "when": "2026-12-06T18:37:59Z",
+      "note": "Python · ★1 · #web-scraping"
+    },
+    {
       "id": "app:TarelGo/tarelgo-aia-plugins",
       "name": "tarelgo-aia-plugins",
       "repo": "TarelGo/tarelgo-aia-plugins",
@@ -8,6 +215,51 @@
       "url": "https://github.com/TarelGo/tarelgo-aia-plugins",
       "when": "2026-12-06T17:34:18Z",
       "note": "Python · ★1 · #telegram-bot"
+    },
+    {
+      "id": "app:rickcrawford/agentpad",
+      "name": "agentpad",
+      "repo": "rickcrawford/agentpad",
+      "desc": "Live hardware deck for AI coding agents on Logitech MX Creative Console (Keypad + Dialpad). Monitor Claude Code, Codex, ",
+      "url": "https://github.com/rickcrawford/agentpad",
+      "when": "2026-12-06T17:21:43Z",
+      "note": "C# · ★9 · #mcp-server"
+    },
+    {
+      "id": "app:ouruocun-dotcom/raw-rag-agent-memory",
+      "name": "raw-rag-agent-memory",
+      "repo": "ouruocun-dotcom/raw-rag-agent-memory",
+      "desc": "Offline Raw-RAG long-term memory skill and MCP server for Antigravity, Claude Code, and Codex. Built on SQLite FTS5, loc",
+      "url": "https://github.com/ouruocun-dotcom/raw-rag-agent-memory",
+      "when": "2026-12-06T17:02:53Z",
+      "note": "Python · ★11 · #mcp-server"
+    },
+    {
+      "id": "app:PolcioHubi/bmw-ai-bridge",
+      "name": "bmw-ai-bridge",
+      "repo": "PolcioHubi/bmw-ai-bridge",
+      "desc": "Native Windows AI MCP bridge for BMW E-Sys 25.10, PSdZData 4.62, ISTA+ 4.62 & EDIABAS 7.7.3 with SafetyGate & Zero-Write",
+      "url": "https://github.com/PolcioHubi/bmw-ai-bridge",
+      "when": "2026-12-06T16:59:28Z",
+      "note": "Python · ★14 · #mcp-server"
+    },
+    {
+      "id": "app:resolvrlabs/cloudflare-jsd",
+      "name": "cloudflare-jsd",
+      "repo": "resolvrlabs/cloudflare-jsd",
+      "desc": "Solve Cloudflare JavaScript Detections (JSD) without a browser.",
+      "url": "https://github.com/resolvrlabs/cloudflare-jsd",
+      "when": "2026-12-06T15:51:02Z",
+      "note": "JavaScript · ★4 · #web-scraping"
+    },
+    {
+      "id": "app:DejavuMoe/tgseek",
+      "name": "tgseek",
+      "repo": "DejavuMoe/tgseek",
+      "desc": "Security-first Telegram group AI assistant: AI join verification, natural-language moderation, scoped RBAC, isolated mem",
+      "url": "https://github.com/DejavuMoe/tgseek",
+      "when": "2026-12-06T15:48:55Z",
+      "note": "TypeScript · ★1 · #telegram-bot"
     },
     {
       "id": "app:ill520/TgPhotoLy",
@@ -28,6 +280,15 @@
       "note": "HTML · ★3 · #pwa"
     },
     {
+      "id": "app:xuorig/orbital",
+      "name": "orbital",
+      "repo": "xuorig/orbital",
+      "desc": "A review pane for the Rex terminal: browse your AI agent's diff, comment on lines, and send the review back to the agent",
+      "url": "https://github.com/xuorig/orbital",
+      "when": "2026-12-06T15:13:36Z",
+      "note": "Rust · ★5 · #ai-agent"
+    },
+    {
       "id": "app:piperland/priced",
       "name": "priced",
       "repo": "piperland/priced",
@@ -37,6 +298,33 @@
       "note": "Go · ★1 · #web-scraping"
     },
     {
+      "id": "app:mocasus/relay-hub",
+      "name": "relay-hub",
+      "repo": "mocasus/relay-hub",
+      "desc": "Self-hosted multi-platform auto-post hub routing X and RSS feeds to WhatsApp Channels, Telegram, and Discord",
+      "url": "https://github.com/mocasus/relay-hub",
+      "when": "2026-12-06T13:46:05Z",
+      "note": "TypeScript · ★8 · #automation"
+    },
+    {
+      "id": "app:globus22/kadr-studio",
+      "name": "kadr-studio",
+      "repo": "globus22/kadr-studio",
+      "desc": "Локальная студия коротких видео. Сценарий, монтаж, одобрение и проверка публикаций. Шаблон для запуска каналов на разные",
+      "url": "https://github.com/globus22/kadr-studio",
+      "when": "2026-12-06T13:16:09Z",
+      "note": "Python · ★1 · #telegram-bot"
+    },
+    {
+      "id": "app:lijingyuan719-maker/link-hub",
+      "name": "link-hub",
+      "repo": "lijingyuan719-maker/link-hub",
+      "desc": "Self-hosted multi-device AI Agent hub & low-bandwidth H.264/WebRTC remote desktop. Control Mac, Windows & Linux from pho",
+      "url": "https://github.com/lijingyuan719-maker/link-hub",
+      "when": "2026-12-06T13:04:49Z",
+      "note": "JavaScript · ★1 · #pwa"
+    },
+    {
       "id": "app:Yottasaboom74/topaz-gigapixel",
       "name": "topaz-gigapixel",
       "repo": "Yottasaboom74/topaz-gigapixel",
@@ -44,6 +332,69 @@
       "url": "https://github.com/Yottasaboom74/topaz-gigapixel",
       "when": "2026-12-06T12:35:20Z",
       "note": "C · ★16 · #automation"
+    },
+    {
+      "id": "app:ZWQMQ/VPS-Sale-Keywords-Rss",
+      "name": "VPS-Sale-Keywords-Rss",
+      "repo": "ZWQMQ/VPS-Sale-Keywords-Rss",
+      "desc": "多源 RSS 关键词监控 + AI 行情分析：NodeSeek / SB.SB / V2EX / LowEndTalk / NodeLoc 交易帖",
+      "url": "https://github.com/ZWQMQ/VPS-Sale-Keywords-Rss",
+      "when": "2026-12-06T12:28:58Z",
+      "note": "Python · ★1 · #telegram-bot"
+    },
+    {
+      "id": "app:li-yazhou/tau",
+      "name": "tau",
+      "repo": "li-yazhou/tau",
+      "desc": "Tau (τ = 2π) — a minimal, hackable personal Agent Harness (1 runtime dep: zod).",
+      "url": "https://github.com/li-yazhou/tau",
+      "when": "2026-12-06T12:21:33Z",
+      "note": "TypeScript · ★3 · #ai-agent"
+    },
+    {
+      "id": "app:yangslhappy/NinebotDebug-web",
+      "name": "NinebotDebug-web",
+      "repo": "yangslhappy/NinebotDebug-web",
+      "desc": "九号电动车浏览器调试工具：固件刷写 / 电池容量标定 / 灯条颜色 / 寄存器调试（Web Bluetooth，无需装 App）",
+      "url": "https://github.com/yangslhappy/NinebotDebug-web",
+      "when": "2026-12-06T12:06:53Z",
+      "note": "TypeScript · ★10 · #pwa"
+    },
+    {
+      "id": "app:MohamedFekryyy/pintaste",
+      "name": "pintaste",
+      "repo": "MohamedFekryyy/pintaste",
+      "desc": "Pinterest MCP server + CLI that turns any public Pinterest profile, board, or section into design taste for coding agent",
+      "url": "https://github.com/MohamedFekryyy/pintaste",
+      "when": "2026-12-06T11:58:58Z",
+      "note": "TypeScript · ★9 · #mcp-server"
+    },
+    {
+      "id": "app:chanlyccc/AutoMedia-Agent",
+      "name": "AutoMedia-Agent",
+      "repo": "chanlyccc/AutoMedia-Agent",
+      "desc": "Local-first AI workspace for Xiaohongshu (RedNote) research, content creation, and controlled publishing. 小红书 AI 调研与创作工作",
+      "url": "https://github.com/chanlyccc/AutoMedia-Agent",
+      "when": "2026-12-06T11:52:52Z",
+      "note": "Python · ★46 · #ai-agent"
+    },
+    {
+      "id": "app:chanlyccc/VibeFilming",
+      "name": "VibeFilming",
+      "repo": "chanlyccc/VibeFilming",
+      "desc": "VibeFilming 2.0 · AI music video director for beat-synced edits and lyric captions. Route shots through Seedance, Blende",
+      "url": "https://github.com/chanlyccc/VibeFilming",
+      "when": "2026-12-06T11:51:33Z",
+      "note": "Python · ★46 · #ai-agent"
+    },
+    {
+      "id": "app:DreamShadowComplete/UFT-One-Download-Windows-11-Setup-2026",
+      "name": "UFT-One-Download-Windows-11-Setup-2026",
+      "repo": "DreamShadowComplete/UFT-One-Download-Windows-11-Setup-2026",
+      "desc": "uft one automation testing setup windows — UFT One for Windows 11 and 10. Direct download, install steps and setup guide",
+      "url": "https://github.com/DreamShadowComplete/UFT-One-Download-Windows-11-Setup-2026",
+      "when": "2026-12-06T11:38:12Z",
+      "note": "— · ★7 · #automation"
     },
     {
       "id": "app:jzPPP3333/MailLite",
@@ -64,6 +415,24 @@
       "note": "TypeScript · ★27 · #ai-agent"
     },
     {
+      "id": "app:CatEacc/android-remote",
+      "name": "android-remote",
+      "repo": "CatEacc/android-remote",
+      "desc": "零依赖开源全平台 60 FPS 远控与 Computer-Use + Phone-Use AI MCP 平台：Win/macOS/Ubuntu/Debian/Android 互控、DXGI 硬编防堆帧、手势与窗口切换、18 个 AI MCP",
+      "url": "https://github.com/CatEacc/android-remote",
+      "when": "2026-12-06T06:30:38Z",
+      "note": "HTML · ★17 · #ai-agent"
+    },
+    {
+      "id": "app:os233/ok-pp",
+      "name": "ok-pp",
+      "repo": "os233/ok-pp",
+      "desc": "《星布谷地》(Petit Planet / PP) 国际服 Windows 后台自动化脚本与辅助工具，基于 ok-script 与 OnnxOCR。Petit Planet global server automation bot & sc",
+      "url": "https://github.com/os233/ok-pp",
+      "when": "2026-12-06T06:18:33Z",
+      "note": "Python · ★3 · #automation"
+    },
+    {
       "id": "app:jinghan-yu/personalAIstudio",
       "name": "personalAIstudio",
       "repo": "jinghan-yu/personalAIstudio",
@@ -71,6 +440,24 @@
       "url": "https://github.com/jinghan-yu/personalAIstudio",
       "when": "2026-12-06T06:00:55Z",
       "note": "TypeScript · ★3 · #pwa"
+    },
+    {
+      "id": "app:quensol/MaaDeltaForce",
+      "name": "MaaDeltaForce",
+      "repo": "quensol/MaaDeltaForce",
+      "desc": "《三角洲行动》特勤处后台自动收菜与制造工具，基于 MaaFramework + PP-OCRv6 + WebView2 后台云游戏 + PySide6 Fluent GUI，支持实时最高时薪规划、满仓安全保护与免依赖便携运行",
+      "url": "https://github.com/quensol/MaaDeltaForce",
+      "when": "2026-12-06T04:23:33Z",
+      "note": "Python · ★18 · #automation"
+    },
+    {
+      "id": "app:csa7mdm/a2a-gateway",
+      "name": "a2a-gateway",
+      "repo": "csa7mdm/a2a-gateway",
+      "desc": "Lean, production-grade Rust A2A Edge Gateway with strict JSON/CSRF defense, SSE streaming proxy, Mizan zero-PII telemetr",
+      "url": "https://github.com/csa7mdm/a2a-gateway",
+      "when": "2026-12-06T04:18:52Z",
+      "note": "Rust · ★17 · #mcp-server"
     },
     {
       "id": "app:smokecrickettype/Ink-Game-Autofarm-Portable",
@@ -98,6 +485,15 @@
       "url": "https://github.com/Routeaucanal/Ink-Game-Autofarm",
       "when": "2026-12-06T00:05:45Z",
       "note": "— · ★89 · #automation"
+    },
+    {
+      "id": "app:krewbot-organization/LocalMuse",
+      "name": "LocalMuse",
+      "repo": "krewbot-organization/LocalMuse",
+      "desc": "KrewBot: the free, open-source Meta Muse alternative that lives on your Mac. Email, calendar, flights and errands, with ",
+      "url": "https://github.com/krewbot-organization/LocalMuse",
+      "when": "2026-12-06T00:02:24Z",
+      "note": "TypeScript · ★5 · #ai-agent"
     },
     {
       "id": "app:dark-ps/Titan",
@@ -1403,403 +1799,7 @@
       "url": "https://github.com/Ajimati/face-search-toolkit",
       "when": "2026-11-30T23:05:14Z",
       "note": "— · ★1 · #web-scraping"
-    },
-    {
-      "id": "app:4Guskin4/face-search-toolkit",
-      "name": "face-search-toolkit",
-      "repo": "4Guskin4/face-search-toolkit",
-      "desc": "Reverse face search notes and checklists: photos, public records and verification order. Companion notes for FaceSeek.",
-      "url": "https://github.com/4Guskin4/face-search-toolkit",
-      "when": "2026-11-30T23:04:57Z",
-      "note": "— · ★1 · #web-scraping"
-    },
-    {
-      "id": "app:BoyKa74/Vu_AI_Everything",
-      "name": "Vu_AI_Everything",
-      "repo": "BoyKa74/Vu_AI_Everything",
-      "desc": "A living, bilingual catalog of 255 AI skills, agents, MCP servers, tools and resources across 23 fields. 25 resource typ",
-      "url": "https://github.com/BoyKa74/Vu_AI_Everything",
-      "when": "2026-11-30T17:03:06Z",
-      "note": "JavaScript · ★3 · #automation"
-    },
-    {
-      "id": "app:Nour-yahyaoui/stackpower",
-      "name": "stackpower",
-      "repo": "Nour-yahyaoui/stackpower",
-      "desc": "Your company memory, data center, and workflow forge. StackPower is an early demo of a workspace for exploring company k",
-      "url": "https://github.com/Nour-yahyaoui/stackpower",
-      "when": "2026-11-30T16:49:35Z",
-      "note": "Rust · ★4 · #automation"
-    },
-    {
-      "id": "app:Faizan-khan144/medigyo",
-      "name": "medigyo",
-      "repo": "Faizan-khan144/medigyo",
-      "desc": "Read the ingredient, not just the brand - on-device medicine pack scanner for Pakistan with duplicate-ingredient and int",
-      "url": "https://github.com/Faizan-khan144/medigyo",
-      "when": "2026-11-30T16:07:09Z",
-      "note": "TypeScript · ★2 · #pwa"
-    },
-    {
-      "id": "app:Zune2004/diagramsmith",
-      "name": "diagramsmith",
-      "repo": "Zune2004/diagramsmith",
-      "desc": "Diagrams from any AI agent, drawn locally: Mermaid, hand-drawn whiteboard style and interactive HTML explorers. Agent sk",
-      "url": "https://github.com/Zune2004/diagramsmith",
-      "when": "2026-11-30T15:54:17Z",
-      "note": "JavaScript · ★8 · #mcp-server"
-    },
-    {
-      "id": "app:infinition/orbis",
-      "name": "orbis",
-      "repo": "infinition/orbis",
-      "desc": "Assistant vocal local pour macOS : mot d'éveil Orbis, SpeechAnalyzer, Gemma via MLX et synthèse Piper, Kokoro ou Apple.",
-      "url": "https://github.com/infinition/orbis",
-      "when": "2026-11-30T15:51:50Z",
-      "note": "Python · ★2 · #pwa"
-    },
-    {
-      "id": "app:wj5666619/gta-prank-port",
-      "name": "gta-prank-port",
-      "repo": "wj5666619/gta-prank-port",
-      "desc": "假 3A 游戏启动器整蛊模板：前段（加载/封面/片头/七步设置）按参考站复刻，尾段换成你自己的整蛊素材。纯静态、零外链、可离线，带可视化 Studio 编辑器与 ZIP 导出。A fake AAA launcher prank templa",
-      "url": "https://github.com/wj5666619/gta-prank-port",
-      "when": "2026-11-30T15:14:46Z",
-      "note": "JavaScript · ★2 · #pwa"
-    },
-    {
-      "id": "app:xintu1314/screenbench",
-      "name": "screenbench",
-      "repo": "xintu1314/screenbench",
-      "desc": "Multi-Screen UI Design Systems & Local MCP Visual Workbench for Claude Code, Cursor, Codex & Antigravity.",
-      "url": "https://github.com/xintu1314/screenbench",
-      "when": "2026-11-30T14:56:27Z",
-      "note": "HTML · ★161 · #mcp-server"
-    },
-    {
-      "id": "app:vectora-os/kit",
-      "name": "kit",
-      "repo": "vectora-os/kit",
-      "desc": "AI-native operating system layer for autonomous agents, MCP tools, local LLMs, memory, and developer workflows.",
-      "url": "https://github.com/vectora-os/kit",
-      "when": "2026-11-30T14:32:43Z",
-      "note": "JavaScript · ★5 · #automation"
-    },
-    {
-      "id": "app:TunAnh0711/AUTO-DKMH-TLU",
-      "name": "AUTO-DKMH-TLU",
-      "repo": "TunAnh0711/AUTO-DKMH-TLU",
-      "desc": "Auto đăng kí học phần , môn học của trường Đại Học Thuỷ Lợi",
-      "url": "https://github.com/TunAnh0711/AUTO-DKMH-TLU",
-      "when": "2026-11-30T14:03:50Z",
-      "note": "JavaScript · ★1 · #web-scraping"
-    },
-    {
-      "id": "app:ChocolateGodex/cheap-api-bot",
-      "name": "cheap-api-bot",
-      "repo": "ChocolateGodex/cheap-api-bot",
-      "desc": "Created by three minds",
-      "url": "https://github.com/ChocolateGodex/cheap-api-bot",
-      "when": "2026-11-30T13:51:28Z",
-      "note": "Python · ★3 · #telegram-bot"
-    },
-    {
-      "id": "app:burakygzgll/e-komponent-mcp",
-      "name": "e-komponent-mcp",
-      "repo": "burakygzgll/e-komponent-mcp",
-      "desc": "Open-source Model Context Protocol (MCP) server for e-komponent.com — part search, landed TRY pricing, local/Digi-Key st",
-      "url": "https://github.com/burakygzgll/e-komponent-mcp",
-      "when": "2026-11-30T13:24:01Z",
-      "note": "TypeScript · ★3 · #mcp-server"
-    },
-    {
-      "id": "app:Pidzzzz/game-trading",
-      "name": "game-trading",
-      "repo": "Pidzzzz/game-trading",
-      "desc": "Simulator trading & lifestyle dari modal \\ — paper trading, PWA, tanpa backend.",
-      "url": "https://github.com/Pidzzzz/game-trading",
-      "when": "2026-11-30T13:17:52Z",
-      "note": "HTML · ★1 · #pwa"
-    },
-    {
-      "id": "app:sunjolabs/shopify-scraper",
-      "name": "shopify-scraper",
-      "repo": "sunjolabs/shopify-scraper",
-      "desc": "Shopify scraper: export all products from a Shopify store to CSV or JSON with Python. No admin access? Use ProdSift to s",
-      "url": "https://github.com/sunjolabs/shopify-scraper",
-      "when": "2026-11-30T13:10:39Z",
-      "note": "Python · ★1 · #web-scraping"
-    },
-    {
-      "id": "app:byProCode/edmoodle-bot",
-      "name": "edmoodle-bot",
-      "repo": "byProCode/edmoodle-bot",
-      "desc": "Self-hosted Telegram bot for Monash students: Ed, Moodle, OnTrack & exam pushes, deadlines, grades/WAM (read-only) | 自托管",
-      "url": "https://github.com/byProCode/edmoodle-bot",
-      "when": "2026-11-30T12:48:42Z",
-      "note": "Python · ★1 · #telegram-bot"
-    },
-    {
-      "id": "app:zhushiye/deepgravity",
-      "name": "deepgravity",
-      "repo": "zhushiye/deepgravity",
-      "desc": "让 Codex 的执行外壳跑在 DeepSeek 上：保留沙箱、补丁与 Git 工作流，只替换推理模型。提供 DSH 与 Antigravity 两种 skill，一条命令装卸。",
-      "url": "https://github.com/zhushiye/deepgravity",
-      "when": "2026-11-30T12:10:05Z",
-      "note": "JavaScript · ★2 · #ai-agent"
-    },
-    {
-      "id": "app:Donglai-Wang/scholar-board",
-      "name": "scholar-board",
-      "repo": "Donglai-Wang/scholar-board",
-      "desc": "懂你课程的 AI 学习副驾 · AI study copilot for Canvas students: GPA, timetable, notes, practice and college planning (Windows & ma",
-      "url": "https://github.com/Donglai-Wang/scholar-board",
-      "when": "2026-11-30T11:44:24Z",
-      "note": "TypeScript · ★49 · #ai-agent"
-    },
-    {
-      "id": "app:QianyeSu/WordX",
-      "name": "WordX",
-      "repo": "QianyeSu/WordX",
-      "desc": "Pure-Rust surgical OOXML (.docx) CLI & sandboxed MCP server for AI agents and academic manuscripts (Zotero/EndNote/Mende",
-      "url": "https://github.com/QianyeSu/WordX",
-      "when": "2026-11-30T11:44:01Z",
-      "note": "Rust · ★5 · #mcp-server"
-    },
-    {
-      "id": "app:gee-fox/geefox",
-      "name": "geefox",
-      "repo": "gee-fox/geefox",
-      "desc": "A no-code, visually-oriented crawler utilizing graphical orchestration, capable of generating, repairing, and iterating ",
-      "url": "https://github.com/gee-fox/geefox",
-      "when": "2026-11-30T11:25:02Z",
-      "note": "Python · ★1 · #web-scraping"
-    },
-    {
-      "id": "app:sunjolabs/woocommerce-scraper",
-      "name": "woocommerce-scraper",
-      "repo": "sunjolabs/woocommerce-scraper",
-      "desc": "WooCommerce scraper: export all products from a WooCommerce store to CSV or JSON with Python. No admin access? Use ProdS",
-      "url": "https://github.com/sunjolabs/woocommerce-scraper",
-      "when": "2026-11-30T11:22:36Z",
-      "note": "Python · ★1 · #web-scraping"
-    },
-    {
-      "id": "app:AmirS2411/agentcut",
-      "name": "agentcut",
-      "repo": "AmirS2411/agentcut",
-      "desc": "Screen recorder built for AI agents, for macOS and Windows. MCP server for Claude Code and any MCP client: auto-zoom, cl",
-      "url": "https://github.com/AmirS2411/agentcut",
-      "when": "2026-11-30T11:07:25Z",
-      "note": "C# · ★9 · #mcp-server"
-    },
-    {
-      "id": "app:xuliang2024/wechat-notify-agent",
-      "name": "wechat-notify-agent",
-      "repo": "xuliang2024/wechat-notify-agent",
-      "desc": "免费开源的企业微信消息推送网关（Server酱 / PushPlus 自托管替代）：一条 HTTP 请求让 Claude Code / Codex / Cursor、Python 训练脚本、CI/CD 与监控告警直达个人微信；支持幂等重试、",
-      "url": "https://github.com/xuliang2024/wechat-notify-agent",
-      "when": "2026-11-30T09:07:21Z",
-      "note": "HTML · ★17 · #ai-agent"
-    },
-    {
-      "id": "app:op7418/guizang-audio-drama-skill",
-      "name": "guizang-audio-drama-skill",
-      "repo": "op7418/guizang-audio-drama-skill",
-      "desc": "歸藏 Audio Drama Skill：把 AI 生成的多人广播剧（如 SeedAudio）配成带插画、完整字幕和提示词展示的视频。只用即梦图像模型出静态图，运动和特效由 HyperFrames 代码驱动，5 分钟约 324 积分，是视频",
-      "url": "https://github.com/op7418/guizang-audio-drama-skill",
-      "when": "2026-11-30T08:50:11Z",
-      "note": "HTML · ★48 · #ai-agent"
-    },
-    {
-      "id": "app:detectstudiopro/soundds",
-      "name": "soundds",
-      "repo": "detectstudiopro/soundds",
-      "desc": "Aplicación de música para la familia: biblioteca, listas, karaoke con puntuación y escuchar juntos. Gratis y sin cuentas",
-      "url": "https://github.com/detectstudiopro/soundds",
-      "when": "2026-11-30T07:53:25Z",
-      "note": "Python · ★1 · #pwa"
-    },
-    {
-      "id": "app:Coolkidlab-Yin/music-box",
-      "name": "music-box",
-      "repo": "Coolkidlab-Yin/music-box",
-      "desc": "A self-hosted YouTube playlist player: glass UI, a background that follows the music video, time-synced lyrics. 用 YouTub",
-      "url": "https://github.com/Coolkidlab-Yin/music-box",
-      "when": "2026-11-30T07:41:14Z",
-      "note": "JavaScript · ★5 · #pwa"
-    },
-    {
-      "id": "app:muyang520/awesome-mobile-re-mcp-skills",
-      "name": "awesome-mobile-re-mcp-skills",
-      "repo": "muyang520/awesome-mobile-re-mcp-skills",
-      "desc": "50+ Verified Android & iOS Reverse Engineering MCP Servers, 8 Domain Agent Skills & Zero-Dep Triage CLIs (IDA, Ghidra, J",
-      "url": "https://github.com/muyang520/awesome-mobile-re-mcp-skills",
-      "when": "2026-11-30T07:35:49Z",
-      "note": "Python · ★4 · #mcp-server"
-    },
-    {
-      "id": "app:johunsang/stock-replay",
-      "name": "stock-replay",
-      "repo": "johunsang/stock-replay",
-      "desc": "코스피·코스닥 실데이터로 매매 공식을 검증하고 비교하는 웹 백테스터와 MCP 서버",
-      "url": "https://github.com/johunsang/stock-replay",
-      "when": "2026-11-30T06:57:18Z",
-      "note": "JavaScript · ★6 · #mcp-server"
-    },
-    {
-      "id": "app:AlfredQianQian/Business-Investment-Intelligence",
-      "name": "Business-Investment-Intelligence",
-      "repo": "AlfredQianQian/Business-Investment-Intelligence",
-      "desc": "Open-source AI agent skill and public methodology for listed-company business analysis, financial due diligence, quality",
-      "url": "https://github.com/AlfredQianQian/Business-Investment-Intelligence",
-      "when": "2026-11-30T06:25:12Z",
-      "note": "Python · ★10 · #ai-agent"
-    },
-    {
-      "id": "app:N0b1e6/Ncode",
-      "name": "Ncode",
-      "repo": "N0b1e6/Ncode",
-      "desc": "授权渗透测试 agent：人机协同、强门禁、证据闭环。TSecBench / XBOW / Cybench 六榜前列。",
-      "url": "https://github.com/N0b1e6/Ncode",
-      "when": "2026-11-30T06:11:16Z",
-      "note": "TypeScript · ★8 · #ai-agent"
-    },
-    {
-      "id": "app:zaurprojects/khazri",
-      "name": "khazri",
-      "repo": "zaurprojects/khazri",
-      "desc": "Data pipeline that turns Baku weather and air-quality forecasts into the best times to train outside, with Telegram aler",
-      "url": "https://github.com/zaurprojects/khazri",
-      "when": "2026-11-30T05:31:59Z",
-      "note": "Python · ★1 · #telegram-bot"
-    },
-    {
-      "id": "app:FAJRIAG/ferox",
-      "name": "ferox",
-      "repo": "FAJRIAG/ferox",
-      "desc": "Ferox (Fe2O3) — Universal agentic CLI in Rust for any OpenAI-compatible provider, with 20 built-in expert skills & nativ",
-      "url": "https://github.com/FAJRIAG/ferox",
-      "when": "2026-11-30T05:30:12Z",
-      "note": "Rust · ★7 · #ai-agent"
-    },
-    {
-      "id": "app:Rahuchpred/agentic-color-grading",
-      "name": "agentic-color-grading",
-      "repo": "Rahuchpred/agentic-color-grading",
-      "desc": "Agentic color grading: an AI agent (Claude Code) color grades your footage in DaVinci Resolve. Copy any creator's look f",
-      "url": "https://github.com/Rahuchpred/agentic-color-grading",
-      "when": "2026-11-30T04:42:21Z",
-      "note": "Python · ★15 · #ai-agent"
-    },
-    {
-      "id": "app:IoriAkatsuki/openpaper",
-      "name": "openpaper",
-      "repo": "IoriAkatsuki/openpaper",
-      "desc": "MCP server & CLI: AI agents fetch full-text papers via your university subscription — headless auto-login, EnLink tunnel",
-      "url": "https://github.com/IoriAkatsuki/openpaper",
-      "when": "2026-11-30T04:29:54Z",
-      "note": "Python · ★4 · #mcp-server"
-    },
-    {
-      "id": "app:NingXingag/AI-Cost-Assistant-Pro",
-      "name": "AI-Cost-Assistant-Pro",
-      "repo": "NingXingag/AI-Cost-Assistant-Pro",
-      "desc": "AI 造价助手 Pro — 多模型接入 + CAD 识图。单文件网页应用，双击即用，无需安装",
-      "url": "https://github.com/NingXingag/AI-Cost-Assistant-Pro",
-      "when": "2026-11-30T03:34:51Z",
-      "note": "HTML · ★2 · #ai-agent"
-    },
-    {
-      "id": "app:dooddyfire/thai-lotto-api-huay",
-      "name": "thai-lotto-api-huay",
-      "repo": "dooddyfire/thai-lotto-api-huay",
-      "desc": "API ผลหวยรัฐบาล หวยฮานอย หวยลาว หวยยี่กี หวยหุ้น และไทยเย็น พร้อม Python / Node.js และ scraper หวยรัฐบาลฟรี | Thai Lotte",
-      "url": "https://github.com/dooddyfire/thai-lotto-api-huay",
-      "when": "2026-11-30T02:43:29Z",
-      "note": "Python · ★1 · #web-scraping"
-    },
-    {
-      "id": "app:yunusemrejs/antigravity-mobile",
-      "name": "antigravity-mobile",
-      "repo": "yunusemrejs/antigravity-mobile",
-      "desc": "Control Google Antigravity IDE from Android via QR pairing: live sessions, prompts, swarms, subagents, projects, plugins",
-      "url": "https://github.com/yunusemrejs/antigravity-mobile",
-      "when": "2026-11-30T00:15:25Z",
-      "note": "HTML · ★2 · #pwa"
-    },
-    {
-      "id": "app:mega66613132-glitch/tg-uved",
-      "name": "tg-uved",
-      "repo": "mega66613132-glitch/tg-uved",
-      "desc": "Telegram notifications CLI and MCP server for Antigravity, Claude Code, and Codex CLI (zero dependencies)",
-      "url": "https://github.com/mega66613132-glitch/tg-uved",
-      "when": "2026-11-30T00:14:32Z",
-      "note": "Python · ★1 · #telegram-bot"
-    },
-    {
-      "id": "app:FriDev/wireshock",
-      "name": "wireshock",
-      "repo": "FriDev/wireshock",
-      "desc": "Fast, open-source multi-account email client in Rust — smart inbox, offline PWA, push. Hosted or self-hosted. AGPL-3.0",
-      "url": "https://github.com/FriDev/wireshock",
-      "when": "2026-11-29T23:20:32Z",
-      "note": "Rust · ★2 · #pwa"
-    },
-    {
-      "id": "app:xevqor/xevqor.github.io",
-      "name": "xevqor.github.io",
-      "repo": "xevqor/xevqor.github.io",
-      "desc": "Zero-dependency, offline-first client-side cryptography & privacy suite (AES-256-GCM, PBKDF2-SHA256, Steganography, conn",
-      "url": "https://github.com/xevqor/xevqor.github.io",
-      "when": "2026-11-29T22:35:41Z",
-      "note": "HTML · ★4 · #pwa"
-    },
-    {
-      "id": "app:mishafyi/OpenDesign-MCP",
-      "name": "OpenDesign-MCP",
-      "repo": "mishafyi/OpenDesign-MCP",
-      "desc": "MCP server that searches every shadcn partner registry, the 21st.dev marketplace and UIverse.io for a UI component to in",
-      "url": "https://github.com/mishafyi/OpenDesign-MCP",
-      "when": "2026-11-29T21:59:06Z",
-      "note": "JavaScript · ★3 · #mcp-server"
-    },
-    {
-      "id": "app:DangerBlack/drone-activity-monitoring-node",
-      "name": "drone-activity-monitoring-node",
-      "repo": "DangerBlack/drone-activity-monitoring-node",
-      "desc": "Passive ESP32-S3 Remote ID receiver: evidence log with trust verdicts on SD, Telegram alerts (Rust, ESP-IDF)",
-      "url": "https://github.com/DangerBlack/drone-activity-monitoring-node",
-      "when": "2026-11-29T21:54:37Z",
-      "note": "Rust · ★1 · #telegram-bot"
-    },
-    {
-      "id": "app:Dharma-09/dockly",
-      "name": "dockly",
-      "repo": "Dharma-09/dockly",
-      "desc": "Dockly: turn an old phone into a desk dashboard + control deck for your PC",
-      "url": "https://github.com/Dharma-09/dockly",
-      "when": "2026-11-29T19:13:21Z",
-      "note": "Python · ★2 · #pwa"
-    },
-    {
-      "id": "app:savelystepien/tg-music",
-      "name": "tg-music",
-      "repo": "savelystepien/tg-music",
-      "desc": "给 Telegram 音乐 Bot 套上液态玻璃的网页播放器 · 免费、开源、无后端，可装到手机主屏幕",
-      "url": "https://github.com/savelystepien/tg-music",
-      "when": "2026-11-29T19:01:20Z",
-      "note": "TypeScript · ★1 · #telegram-bot"
-    },
-    {
-      "id": "app:Fetchlingg/fetchling",
-      "name": "fetchling",
-      "repo": "Fetchlingg/fetchling",
-      "desc": "Your own private Telegram bot that downloads videos, music and photos from almost anywhere. Self-hosted, powered by yt-d",
-      "url": "https://github.com/Fetchlingg/fetchling",
-      "when": "2026-11-29T18:13:20Z",
-      "note": "Python · ★19 · #telegram-bot"
     }
   ],
-  "updated": "2026-12-06T20:49:39.126Z"
+  "updated": "2026-12-08T02:26:51.702Z"
 }

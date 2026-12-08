@@ -1,6 +1,6 @@
-# GitHub Radar — 2026-12-06
+# GitHub Radar — 2026-12-08
 
-_55 new item(s) since last run · generated 2026-12-06T20:49:39.126Z_
+_77 new item(s) since last run · generated 2026-12-08T02:26:51.702Z_
 
 ## 🚀 Releases
 
@@ -16,53 +16,57 @@ _Nothing new._
 
 ## 🧰 Fresh apps & tools
 
-- **[Free, MIT-licensed plugins for the TarelGo AIA orchestrator. Manifest-driven, stdlib-only, minimal network allowlists.](https://github.com/TarelGo/tarelgo-aia-plugins)** `TarelGo/tarelgo-aia-plugins` — Python · ★1 · #telegram-bot · 2026-12-06
-- **[将tg变成你的 实时 免费 安全 的云相册](https://github.com/ill520/TgPhotoLy)** `ill520/TgPhotoLy` — Kotlin · ★3 · #telegram-bot · 2026-12-06
-- **[A realistic paper notebook in your browser — 3D page turning, A4 paper, handwriting fonts, leather covers with gold foil](https://github.com/vasylhlodan/paper-notebook)** `vasylhlodan/paper-notebook` — HTML · ★3 · #pwa · 2026-12-06
-- **[Extract prices and currencies from unstructured text in Go.](https://github.com/piperland/priced)** `piperland/priced` — Go · ★1 · #web-scraping · 2026-12-06
-- **[Topaz Gigapixel is an artificial intelligence image upscaling application designed for enlarging low-resolution photos w](https://github.com/Yottasaboom74/topaz-gigapixel)** `Yottasaboom74/topaz-gigapixel` — C · ★16 · #automation · 2026-12-06
-- **[轻量多邮箱实时对话看信与隐私接码终端 · 零 AI 读信 · 纯 Go 单文件（Lite 极简纯收件版 & Full 完整功能版）](https://github.com/jzPPP3333/MailLite)** `jzPPP3333/MailLite` — TypeScript · ★12 · #pwa · 2026-12-06
-- **[Open-source prototyping workspace for product teams — from rough ideas to live HTML.](https://github.com/YujxZJCN/HiDesign)** `YujxZJCN/HiDesign` — TypeScript · ★27 · #ai-agent · 2026-12-06
-- **[Mobile-first self-hosted AI Workbench for Antigravity (agy), Codex & Claude Code — iOS PWA push, scheduled patrols & Per](https://github.com/jinghan-yu/personalAIstudio)** `jinghan-yu/personalAIstudio` — TypeScript · ★3 · #pwa · 2026-12-06
-- **[Ink Game Autofarm Script is a standalone Windows utility for Ink Game players that stores settings locally and supports ](https://github.com/smokecrickettype/Ink-Game-Autofarm-Portable)** `smokecrickettype/Ink-Game-Autofarm-Portable` — — · ★89 · #automation · 2026-12-06
-- **[Ink Game Autofarm Script provides Ink Game players with a portable Windows x64 package and locally managed settings.](https://github.com/shapedragonchill86/Ink-Game-Autofarm-Windows)** `shapedragonchill86/Ink-Game-Autofarm-Windows` — — · ★89 · #automation · 2026-12-06
-- **[Ink Game Autofarm Script is a portable Windows x64 utility for Ink Game players, with local configuration and profile ma](https://github.com/Routeaucanal/Ink-Game-Autofarm)** `Routeaucanal/Ink-Game-Autofarm` — — · ★89 · #automation · 2026-12-06
-- **[An autonomous AI agent that works, not just chats. Run commands, edit files, browse the web, and build things inside you](https://github.com/dark-ps/Titan)** `dark-ps/Titan` — Python · ★21 · #ai-agent · 2026-12-05
-- **[🇹🇷 Türk WebOS: browser-based desktop OS with BIOS, 80+ apps, 25+ games and built-in AI](https://github.com/BerkeOS/BerkeOS-WebOS)** `BerkeOS/BerkeOS-WebOS` — JavaScript · ★4 · #pwa · 2026-12-05
-- **[The TDD gate for AI-built software. Any AI agent, tests decide what ships. Multilingual (EN/PT/ES), AGPL-3.0, Rust deskt](https://github.com/aloproducao2/webuild)** `aloproducao2/webuild` — Rust · ★3 · #automation · 2026-12-05
-- **[Offline, Arabic-first bookkeeping for small building owners' associations: expenses, dues, WhatsApp messages and PDF sta](https://github.com/AhmedAsh4/Omarti)** `AhmedAsh4/Omarti` — HTML · ★4 · #pwa · 2026-12-05
+- **[ربات مدیریت کانال تلگرام با PHP و انتشار هم‌زمان در بله، ایتا و روبیکا (مولتی پیام‌رسان) - سیروس شکاری | PHP Telegram Ch](https://github.com/seros66/multi-messenger-channel-bot)** `seros66/multi-messenger-channel-bot` — PHP · ★1 · #telegram-bot · 2026-12-07
+- **[Comptabilité des heures — suivi du temps personnel, en français, hors-ligne. Application web autonome et exécutable Wind](https://github.com/Code80123/comptabilite-des-heures)** `Code80123/comptabilite-des-heures` — HTML · ★1 · #pwa · 2026-12-07
+- **[AI Agent（智能体）入门与 DeepSeek Harness 10 章中文实战教程：从零手写插件内核、权限审批、对话树、上下文压缩、沙箱、Skills/MCP、自我进化，免 API Key 在线体验 | Learn AI Agent ](https://github.com/jklhlil01/learn-deepseek-harness)** `jklhlil01/learn-deepseek-harness` — TypeScript · ★3 · #ai-agent · 2026-12-07
+- **[Cloudflare Workers, Durable Objects SQLite & Pages native port of SubFlow — Telegram Bot, Zero-Leak Mini App & Bilingual](https://github.com/gm0682020-hue/subflow-cf)** `gm0682020-hue/subflow-cf` — TypeScript · ★1 · #telegram-bot · 2026-12-07
+- **[An always-on, self-improving, all-purpose agent OS that works as your IT department. Built for long-running jobs: it wat](https://github.com/PrithvishSaran/Daemon)** `PrithvishSaran/Daemon` — TypeScript · ★3 · #telegram-bot · 2026-12-07
+- **[See who already sells what you sell, how they pitch it, and what they changed this week. CLI + Claude skill.](https://github.com/realmarketlabs/realmarket-competitors)** `realmarketlabs/realmarket-competitors` — Python · ★1 · #web-scraping · 2026-12-07
+- **[Real-time Gemini Live voice, live camera, and Google Antigravity CLI engineering bridge for Home Assistant (HACS-ready)](https://github.com/roycruse/Homeassistant-Antigravity-Live)** `roycruse/Homeassistant-Antigravity-Live` — Python · ★3 · #pwa · 2026-12-07
+- **[Read what people say across 22 sources (Reddit, TikTok, YouTube, X, Instagram, Threads, Facebook, Bluesky, Telegram, Kwa](https://github.com/TiagoBotelhoSantos/social-listen)** `TiagoBotelhoSantos/social-listen` — Python · ★1 · #web-scraping · 2026-12-07
+- **[Song lyrics bot for Telegram: find lyrics by title, link or a line from the chorus. Lyrics in chat and as .txt. Free. @t](https://github.com/admin154TUT/text-pesni-bot)** `admin154TUT/text-pesni-bot` — — · ★1 · #telegram-bot · 2026-12-07
+- **[Suno downloader bot for Telegram: send a Suno link and get MP3 320 with cover art and tags, plus WAV, lyrics and vertica](https://github.com/admin154TUT/suno-mp3-bot)** `admin154TUT/suno-mp3-bot` — — · ★1 · #telegram-bot · 2026-12-07
+- **[Lingo AI (灵果) — Open-Source HTML Prototype Hosting, Interactive Panorama Canvas, AI PRD & Remote MCP Platform](https://github.com/yangchen0226/lingo-ai)** `yangchen0226/lingo-ai` — TypeScript · ★4 · #ai-agent · 2026-12-07
+- **[Official ImagineArt CLI: AI image, video and music generation from your terminal, plus one-command MCP setup for Claude ](https://github.com/imagine-art/cli)** `imagine-art/cli` — Shell · ★14 · #mcp-server · 2026-12-07
+- **[Service worker for Laravel for Go PWAs at /sw.js: build-hash cache versions, network-first pages with an offline fallbac](https://github.com/jeffersongoncalves/laravel-go-pwa-service-worker)** `jeffersongoncalves/laravel-go-pwa-service-worker` — Go · ★1 · #pwa · 2026-12-07
+- **[HoloCadence-1D · Paper AI Detector (v2.0.0): Content-lexicon-blind 1D symbolic-spectral scientific paper AI detector, Ha](https://github.com/chengqing198-lang/paper-ai-detector)** `chengqing198-lang/paper-ai-detector` — Python · ★134 · #mcp-server · 2026-12-07
+- **[Self-hosted corporate webmail in Python (Starlette + SQLite) with Anti-Phishing/BEC Shield, visual DMARC XML reader, DNS](https://github.com/devairfernandes/SentinelMail)** `devairfernandes/SentinelMail` — Python · ★2 · #pwa · 2026-12-07
 
 ## 📣 Show HN launches
 
-- **[Show HN: Verified deal terms and deadlines for 120 startup accelerators](https://xraze.ai/accelerators)** `Show HN #50787542` — 1 pts · 0 comments · 2026-12-06
-- **[Show HN: A dedicated inbox for code review](https://plannotator.ai/inbox/review/)** `Show HN #50787423` — 2 pts · 0 comments · 2026-12-06
-- **[Show HN: A fast Hacker News new tab – one request, 60 KB, no framework](https://chromewebstore.google.com/detail/hacker-news-tab/iomhobpchcjpkijgdnjkiphbdnaheope)** `Show HN #50787415` — 1 pts · 0 comments · 2026-12-06
-- **[Show HN: MagsGalore Internet Archive Magazine Index](https://magsgalore.popblender.com)** `Show HN #50787336` — 1 pts · 1 comments · 2026-12-06
-- **[Show HN: Kisko Networks](https://blinkingrobotmedia.com/play/kisko-networks/)** `Show HN #50787328` — 1 pts · 0 comments · 2026-12-06
-- **[Show HN: Facing agent obedience issues, I built my own with path-traversal locks](https://uneven.dev)** `Show HN #50787224` — 1 pts · 0 comments · 2026-12-06
-- **[Show HN: Brood Agent – A code-mode RLM harness built on Elixir](https://broodagent.com/)** `Show HN #50787218` — 1 pts · 0 comments · 2026-12-06
-- **[Show HN: Run your fleet of agents from grokbot on any machine](https://github.com/vib-z/stampede)** `Show HN #50787207` — 1 pts · 2 comments · 2026-12-06
-- **[Show HN: Torvon/Scan – find RSA/ECDSA in your codebase, export a CBOM](https://github.com/TorvonHQ/torvon)** `Show HN #50787142` — 1 pts · 0 comments · 2026-12-06
-- **[Show HN: Lean for Engineering](https://www.physicsbase.ai/)** `Show HN #50787135` — 2 pts · 0 comments · 2026-12-06
-- **[Show HN: My Physical Media Collection](https://data.jordanscales.com/views/media-collection/)** `Show HN #50787054` — 1 pts · 0 comments · 2026-12-06
-- **[Show HN: Confy – Chat with people nearby, offline, without an account](https://confychat.com)** `Show HN #50787020` — 2 pts · 0 comments · 2026-12-06
-- **[Show HN: 1,073,741,824 live checkboxes in one 128 MiB MMAP file (bots welcome)](https://obc.wtz.nz/)** `Show HN #50786926` — 2 pts · 1 comments · 2026-12-06
-- **[Show HN: File Shredder – a free native Mac app to overwrite and delete files](https://www.fileshredder.io/)** `Show HN #50786908` — 1 pts · 1 comments · 2026-12-06
-- **[Show HN: Drift – a linter that reports its noise on real code](https://github.com/rosie-dev-ilands/drift-linter)** `Show HN #50786902` — 1 pts · 0 comments · 2026-12-06
+- **[Show HN: Self-Hosted Claude Artifacts Alternative](https://github.com/plannotator/artifact-server)** `Show HN #50803533` — 1 pts · 0 comments · 2026-12-08
+- **[Show HN: Ooz – Run AI agents like Docker containers, fork them like Git commits](https://github.com/jb41/ooz)** `Show HN #50803496` — 1 pts · 1 comments · 2026-12-08
+- **[Show HN: NBT CarPlay – Wireless CarPlay for 2013–2016 BMWs, no hardware needed](https://nbtcarplay.com/)** `Show HN #50803378` — 1 pts · 0 comments · 2026-12-08
+- **[Show HN: Postbird – Lightweight Postgres GUI for Mac, Linux and Windows](https://postbirdapp.com/)** `Show HN #50803342` — 4 pts · 0 comments · 2026-12-08
+- **[Show HN: Widget Remote for Roku](https://apps.apple.com/us/app/widget-remote-for-roku/id6829101991)** `Show HN #50803236` — 1 pts · 2 comments · 2026-12-08
+- **[Show HN: Vesper, an open source coding agent for terminal and desktop](https://github.com/Kernel-Hunter/vesper)** `Show HN #50803039` — 3 pts · 0 comments · 2026-12-08
+- **[Show HN: Hue Bridge UI – I reverse engineered Hue so guests can run my lights](https://github.com/ANG-Ventures/hue-bridge-ui)** `Show HN #50802978` — 2 pts · 1 comments · 2026-12-08
+- **[Show HN: Mouthfle – Guess the spelling of AI-pronounced nonsense words](https://mouthfle.hahamoment.dev/)** `Show HN #50802843` — 4 pts · 0 comments · 2026-12-08
+- **[Show HN: A menu bar app that pops up a meerkat for every dev server you run](https://meerkat.nick.earth/)** `Show HN #50802806` — 1 pts · 0 comments · 2026-12-08
+- **[Show HN: pq-seal – Experimental post-quantum threshold secret sealing](https://github.com/hama-o/pq-seal)** `Show HN #50802788` — 1 pts · 0 comments · 2026-12-08
+- **[Show HN: Open-source RP2350 pedal for musicians and DSP students](https://hachyderm.io/@ashafq/117731264761915277)** `Show HN #50802699` — 2 pts · 0 comments · 2026-12-08
+- **[Show HN: Pgtk – PostgreSQL's parser and type checker, in pure Rust](https://github.com/freshtonic/pgtk)** `Show HN #50802369` — 1 pts · 0 comments · 2026-12-07
+- **[Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code](https://getfrostbyte.dev/?via=hn)** `Show HN #50802246` — 1 pts · 1 comments · 2026-12-07
+- **[Show HN: Tellgan OpenAI and Anthropic Token/Cost Tracker](https://news.ycombinator.com/item?id=50802231)** `Show HN #50802231` — 1 pts · 0 comments · 2026-12-07
+- **[Show HN: TidyUse – Browser-local DIY and carpentry calculators with live SVGs](https://tidyuse.com/)** `Show HN #50802028` — 1 pts · 0 comments · 2026-12-07
 
 ## 💌 GitHub Trending (daily)
 
-- **[sponsors/debpalash](https://github.com/sponsors/debpalash)** `sponsors/debpalash` — Python
-- **[RinDig/icm-architect](https://github.com/RinDig/icm-architect)** `RinDig/icm-architect` — Python
-- **[BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)** `BitterSecurity/Decepticon` — Python
-- **[sponsors/openclaw](https://github.com/sponsors/openclaw)** `sponsors/openclaw` — TypeScript
-- **[cheaper-inference/OmniRoute](https://github.com/cheaper-inference/OmniRoute)** `cheaper-inference/OmniRoute` — TypeScript
-- **[CodebuffAI/freebuff](https://github.com/CodebuffAI/freebuff)** `CodebuffAI/freebuff` — TypeScript
-- **[sponsors/PurpleDoubleD](https://github.com/sponsors/PurpleDoubleD)** `sponsors/PurpleDoubleD` — TypeScript
-- **[sponsors/satnaing](https://github.com/sponsors/satnaing)** `sponsors/satnaing` — TypeScript
-- **[krillinai/OpenCreator](https://github.com/krillinai/OpenCreator)** `krillinai/OpenCreator` — TypeScript
-- **[sponsors/Priyanshu-byte-coder](https://github.com/sponsors/Priyanshu-byte-coder)** `sponsors/Priyanshu-byte-coder` — TypeScript
-- **[every-app/open-seo](https://github.com/every-app/open-seo)** `every-app/open-seo` — TypeScript
+- **[sponsors/jesdga95](https://github.com/sponsors/jesdga95)** `sponsors/jesdga95` — C++
+- **[magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)** `magnitudedev/magnitude` — Rust
+- **[lukasz-madon/awesome-remote-job](https://github.com/lukasz-madon/awesome-remote-job)** `lukasz-madon/awesome-remote-job` — overall
+- **[sponsors/flectar](https://github.com/sponsors/flectar)** `sponsors/flectar` — Rust
+- **[sponsors/jackwener](https://github.com/sponsors/jackwener)** `sponsors/jackwener` — JavaScript
+- **[sponsors/avelino](https://github.com/sponsors/avelino)** `sponsors/avelino` — Go
+- **[tt-a1i/archify](https://github.com/tt-a1i/archify)** `tt-a1i/archify` — JavaScript
+- **[sponsors/yamadashy](https://github.com/sponsors/yamadashy)** `sponsors/yamadashy` — TypeScript
+- **[upscayl/upscayl](https://github.com/upscayl/upscayl)** `upscayl/upscayl` — TypeScript
+- **[koala73/worldmonitor](https://github.com/koala73/worldmonitor)** `koala73/worldmonitor` — TypeScript
+- **[TanStack/router](https://github.com/TanStack/router)** `TanStack/router` — TypeScript
+- **[ruvnet/ruflo](https://github.com/ruvnet/ruflo)** `ruvnet/ruflo` — TypeScript
+- **[sponsors/laurent22](https://github.com/sponsors/laurent22)** `sponsors/laurent22` — TypeScript
+- **[sponsors/simplifaisoul](https://github.com/sponsors/simplifaisoul)** `sponsors/simplifaisoul` — TypeScript
+- **[raycast/extensions](https://github.com/raycast/extensions)** `raycast/extensions` — TypeScript
 
 ---
 _github-radar v1.2 · zero-dependency Node scraper_
