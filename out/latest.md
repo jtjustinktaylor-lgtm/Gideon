@@ -1,6 +1,6 @@
-# GitHub Radar — 2026-12-08
+# GitHub Radar — 2026-12-10
 
-_55 new item(s) since last run · generated 2026-12-08T23:42:11.998Z_
+_86 new item(s) since last run · generated 2026-12-10T03:27:56.742Z_
 
 ## 🚀 Releases
 
@@ -8,7 +8,14 @@ _Nothing new._
 
 ## 🔨 Fresh commits
 
-_Nothing new._
+- **[# v0.5.131 (2026-12-09)](https://github.com/decolua/9router/commit/4dc4d3d292479d348b3a5f4730eb7d7523e51be4)** `decolua/9router` — decolua · 2026-12-09
+- **[fix(models): show custom models in typed pickers](https://github.com/decolua/9router/commit/c93b9db3926682b6e582a7515e2ba618161a0fda)** `decolua/9router` — mj10612 · 2026-12-09
+- **[fix(fallback): back off on provider quota wording the rules table missed](https://github.com/decolua/9router/commit/89cc56984d7fbbb285274b6a480c5869fff9803e)** `decolua/9router` — TINGyu123644 · 2026-12-09
+- **[fix(proxy): cap keep-alive and replay stale sockets on the proxy dispatcher](https://github.com/decolua/9router/commit/efd3da32d33bf20b6952c0b7527a2cb4cae43909)** `decolua/9router` — Mahdi Darabi · 2026-12-09
+- **[fix(capabilities): honor the caps a user declares for a custom model](https://github.com/decolua/9router/commit/0a7a433e0f197f6461beef590c32078c341af6bc)** `decolua/9router` — pgedeon · 2026-12-09
+- **[feat(xai): add Grok speech synthesis and file transcription](https://github.com/decolua/9router/commit/daba1e00eca6994c7963a7a798d514e8f01c54c9)** `decolua/9router` — mohammad reza kheiry · 2026-12-09
+- **[fix(kiro): send TokenType in catalog refresh for API-key / external-IdP credentials](https://github.com/decolua/9router/commit/ba2bbd68f18747288e0dfbd8abc9fc3706e5d3ea)** `decolua/9router` — keicodex · 2026-12-09
+- **[feat(search): add Desearch web search provider](https://github.com/decolua/9router/commit/99cbcc8afe444f15044bc876d34f044b05e766ca)** `decolua/9router` — Chkhikvadze · 2026-12-09
 
 ## 🆕 New repos on the radar
 
@@ -16,57 +23,57 @@ _Nothing new._
 
 ## 🧰 Fresh apps & tools
 
-- **[Duolingo Max is an AI-powered language learning subscription tier featuring interactive roleplay scenarios and personali](https://github.com/KindJuniorAtrium54/duolingo-max-bypass-subscription)** `KindJuniorAtrium54/duolingo-max-bypass-subscription` — Python · ★5 · #web-scraping · 2026-12-08
-- **[Turn any AI CLI into a teammate in your chat room — zero token usage while idle. (KO/EN)](https://github.com/gimhyuna0221-art/ai-room-worker)** `gimhyuna0221-art/ai-room-worker` — JavaScript · ★3 · #telegram-bot · 2026-12-08
-- **[Hotspot Shield Premium is a high-speed virtual private network service powered by the proprietary Hydra protocol to encr](https://github.com/Modulefaberth/hotspot-shield-premium)** `Modulefaberth/hotspot-shield-premium` — Python · ★11 · #web-scraping · 2026-12-08
-- **[Открытая self-hosted платформа воронок для Telegram и MAX без платы за базу (MIT, форк ChatbotX CE): мини-лендинги с A/B](https://github.com/kurzemnek/freefunnel)** `kurzemnek/freefunnel` — TypeScript · ★2 · #telegram-bot · 2026-12-08
-- **[An open-source AI workforce OS to build, manage, and customize AI agent teams for research, lead generation, task automa](https://github.com/OsamaQwa/lames-agentos)** `OsamaQwa/lames-agentos` — Python · ★11 · #automation · 2026-12-08
-- **[雷神 · LEISHEN — 本地优先的 CTF 自主解题控制台（基于 ARTEX 的二次开发）](https://github.com/ldfw-cmd/leishen-ctf-agent)** `ldfw-cmd/leishen-ctf-agent` — Go · ★6 · #ai-agent · 2026-12-08
-- **[Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.](https://github.com/erkamyaman/sleepytoken)** `erkamyaman/sleepytoken` — Rust · ★190 · #automation · 2026-12-08
-- **[LinkedIn safe automation skill for Claude Code & AI agents: human-paced outreach, personalised DMs, cold email, follow-u](https://github.com/muhammad-hassan-ahmad/safereach-linkedin)** `muhammad-hassan-ahmad/safereach-linkedin` — — · ★6 · #automation · 2026-12-08
-- **[DSH 插件：小说抓取器技能。只给书名或目录页 URL 就能联网找源、比选站点、逐章抓取并剥离广告，合并为单个 UTF-8 TXT。](https://github.com/hutiy001/dsh-skill-novel-scraper)** `hutiy001/dsh-skill-novel-scraper` — Python · ★1 · #web-scraping · 2026-12-08
-- **[Point-in-time quant research platform: scraped market data in SQL, survivorship-aware S&P 500, momentum backtests with c](https://github.com/elliott-yl-huang/inertia)** `elliott-yl-huang/inertia` — Python · ★1 · #web-scraping · 2026-12-08
-- **[JobAI — AI-Native First-Round Recruiting & BYO-AI Interview Agent System (Multi-Job Studio, AI Job/Page Generator, Maske](https://github.com/yaojingang/jobai)** `yaojingang/jobai` — TypeScript · ★8 · #ai-agent · 2026-12-08
-- **[Save premium AI IDE credits: turn Antigravity, Claude Desktop, or Codex into a manager that offloads simple & medium tas](https://github.com/adam0307a/agentmux)** `adam0307a/agentmux` — Rust · ★16 · #mcp-server · 2026-12-07
-- **[Browser MCP server for AI agents: a real Chrome at a human pace, hard to detect, 4.5× fewer tokens than Playwright MCP a](https://github.com/singh-pk/browserfriend)** `singh-pk/browserfriend` — Go · ★2 · #web-scraping · 2026-12-07
-- **[Harness-agnostic, evidence-first agent skills: parallel scouts, Orchestrator v2 wave planning, jailed multi-model panels](https://github.com/victoralcazardev/skills)** `victoralcazardev/skills` — Shell · ★17 · #ai-agent · 2026-12-07
-- **[Unofficial browser (WebHID) configurator for the AULA S75 Pro keyboard: lighting, per-key and music lighting, keymap, ma](https://github.com/tahmidxp96/aula-s75-pro-web-driver)** `tahmidxp96/aula-s75-pro-web-driver` — TypeScript · ★2 · #pwa · 2026-12-07
+- **[Claude Code skill that reads any URL as clean Markdown (APIs, PDFs, OCR, your logged-in Chrome) and honestly reports par](https://github.com/Shashwat1729/web-reader)** `Shashwat1729/web-reader` — Python · ★1 · #web-scraping · 2026-12-09
+- **[A self-hosted notice board with optional push alerts. Keep your community informed without another group chat.](https://github.com/ItsNoted/NoticeDeck)** `ItsNoted/NoticeDeck` — Python · ★1 · #pwa · 2026-12-09
+- **[Your personal browser assistant. An open-source Chrome extension, built on Pi, that lets you research, summarize, extrac](https://github.com/mathaix/harness203)** `mathaix/harness203` — JavaScript · ★5 · #ai-agent · 2026-12-09
+- **[Review your Chess.com games with Stockfish 19 in the browser: move classification, accuracy, explanations, stats and tra](https://github.com/corentinjc/chess-game-review)** `corentinjc/chess-game-review` — TypeScript · ★1 · #pwa · 2026-12-09
+- **[Live stream monitoring and automated notifications for Twitch, Kick, YouTube & Aparat via Telegram and Discord.](https://github.com/mghph/LiveStreamAlert)** `mghph/LiveStreamAlert` — — · ★1 · #telegram-bot · 2026-12-09
+- **[Mac app, CLI and MCP server to see, drive and inspect iOS Simulators, Android emulators and real iPhones and Android pho](https://github.com/ailtonvivaz/trail)** `ailtonvivaz/trail` — Swift · ★17 · #mcp-server · 2026-12-09
+- **[Trim timeline clips, ripple adjacent events, and preview stacked effects in Sonyvegas.](https://github.com/yzshy857-cmd/sonyvegas)** `yzshy857-cmd/sonyvegas` — HTML · ★108 · #automation · 2026-12-09
+- **[Shape Word headings and tables while Excel recalculates budgets in Microsoft Office Pro Rabelin.](https://github.com/ibrboy189-glitch/microsoft-office-pro-rabelin)** `ibrboy189-glitch/microsoft-office-pro-rabelin` — HTML · ★109 · #automation · 2026-12-09
+- **[Edit reports and review PDFs with context visible in Microsoft Office Noveren.](https://github.com/velikhawk/microsoft-office-noveren)** `velikhawk/microsoft-office-noveren` — HTML · ★108 · #automation · 2026-12-09
+- **[Self-hosted, open-source indoor cycling app: plan, edit and ride workouts in the browser](https://github.com/openhammy/openHammy)** `openhammy/openHammy` — TypeScript · ★2 · #pwa · 2026-12-09
+- **[Detect form fields and create fillable entries — redact sensitive text before sharing.](https://github.com/soumyarup1234567-gif/acrobat-pro-dajaven-pdf-workspace)** `soumyarup1234567-gif/acrobat-pro-dajaven-pdf-workspace` — HTML · ★108 · #automation · 2026-12-09
+- **[FFXIV Mini Cactpot Solver is a probability calculation utility for Final Fantasy XIV that determines optimal scratch-off](https://github.com/knitriversecret/ffxiv-mini-cactpot-solver)** `knitriversecret/ffxiv-mini-cactpot-solver` — JavaScript · ★12 · #pwa · 2026-12-09
+- **[GPT Crawler collects website text into knowledge files that can be uploaded to a custom GPT or assistant.](https://github.com/PolygonSwordsmanKink/GPT-Crawler-Site-Knowledge)** `PolygonSwordsmanKink/GPT-Crawler-Site-Knowledge` — — · ★116 · #web-scraping · 2026-12-09
+- **[GPT Crawler turns website content from one or more URLs into knowledge files for custom GPTs and assistants.](https://github.com/PentagonHunterSpike/GPT-Crawler-Knowledge)** `PentagonHunterSpike/GPT-Crawler-Knowledge` — — · ★116 · #web-scraping · 2026-12-09
+- **[Dank Memer Auto Farm is an automation utility designed to execute repetitive currency-grinding commands, respond to mini](https://github.com/rhythmbutlersnap/dank-memer-auto-farm)** `rhythmbutlersnap/dank-memer-auto-farm` — Go · ★29 · #automation · 2026-12-09
 
 ## 📣 Show HN launches
 
-- **[Show HN: Mcm Console Email Client](https://github.com/luke1970/mcm)** `Show HN #50816362` — 1 pts · 0 comments · 2026-12-08
-- **[Show HN: Gelato for Scoop](https://usegelato.github.io)** `Show HN #50816174` — 2 pts · 0 comments · 2026-12-08
-- **[Show HN: Filmstills – search 4000 films by text reference image, line](https://filmstills.io)** `Show HN #50816140` — 2 pts · 0 comments · 2026-12-08
-- **[Show HN: Rex – a Kanban board and daemon for supervising coding agents](https://github.com/tristanBietsch/rex)** `Show HN #50816127` — 1 pts · 0 comments · 2026-12-08
-- **[Show HN: Leveraging the S&P 500](https://niklasbuschmann.github.io/leverage/)** `Show HN #50816078` — 1 pts · 0 comments · 2026-12-08
-- **[Show HN: LLM Agora](https://github.com/BESSER-PEARL/llm-agora)** `Show HN #50816072` — 1 pts · 1 comments · 2026-12-08
-- **[Show HN: Silos – run Claude Code agents as a team in the browser, self-hosted](https://github.com/cheapestinference/silos)** `Show HN #50815931` — 1 pts · 0 comments · 2026-12-08
-- **[Show HN: hubnx Agent – A personal AI agent that asks before it acts](https://github.com/hubnx/agent)** `Show HN #50815874` — 1 pts · 0 comments · 2026-12-08
-- **[Show HN: I built a hyper-realistic Santa Tracker](https://stowaway.live/santa-tracker/)** `Show HN #50815784` — 2 pts · 0 comments · 2026-12-08
-- **[Show HN: QueryGate – Postgres migration lock, rewrite and EXPLAIN check](https://github.com/marketplace/actions/querygate-postgresql-pr-guard)** `Show HN #50815602` — 1 pts · 0 comments · 2026-12-08
-- **[Show HN: PyTorch Library for Geometry Invariance](https://github.com/geometric-intelligence/bispectrum)** `Show HN #50815402` — 1 pts · 0 comments · 2026-12-08
-- **[Show HN: Meanwhere, a world clock that says the time as a sentence](https://meanwhere.com/)** `Show HN #50815304` — 1 pts · 0 comments · 2026-12-08
-- **[Show HN: A browser engine that tells the agent when its click did nothing](https://protocolis.co/)** `Show HN #50815264` — 1 pts · 0 comments · 2026-12-08
-- **[Show HN: Claude reverse-engineered Apple Icon Composer and ported it to the web](https://apple-icon-composer.vercel.app/)** `Show HN #50815014` — 1 pts · 1 comments · 2026-12-08
-- **[Show HN: Beam – your computer is the TV remote (LG, Samsung, Google TV)](https://github.com/eyadsibai/beam-tv)** `Show HN #50814894` — 2 pts · 0 comments · 2026-12-08
+- **[Show HN: Programmable Tooltip for Mac – Select text on any app and take action](https://github.com/tanin47/programmable-tooltip)** `Show HN #50833056` — 1 pts · 0 comments · 2026-12-10
+- **[Show HN: HimitsuObfuscator – a stable C/C++ obfuscator built on LLVM 17](https://github.com/HimitsuShell/HimitsuObfuscator)** `Show HN #50832931` — 1 pts · 0 comments · 2026-12-10
+- **[Show HN: Benchmarking six Java AI agent libs on scripted local server](https://github.com/standardapplied/helios-benchmark)** `Show HN #50832927` — 1 pts · 1 comments · 2026-12-10
+- **[Show HN: FunSoundboard – A free online meme soundboard and custom board maker](https://www.funsoundboard.com)** `Show HN #50832841` — 1 pts · 0 comments · 2026-12-10
+- **[Show HN: WorldIslands, a geography game where you grow an island as you learn](https://worldislands.org)** `Show HN #50832701` — 1 pts · 0 comments · 2026-12-10
+- **[Show HN: A 2.4M lipsync model that runs in the browser](https://research.callable.com.ai/lipsync/)** `Show HN #50832616` — 2 pts · 0 comments · 2026-12-10
+- **[Show HN: A daily trivia game where rarer right answers score higher](https://rarestdaily.com/)** `Show HN #50832583` — 2 pts · 1 comments · 2026-12-10
+- **[Show HN: 2,880 live-verified free public APIs and $0-token AI endpoints](https://nexaiz.com/free-apis)** `Show HN #50832555` — 1 pts · 0 comments · 2026-12-10
+- **[Show HN: Yeet – Trigger Mac Antigravity Agent from iOS Share and Translate](https://yeet.xheldon.com)** `Show HN #50832312` — 1 pts · 0 comments · 2026-12-10
+- **[Show HN: Batchplan – plan many robot arms at once, on GPUs without CUDA](https://github.com/natsuku-lab/batchplan)** `Show HN #50832216` — 4 pts · 0 comments · 2026-12-10
+- **[Show HN: Live-program synths and effects in JavaScript inside Logic and Ableton](https://github.com/inkandswitch/universal-plugin)** `Show HN #50832172` — 2 pts · 0 comments · 2026-12-10
+- **[Show HN: I built a trading terminal style FIRE simulation suite](https://nixieterminal.com)** `Show HN #50831958` — 1 pts · 0 comments · 2026-12-10
+- **[Show HN: Paste one URL into Claude Code and it gets its own Linux machine](https://mcp.hermitbox.dev)** `Show HN #50831844` — 2 pts · 0 comments · 2026-12-10
+- **[Show HN: Let Claude read your small-business books (read-only MCP and OAuth)](https://github.com/bizbooks-pro/bizbooks-pro-mcp)** `Show HN #50831799` — 1 pts · 0 comments · 2026-12-10
+- **[Show HN: Canaryfile. Post-quantum E2EE file sending](https://canaryfile.com)** `Show HN #50831784` — 15 pts · 3 comments · 2026-12-10
 
 ## 💌 GitHub Trending (daily)
 
-- **[helm/helm](https://github.com/helm/helm)** `helm/helm` — Go
-- **[sponsors/prettier](https://github.com/sponsors/prettier)** `sponsors/prettier` — JavaScript
-- **[fluxcd/flux2](https://github.com/fluxcd/flux2)** `fluxcd/flux2` — Go
-- **[sponsors/rohitg00](https://github.com/sponsors/rohitg00)** `sponsors/rohitg00` — Python
-- **[elastic/elasticsearch](https://github.com/elastic/elasticsearch)** `elastic/elasticsearch` — Java
-- **[sponsors/nodejs](https://github.com/sponsors/nodejs)** `sponsors/nodejs` — JavaScript
-- **[rancher/rancher](https://github.com/rancher/rancher)** `rancher/rancher` — Go
-- **[goharbor/harbor](https://github.com/goharbor/harbor)** `goharbor/harbor` — Go
-- **[zeux/meshoptimizer](https://github.com/zeux/meshoptimizer)** `zeux/meshoptimizer` — C++
-- **[prometheus/prometheus](https://github.com/prometheus/prometheus)** `prometheus/prometheus` — Go
-- **[grafana/loki](https://github.com/grafana/loki)** `grafana/loki` — Go
-- **[nrwl/nx](https://github.com/nrwl/nx)** `nrwl/nx` — TypeScript
-- **[vercel/ai](https://github.com/vercel/ai)** `vercel/ai` — TypeScript
-- **[mattermost/mattermost](https://github.com/mattermost/mattermost)** `mattermost/mattermost` — TypeScript
-- **[elastic/kibana](https://github.com/elastic/kibana)** `elastic/kibana` — TypeScript
+- **[hindsightai/hindsight](https://github.com/hindsightai/hindsight)** `hindsightai/hindsight` — Python
+- **[sponsors/mksglu](https://github.com/sponsors/mksglu)** `sponsors/mksglu` — JavaScript
+- **[langbot-app/LangBot](https://github.com/langbot-app/LangBot)** `langbot-app/LangBot` — Python
+- **[sponsors/ethanplusai](https://github.com/sponsors/ethanplusai)** `sponsors/ethanplusai` — Python
+- **[XiaomingX/ai-money-maker-handbook](https://github.com/XiaomingX/ai-money-maker-handbook)** `XiaomingX/ai-money-maker-handbook` — CSS
+- **[ahmedkhaleel2004/gitdiagram](https://github.com/ahmedkhaleel2004/gitdiagram)** `ahmedkhaleel2004/gitdiagram` — TypeScript
+- **[BytePioneer-AI/codex-host](https://github.com/BytePioneer-AI/codex-host)** `BytePioneer-AI/codex-host` — TypeScript
+- **[THU-MAIC/OpenMAIC](https://github.com/THU-MAIC/OpenMAIC)** `THU-MAIC/OpenMAIC` — TypeScript
+- **[makeplane/plane](https://github.com/makeplane/plane)** `makeplane/plane` — TypeScript
+- **[LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat)** `LibreChat-AI/LibreChat` — TypeScript
+- **[monid-ai/monid](https://github.com/monid-ai/monid)** `monid-ai/monid` — TypeScript
+- **[sponsors/AienTech](https://github.com/sponsors/AienTech)** `sponsors/AienTech` — TypeScript
+- **[agentvivekkumar/dontbemichael](https://github.com/agentvivekkumar/dontbemichael)** `agentvivekkumar/dontbemichael` — TypeScript
+- **[monkeytypegame/monkeytype](https://github.com/monkeytypegame/monkeytype)** `monkeytypegame/monkeytype` — TypeScript
+- **[openai/codex-security](https://github.com/openai/codex-security)** `openai/codex-security` — TypeScript
 
 ---
 _github-radar v1.2 · zero-dependency Node scraper_
