@@ -1,382 +1,473 @@
 {
-  "date": "2026-12-13",
-  "generated": "2026-12-13T04:48:17.483Z",
-  "newCount": 55,
+  "date": "2026-12-14",
+  "generated": "2026-12-14T03:55:40.420Z",
+  "newCount": 69,
   "errors": [],
   "releases": [],
-  "commits": [],
+  "commits": [
+    {
+      "id": "cmt:decolua/9router/467e8ed720641e9fb1fbb22545c56036c10078be",
+      "section": "commits",
+      "repo": "decolua/9router",
+      "title": "# v0.6.2 (2026-12-13)",
+      "url": "https://github.com/decolua/9router/commit/467e8ed720641e9fb1fbb22545c56036c10078be",
+      "when": "2026-12-13T10:44:33Z",
+      "note": "decolua"
+    },
+    {
+      "id": "cmt:decolua/9router/0518d09cb91816afb82149ea0deecdc464f8203a",
+      "section": "commits",
+      "repo": "decolua/9router",
+      "title": "feat(cursor): proxy AgentService, refresh IDE sessions, add Grok models",
+      "url": "https://github.com/decolua/9router/commit/0518d09cb91816afb82149ea0deecdc464f8203a",
+      "when": "2026-12-13T10:14:08Z",
+      "note": "Mahdi Darabi"
+    },
+    {
+      "id": "cmt:decolua/9router/3e57bfc203c1f81dec51533466abc85fb6bc37e8",
+      "section": "commits",
+      "repo": "decolua/9router",
+      "title": "fix(kiro): translate OpenAI reasoning effort into thinking budgets",
+      "url": "https://github.com/decolua/9router/commit/3e57bfc203c1f81dec51533466abc85fb6bc37e8",
+      "when": "2026-12-13T10:02:55Z",
+      "note": "anh nguyen"
+    },
+    {
+      "id": "cmt:decolua/9router/8213122446a96de3f005aaa5c30c586d2e87221a",
+      "section": "commits",
+      "repo": "decolua/9router",
+      "title": "fix(ollama): keep multi-byte UTF-8 characters across stream chunks",
+      "url": "https://github.com/decolua/9router/commit/8213122446a96de3f005aaa5c30c586d2e87221a",
+      "when": "2026-12-13T10:02:48Z",
+      "note": "CJstate"
+    },
+    {
+      "id": "cmt:decolua/9router/c3c10f0561d74c079a9bbd79b5c428f727fe7214",
+      "section": "commits",
+      "repo": "decolua/9router",
+      "title": "feat(minimax-cn): add MiniMax-M3.1-Flash to MiniMax (China)",
+      "url": "https://github.com/decolua/9router/commit/c3c10f0561d74c079a9bbd79b5c428f727fe7214",
+      "when": "2026-12-13T10:02:18Z",
+      "note": "SaladDay"
+    },
+    {
+      "id": "cmt:decolua/9router/107ee2be4f530f58021aac3a024a976dc0810670",
+      "section": "commits",
+      "repo": "decolua/9router",
+      "title": "fix(kimi): route Moonshot platform API keys to the platform endpoint",
+      "url": "https://github.com/decolua/9router/commit/107ee2be4f530f58021aac3a024a976dc0810670",
+      "when": "2026-12-12T14:48:54Z",
+      "note": "marius-ar"
+    },
+    {
+      "id": "cmt:decolua/9router/2ea6de0d9bc41701f6968cdd76e3d48a44d2de5a",
+      "section": "commits",
+      "repo": "decolua/9router",
+      "title": "fix(codex): keep queued requests failover-safe until the overload arrives",
+      "url": "https://github.com/decolua/9router/commit/2ea6de0d9bc41701f6968cdd76e3d48a44d2de5a",
+      "when": "2026-12-12T14:45:48Z",
+      "note": "Rafli Ahmad Zulfikar"
+    },
+    {
+      "id": "cmt:decolua/9router/07f4f3acf84968def2adc922ed8e33b44dde4331",
+      "section": "commits",
+      "repo": "decolua/9router",
+      "title": "feat(codex): add GPT 6.3 Astra and bump the Codex identity to 0.177.1",
+      "url": "https://github.com/decolua/9router/commit/07f4f3acf84968def2adc922ed8e33b44dde4331",
+      "when": "2026-12-12T14:45:43Z",
+      "note": "Rafli Ahmad Zulfikar"
+    }
+  ],
   "new-repos": [],
   "apps": [
     {
-      "id": "app:markermoane/Hunter",
+      "id": "app:shkzhang/dsh-latex-workshop",
       "section": "apps",
-      "repo": "markermoane/Hunter",
-      "title": "Autonomous AI agent for Kwork: parses freelance orders, evaluates tasks, generates tailored proposals, and sends instant",
-      "url": "https://github.com/markermoane/Hunter",
-      "when": "2026-12-13T00:31:02Z",
+      "repo": "shkzhang/dsh-latex-workshop",
+      "title": "AI-native LaTeX Workshop for DeepSeek Harness — multi-file workbench, 3-way SyncTeX, bilingual math translation, ECDICT ",
+      "url": "https://github.com/shkzhang/dsh-latex-workshop",
+      "when": "2026-12-14T01:42:28Z",
+      "note": "JavaScript · ★3 · #ai-agent"
+    },
+    {
+      "id": "app:wseinsshop-alt/VPN-Watch",
+      "section": "apps",
+      "repo": "wseinsshop-alt/VPN-Watch",
+      "title": "Telegram-бот для мониторинга доступности своих VPN-серверов из России, Германии и Нидерландов через Globalping · Pteroda",
+      "url": "https://github.com/wseinsshop-alt/VPN-Watch",
+      "when": "2026-12-13T20:14:14Z",
       "note": "Python · ★1 · #telegram-bot"
     },
     {
-      "id": "app:stoyanovvK/grokbot-forever-mode",
+      "id": "app:Leaf296/Windows-Timer-Resolution",
       "section": "apps",
-      "repo": "stoyanovvK/grokbot-forever-mode",
-      "title": "Astra works for a day. GrokBot works every day. Forever mode for GrokBot: done test, checkpoint, resume routine, checker",
-      "url": "https://github.com/stoyanovvK/grokbot-forever-mode",
-      "when": "2026-12-12T23:57:30Z",
-      "note": "HTML · ★3 · #automation"
+      "repo": "Leaf296/Windows-Timer-Resolution",
+      "title": "Windows timer resolution utility for adjusting system timer intervals and measuring Sleep() precision",
+      "url": "https://github.com/Leaf296/Windows-Timer-Resolution",
+      "when": "2026-12-13T19:31:29Z",
+      "note": "C++ · ★21 · #automation"
     },
     {
-      "id": "app:koraykarcan/magis-housing-bot",
+      "id": "app:Cicada528/cf-seo-audit",
       "section": "apps",
-      "repo": "koraykarcan/magis-housing-bot",
-      "title": "Telegram alerts for new Magis Real Estate rentals in any city. CLI and desktop app.",
-      "url": "https://github.com/koraykarcan/magis-housing-bot",
-      "when": "2026-12-12T21:51:00Z",
-      "note": "Python · ★1 · #telegram-bot"
-    },
-    {
-      "id": "app:BozkirAI/evrak",
-      "section": "apps",
-      "repo": "BozkirAI/evrak",
-      "title": "Öğretmenler için zümre, veli toplantısı, kulüp tutanağı ve performans rubriği hazırlayan ücretsiz, çevrimdışı A4 baskı P",
-      "url": "https://github.com/BozkirAI/evrak",
-      "when": "2026-12-12T19:43:01Z",
-      "note": "TypeScript · ★1 · #pwa"
-    },
-    {
-      "id": "app:BozkirAI/grafik",
-      "section": "apps",
-      "repo": "BozkirAI/grafik",
-      "title": "Çoklu fonksiyon çizici, türev, kök/kesişim bulucu, denklem/matris çözücü ve SI birim dönüştürücü sunan ücretsiz, çevrimd",
-      "url": "https://github.com/BozkirAI/grafik",
-      "when": "2026-12-12T19:42:51Z",
-      "note": "TypeScript · ★1 · #pwa"
-    },
-    {
-      "id": "app:STARMEXXX/rip-gpt-6.3-astra",
-      "section": "apps",
-      "repo": "STARMEXXX/rip-gpt-6.3-astra",
-      "title": "openai wants $500/mo for astra. this runs the strongest free model your computer can handle. one command, offline, no li",
-      "url": "https://github.com/STARMEXXX/rip-gpt-6.3-astra",
-      "when": "2026-12-12T17:50:50Z",
-      "note": "Python · ★10 · #telegram-bot"
-    },
-    {
-      "id": "app:rootremon/RekanBridge",
-      "section": "apps",
-      "repo": "rootremon/RekanBridge",
-      "title": "Let an AI agent drive your own Android phone: accessibility companion app + end-to-end encrypted Cloudflare relay + CLI ",
-      "url": "https://github.com/rootremon/RekanBridge",
-      "when": "2026-12-12T17:49:31Z",
-      "note": "Python · ★6 · #ai-agent"
-    },
-    {
-      "id": "app:OpenVFXStudio/Open-VFX-Studio",
-      "section": "apps",
-      "repo": "OpenVFXStudio/Open-VFX-Studio",
-      "title": "Free, open-source AI video editor and local AI video generator. Your own agent (Claude Code, Codex, Gemini) edits throug",
-      "url": "https://github.com/OpenVFXStudio/Open-VFX-Studio",
-      "when": "2026-12-12T15:27:02Z",
-      "note": "Rust · ★4 · #mcp-server"
-    },
-    {
-      "id": "app:Phosphenq/astra-bloomberg-terminal",
-      "section": "apps",
-      "repo": "Phosphenq/astra-bloomberg-terminal",
-      "title": "Open-source institutional market terminal powered by GPT-6.3 Astra: 7 zero-key live feeds, SEC EDGAR XBRL DCF (.xlsx), V",
-      "url": "https://github.com/Phosphenq/astra-bloomberg-terminal",
-      "when": "2026-12-12T15:12:36Z",
-      "note": "Python · ★4 · #mcp-server"
-    },
-    {
-      "id": "app:Mehdi-charfi/api-shadow",
-      "section": "apps",
-      "repo": "Mehdi-charfi/api-shadow",
-      "title": "Record real HTTP traffic, replay it against your rewritten API, get a precise noise-filtered diff. Catches silent Pydant",
-      "url": "https://github.com/Mehdi-charfi/api-shadow",
-      "when": "2026-12-12T13:48:16Z",
-      "note": "Python · ★8 · #mcp-server"
-    },
-    {
-      "id": "app:Zenalghi/TBH-Trainer",
-      "section": "apps",
-      "repo": "Zenalghi/TBH-Trainer",
-      "title": "Standalone native x64 WPF trainer & QoL automation suite for TaskBar Hero — featuring live HP telemetry, AOB-resilient x",
-      "url": "https://github.com/Zenalghi/TBH-Trainer",
-      "when": "2026-12-12T13:41:48Z",
-      "note": "— · ★2 · #automation"
-    },
-    {
-      "id": "app:Alwoytace/baidu-hot-search-crawler",
-      "section": "apps",
-      "repo": "Alwoytace/baidu-hot-search-crawler",
-      "title": "🔥 轻量级百度热搜爬虫：抓取实时热搜榜及每条热搜的相关内容，保存为 CSV | Lightweight crawler for Baidu's real-time trending list and related results, sa",
-      "url": "https://github.com/Alwoytace/baidu-hot-search-crawler",
-      "when": "2026-12-12T13:33:10Z",
+      "repo": "Cicada528/cf-seo-audit",
+      "title": "零依赖的网站搜索引擎收录体检：检查爬虫可达性、sitemap、SSR、viewport、favicon、结构化数据",
+      "url": "https://github.com/Cicada528/cf-seo-audit",
+      "when": "2026-12-13T19:01:52Z",
       "note": "Python · ★1 · #web-scraping"
     },
     {
-      "id": "app:swainsmruti026-byte/sk-green",
+      "id": "app:nk-batman21/afar",
       "section": "apps",
-      "repo": "swainsmruti026-byte/sk-green",
-      "title": "SK Green — photo editor by Smrutiranjan (source)",
-      "url": "https://github.com/swainsmruti026-byte/sk-green",
-      "when": "2026-12-12T11:05:03Z",
+      "repo": "nk-batman21/afar",
+      "title": "Control Claude Code from your phone and let Claude use your own signed-in Chrome. Open source plugin: approve commands, ",
+      "url": "https://github.com/nk-batman21/afar",
+      "when": "2026-12-13T16:20:06Z",
+      "note": "TypeScript · ★14 · #pwa"
+    },
+    {
+      "id": "app:Michaelzhao9/reflex-lab",
+      "section": "apps",
+      "repo": "Michaelzhao9/reflex-lab",
+      "title": "离线认知训练 PWA：舒尔特方格、Stroop、Go/No-Go、N-back、反应时。单文件，零依赖，数据只留本机。",
+      "url": "https://github.com/Michaelzhao9/reflex-lab",
+      "when": "2026-12-13T15:21:41Z",
       "note": "HTML · ★2 · #pwa"
     },
     {
-      "id": "app:keyvanarasteh/workers-lab",
+      "id": "app:KITEG21/jobpilot",
       "section": "apps",
-      "repo": "keyvanarasteh/workers-lab",
-      "title": "Open-source lab for building secure Telegram bots on Cloudflare Workers and Telegram Serverless",
-      "url": "https://github.com/keyvanarasteh/workers-lab",
-      "when": "2026-12-12T10:48:17Z",
-      "note": "TypeScript · ★6 · #telegram-bot"
+      "repo": "KITEG21/jobpilot",
+      "title": "Self-hosted job-search cockpit: scrape job portals on a schedule, dedupe and rank postings with AI, generate tailored CV",
+      "url": "https://github.com/KITEG21/jobpilot",
+      "when": "2026-12-13T14:28:10Z",
+      "note": "TypeScript · ★7 · #automation"
     },
     {
-      "id": "app:fanluweily-sys/ProxyWatch",
+      "id": "app:AISoltani/humanizer-omni",
       "section": "apps",
-      "repo": "fanluweily-sys/ProxyWatch",
-      "title": "代理哨兵 · 面向 Mihomo / OpenClash 的分组监控、故障切换、AI 可达性与出口诊断面板",
-      "url": "https://github.com/fanluweily-sys/ProxyWatch",
-      "when": "2026-12-12T10:16:05Z",
-      "note": "Python · ★1 · #pwa"
+      "repo": "AISoltani/humanizer-omni",
+      "title": "Make AI-written text read like a person wrote it, with every fact kept. Detects the genre (academic, professional, socia",
+      "url": "https://github.com/AISoltani/humanizer-omni",
+      "when": "2026-12-13T13:55:40Z",
+      "note": "HTML · ★3 · #mcp-server"
+    },
+    {
+      "id": "app:crispens/fanqiecli",
+      "section": "apps",
+      "repo": "crispens/fanqiecli",
+      "title": "番茄CLI（fanqiecli）：番茄小说全平台阅读与批量下载工具 — 在线书城阅读器 + 免依赖单文件跨平台 CLI + AI Agent Skill（Claude Code / Codex / Cursor / Antigravity）",
+      "url": "https://github.com/crispens/fanqiecli",
+      "when": "2026-12-13T13:25:49Z",
+      "note": "Shell · ★56 · #ai-agent"
+    },
+    {
+      "id": "app:tasin-py/StarC-Tool",
+      "section": "apps",
+      "repo": "tasin-py/StarC-Tool",
+      "title": "Star Cineplex ticket watcher & seat picker: star seat levels, Telegram/Discord alerts, you pay.",
+      "url": "https://github.com/tasin-py/StarC-Tool",
+      "when": "2026-12-13T12:53:13Z",
+      "note": "Python · ★2 · #telegram-bot"
+    },
+    {
+      "id": "app:anubhav-n-mishra/sharpTrail",
+      "section": "apps",
+      "repo": "anubhav-n-mishra/sharpTrail",
+      "title": "Learn C# and .NET with 90 interactive lessons, 18 practice problems, seven projects and an offline Roslyn compiler in th",
+      "url": "https://github.com/anubhav-n-mishra/sharpTrail",
+      "when": "2026-12-13T12:11:03Z",
+      "note": "JavaScript · ★2 · #pwa"
+    },
+    {
+      "id": "app:liangyuer/LuoDesk",
+      "section": "apps",
+      "repo": "liangyuer/LuoDesk",
+      "title": "Liquid Glass AI Agent desktop hub & NetEase word-by-word lyrics tablet console (Rust + Tauri 2 + React 19 PWA + Android ",
+      "url": "https://github.com/liangyuer/LuoDesk",
+      "when": "2026-12-13T12:06:11Z",
+      "note": "Rust · ★3 · #ai-agent"
+    },
+    {
+      "id": "app:PicoSpearShaft/MKV-to-MP4-Auto-Remux-Watcher",
+      "section": "apps",
+      "repo": "PicoSpearShaft/MKV-to-MP4-Auto-Remux-Watcher",
+      "title": "Automatic MKV-to-MP4 Folder Remuxer for Windows 10/11: Watch your recordings folder and automatically remux safe `.mkv` ",
+      "url": "https://github.com/PicoSpearShaft/MKV-to-MP4-Auto-Remux-Watcher",
+      "when": "2026-12-13T11:57:23Z",
+      "note": "— · ★20 · #automation"
+    },
+    {
+      "id": "app:layeranemoneawaken/Invoice-Receipt-Smart-Renamer",
+      "section": "apps",
+      "repo": "layeranemoneawaken/Invoice-Receipt-Smart-Renamer",
+      "title": "Batch Invoice & Document Date Renamer for Windows 10/11: Automatically rename messy downloads into clean `YYYY-MM-DD_Ven",
+      "url": "https://github.com/layeranemoneawaken/Invoice-Receipt-Smart-Renamer",
+      "when": "2026-12-13T11:56:02Z",
+      "note": "— · ★20 · #automation"
+    },
+    {
+      "id": "app:Hanzzza/vector-field-workbench-open",
+      "section": "apps",
+      "repo": "Hanzzza/vector-field-workbench-open",
+      "title": "Explore 2D and 3D vector fields in your browser. Edit equations, trace particles, measure divergence and curl, and expor",
+      "url": "https://github.com/Hanzzza/vector-field-workbench-open",
+      "when": "2026-12-13T08:33:10Z",
+      "note": "TypeScript · ★2 · #pwa"
     }
   ],
   "showhn": [
     {
-      "id": "hn:50872907",
+      "id": "hn:50884887",
       "section": "showhn",
-      "repo": "Show HN #50872907",
-      "title": "Show HN: LogicDrawer, an open source digital logic simulator in the browser",
-      "url": "https://logicdrawer.app/",
-      "when": "2026-12-13T04:39:48Z",
+      "repo": "Show HN #50884887",
+      "title": "Show HN: CohortLens – Client-side SaaS cohort retention engine in one HTML file",
+      "url": "https://nexusmedialab04-art.github.io/cohortlens-client-side-saas-retention-mrr-engine/",
+      "when": "2026-12-14T03:45:59Z",
       "note": "1 pts · 0 comments"
     },
     {
-      "id": "hn:50872847",
+      "id": "hn:50884859",
       "section": "showhn",
-      "repo": "Show HN #50872847",
-      "title": "Show HN: Router Sentinel – Auditing OpenMinion 0.1.26, Remote MCP and X402 APIs",
-      "url": "https://github.com/buibuibui9527/cortensor-router-sentinel",
-      "when": "2026-12-13T04:27:02Z",
+      "repo": "Show HN #50884859",
+      "title": "Show HN: Open-source music studio built around Strudel and GPT 6.3 Astra",
+      "url": "https://128.computer",
+      "when": "2026-12-14T03:43:25Z",
       "note": "1 pts · 0 comments"
     },
     {
-      "id": "hn:50872750",
+      "id": "hn:50884807",
       "section": "showhn",
-      "repo": "Show HN #50872750",
-      "title": "Show HN: ADayFrom – Write about your day, get one stranger's day back",
-      "url": "https://adayfrom.com",
-      "when": "2026-12-13T04:08:53Z",
+      "repo": "Show HN #50884807",
+      "title": "Show HN: Mict – A Nix bundle of tools for code tracing and network control",
+      "url": "https://github.com/Crux-xurC/mict",
+      "when": "2026-12-14T03:35:34Z",
+      "note": "2 pts · 1 comments"
+    },
+    {
+      "id": "hn:50884763",
+      "section": "showhn",
+      "repo": "Show HN #50884763",
+      "title": "Show HN: Bulk Barcode Maker – Client-side bulk barcode label sheets",
+      "url": "https://bulkbarcodemaker.com/",
+      "when": "2026-12-14T03:29:14Z",
       "note": "1 pts · 0 comments"
     },
     {
-      "id": "hn:50872628",
+      "id": "hn:50884737",
       "section": "showhn",
-      "repo": "Show HN #50872628",
-      "title": "Show HN: Apex Drift Zero – 300 km/h browser arcade drift demo (14 tracks, 0 ads)",
-      "url": "https://apexdriftzero.com/",
-      "when": "2026-12-13T03:44:42Z",
-      "note": "1 pts · 0 comments"
-    },
-    {
-      "id": "hn:50872571",
-      "section": "showhn",
-      "repo": "Show HN #50872571",
-      "title": "Show HN: Uptime monitoring for AI features, not just status codes",
-      "url": "https://spotdowntime.com",
-      "when": "2026-12-13T03:28:24Z",
-      "note": "2 pts · 0 comments"
-    },
-    {
-      "id": "hn:50872528",
-      "section": "showhn",
-      "repo": "Show HN #50872528",
-      "title": "Show HN: Interactive 3D Engine for Learning",
-      "url": "https://gmnz.xyz/motorlab/",
-      "when": "2026-12-13T03:21:00Z",
-      "note": "5 pts · 0 comments"
-    },
-    {
-      "id": "hn:50872416",
-      "section": "showhn",
-      "repo": "Show HN #50872416",
-      "title": "Show HN: A US lottery tax and lump-sum vs. annuity calculator",
-      "url": "https://lotterytax.app/",
-      "when": "2026-12-13T03:02:25Z",
-      "note": "2 pts · 0 comments"
-    },
-    {
-      "id": "hn:50872399",
-      "section": "showhn",
-      "repo": "Show HN #50872399",
-      "title": "Show HN: Local Git hook for active code review (Help needed)",
-      "url": "https://afonsopaiva.github.io/kanko/",
-      "when": "2026-12-13T02:58:12Z",
-      "note": "11 pts · 0 comments"
-    },
-    {
-      "id": "hn:50872295",
-      "section": "showhn",
-      "repo": "Show HN #50872295",
-      "title": "Show HN: NexusShield – local secret, SBoM and license scanner (CLI and Action)",
-      "url": "https://github.com/itsolutions-global/it-solutions-suite",
-      "when": "2026-12-13T02:41:04Z",
-      "note": "2 pts · 0 comments"
-    },
-    {
-      "id": "hn:50872111",
-      "section": "showhn",
-      "repo": "Show HN #50872111",
-      "title": "Show HN: Ask your phone anything with no internet, get the real source passage",
-      "url": "https://unshut.org/",
-      "when": "2026-12-13T02:04:50Z",
-      "note": "3 pts · 2 comments"
-    },
-    {
-      "id": "hn:50871967",
-      "section": "showhn",
-      "repo": "Show HN #50871967",
-      "title": "Show HN: Faster matrix multiplication formulas verified across 17B equations",
-      "url": "https://github.com/ZortexHQ/fast-matrix-multiplication-certificates",
-      "when": "2026-12-13T01:44:06Z",
-      "note": "1 pts · 0 comments"
-    },
-    {
-      "id": "hn:50871923",
-      "section": "showhn",
-      "repo": "Show HN #50871923",
-      "title": "Show HN: I made an app for learning world geography with spaced repetition",
-      "url": "https://atlaswhiz.app/",
-      "when": "2026-12-13T01:34:52Z",
-      "note": "2 pts · 0 comments"
-    },
-    {
-      "id": "hn:50871918",
-      "section": "showhn",
-      "repo": "Show HN #50871918",
-      "title": "Show HN: Test your SD-JWT verifier against signed, recheckable EU test cases",
-      "url": "https://github.com/blackbox-protocol/blackbox-protocol",
-      "when": "2026-12-13T01:34:11Z",
-      "note": "2 pts · 0 comments"
-    },
-    {
-      "id": "hn:50871903",
-      "section": "showhn",
-      "repo": "Show HN #50871903",
-      "title": "Show HN: BabbleGem.app – send cypher messages to friends",
-      "url": "https://babelgem.app/",
-      "when": "2026-12-13T01:30:56Z",
-      "note": "1 pts · 0 comments"
-    },
-    {
-      "id": "hn:50871796",
-      "section": "showhn",
-      "repo": "Show HN #50871796",
-      "title": "Show HN: TracePcap – Self-hosted PCAP forensics with Suricata and local LLMs",
-      "url": "https://github.com/NotYuSheng/TracePcap",
-      "when": "2026-12-13T01:14:04Z",
+      "repo": "Show HN #50884737",
+      "title": "Show HN: Agentscm.ai – less agent rework and runner minutes for CI/CD",
+      "url": "https://agentscm.ai/",
+      "when": "2026-12-14T03:26:16Z",
       "note": "3 pts · 0 comments"
+    },
+    {
+      "id": "hn:50884158",
+      "section": "showhn",
+      "repo": "Show HN #50884158",
+      "title": "Show HN: DiffSnap – Zero-upload side-by-side JSON/code diff and URL-hash sharing",
+      "url": "https://diff.qufengyu.com/",
+      "when": "2026-12-14T02:13:25Z",
+      "note": "1 pts · 0 comments"
+    },
+    {
+      "id": "hn:50884028",
+      "section": "showhn",
+      "repo": "Show HN #50884028",
+      "title": "Show HN: A robot that physically operate an iPhone",
+      "url": "https://github.com/physiclaw/PhysiClaw",
+      "when": "2026-12-14T01:54:29Z",
+      "note": "10 pts · 5 comments"
+    },
+    {
+      "id": "hn:50884005",
+      "section": "showhn",
+      "repo": "Show HN #50884005",
+      "title": "Show HN: SuggestAPI – The discovery layer for modern commerce",
+      "url": "https://www.suggestapi.com/",
+      "when": "2026-12-14T01:50:09Z",
+      "note": "3 pts · 1 comments"
+    },
+    {
+      "id": "hn:50884001",
+      "section": "showhn",
+      "repo": "Show HN #50884001",
+      "title": "Show HN: Metro – octilinear transit map layout",
+      "url": "https://dawnofthe.dad/metro",
+      "when": "2026-12-14T01:49:40Z",
+      "note": "3 pts · 0 comments"
+    },
+    {
+      "id": "hn:50883791",
+      "section": "showhn",
+      "repo": "Show HN #50883791",
+      "title": "Show HN: An interactive guide to how GPUs are made",
+      "url": "https://silicon.artfish.ai/",
+      "when": "2026-12-14T01:21:59Z",
+      "note": "3 pts · 1 comments"
+    },
+    {
+      "id": "hn:50883577",
+      "section": "showhn",
+      "repo": "Show HN #50883577",
+      "title": "Show HN: Taset Neo – your coding agents know what you did yesterday",
+      "url": "https://github.com/taset-neo/taset",
+      "when": "2026-12-14T00:54:55Z",
+      "note": "2 pts · 0 comments"
+    },
+    {
+      "id": "hn:50883420",
+      "section": "showhn",
+      "repo": "Show HN #50883420",
+      "title": "Show HN: Market Town – Watch stock market participant interact",
+      "url": "https://noisehuntlab.com/lab/market-town/",
+      "when": "2026-12-14T00:38:21Z",
+      "note": "1 pts · 0 comments"
+    },
+    {
+      "id": "hn:50883261",
+      "section": "showhn",
+      "repo": "Show HN #50883261",
+      "title": "Show HN: Fragment Shaders with GPT Astra 6.3",
+      "url": "https://twitter.com/gokayfem/status/2132155118778757339",
+      "when": "2026-12-14T00:19:10Z",
+      "note": "6 pts · 0 comments"
+    },
+    {
+      "id": "hn:50883174",
+      "section": "showhn",
+      "repo": "Show HN #50883174",
+      "title": "Show HN: TickScope - Rust/WebGPU tick and L2 orderbook backtest debugger",
+      "url": "https://tickscope.pages.dev",
+      "when": "2026-12-14T00:08:38Z",
+      "note": "2 pts · 0 comments"
+    },
+    {
+      "id": "hn:50883144",
+      "section": "showhn",
+      "repo": "Show HN #50883144",
+      "title": "Show HN: Compiled – Cute 2026 Recap for Claude Code",
+      "url": "https://sukipark.com/compiled/",
+      "when": "2026-12-14T00:05:21Z",
+      "note": "5 pts · 0 comments"
     }
   ],
   "trending": [
     {
-      "id": "trend:BaaRai/ARTEX",
+      "id": "trend:KeygraphHQ/shannon",
       "section": "trending",
-      "repo": "BaaRai/ARTEX",
-      "title": "BaaRai/ARTEX",
-      "url": "https://github.com/BaaRai/ARTEX",
+      "repo": "KeygraphHQ/shannon",
+      "title": "KeygraphHQ/shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "when": null,
+      "note": "TypeScript"
+    },
+    {
+      "id": "trend:sponsors/AlexsJones",
+      "section": "trending",
+      "repo": "sponsors/AlexsJones",
+      "title": "sponsors/AlexsJones",
+      "url": "https://github.com/sponsors/AlexsJones",
+      "when": null,
+      "note": "Rust"
+    },
+    {
+      "id": "trend:shiyu-coder/Kronos",
+      "section": "trending",
+      "repo": "shiyu-coder/Kronos",
+      "title": "shiyu-coder/Kronos",
+      "url": "https://github.com/shiyu-coder/Kronos",
+      "when": null,
+      "note": "Python"
+    },
+    {
+      "id": "trend:antoniaci/blackbird",
+      "section": "trending",
+      "repo": "antoniaci/blackbird",
+      "title": "antoniaci/blackbird",
+      "url": "https://github.com/antoniaci/blackbird",
+      "when": null,
+      "note": "Python"
+    },
+    {
+      "id": "trend:sponsors/abhinavxd",
+      "section": "trending",
+      "repo": "sponsors/abhinavxd",
+      "title": "sponsors/abhinavxd",
+      "url": "https://github.com/sponsors/abhinavxd",
       "when": null,
       "note": "Go"
     },
     {
-      "id": "trend:CopilotKit/OpenBot",
+      "id": "trend:heygen-com/hyperframes",
       "section": "trending",
-      "repo": "CopilotKit/OpenBot",
-      "title": "CopilotKit/OpenBot",
-      "url": "https://github.com/CopilotKit/OpenBot",
+      "repo": "heygen-com/hyperframes",
+      "title": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
       "when": null,
       "note": "TypeScript"
     },
     {
-      "id": "trend:twobirdsfly/Hentai-Park",
+      "id": "trend:CNCKitchen/ScanRuler",
       "section": "trending",
-      "repo": "twobirdsfly/Hentai-Park",
-      "title": "twobirdsfly/Hentai-Park",
-      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "repo": "CNCKitchen/ScanRuler",
+      "title": "CNCKitchen/ScanRuler",
+      "url": "https://github.com/CNCKitchen/ScanRuler",
       "when": null,
       "note": "TypeScript"
     },
     {
-      "id": "trend:sponsors/spin311",
+      "id": "trend:DouyinFE/semi-design",
       "section": "trending",
-      "repo": "sponsors/spin311",
-      "title": "sponsors/spin311",
-      "url": "https://github.com/sponsors/spin311",
+      "repo": "DouyinFE/semi-design",
+      "title": "DouyinFE/semi-design",
+      "url": "https://github.com/DouyinFE/semi-design",
       "when": null,
       "note": "TypeScript"
     },
     {
-      "id": "trend:Prism-Shadow/penguin-harness",
+      "id": "trend:KnockOutEZ/wigolo",
       "section": "trending",
-      "repo": "Prism-Shadow/penguin-harness",
-      "title": "Prism-Shadow/penguin-harness",
-      "url": "https://github.com/Prism-Shadow/penguin-harness",
+      "repo": "KnockOutEZ/wigolo",
+      "title": "KnockOutEZ/wigolo",
+      "url": "https://github.com/KnockOutEZ/wigolo",
       "when": null,
       "note": "TypeScript"
     },
     {
-      "id": "trend:EveryInc/compound-engineering-plugin",
+      "id": "trend:tashfeenahmed/freellmapi",
       "section": "trending",
-      "repo": "EveryInc/compound-engineering-plugin",
-      "title": "EveryInc/compound-engineering-plugin",
-      "url": "https://github.com/EveryInc/compound-engineering-plugin",
+      "repo": "tashfeenahmed/freellmapi",
+      "title": "tashfeenahmed/freellmapi",
+      "url": "https://github.com/tashfeenahmed/freellmapi",
       "when": null,
       "note": "TypeScript"
     },
     {
-      "id": "trend:OpenCTI-Platform/opencti",
+      "id": "trend:Crosstalk-Solutions/project-nomad",
       "section": "trending",
-      "repo": "OpenCTI-Platform/opencti",
-      "title": "OpenCTI-Platform/opencti",
-      "url": "https://github.com/OpenCTI-Platform/opencti",
+      "repo": "Crosstalk-Solutions/project-nomad",
+      "title": "Crosstalk-Solutions/project-nomad",
+      "url": "https://github.com/Crosstalk-Solutions/project-nomad",
       "when": null,
       "note": "TypeScript"
     },
     {
-      "id": "trend:lidge-jun/opencodex",
+      "id": "trend:simonlin1212/Vibe-Research",
       "section": "trending",
-      "repo": "lidge-jun/opencodex",
-      "title": "lidge-jun/opencodex",
-      "url": "https://github.com/lidge-jun/opencodex",
+      "repo": "simonlin1212/Vibe-Research",
+      "title": "simonlin1212/Vibe-Research",
+      "url": "https://github.com/simonlin1212/Vibe-Research",
       "when": null,
       "note": "TypeScript"
     },
     {
-      "id": "trend:EthanYoQ/Pagekin",
+      "id": "trend:AgnesAI-Labs/agnes-harness",
       "section": "trending",
-      "repo": "EthanYoQ/Pagekin",
-      "title": "EthanYoQ/Pagekin",
-      "url": "https://github.com/EthanYoQ/Pagekin",
-      "when": null,
-      "note": "TypeScript"
-    },
-    {
-      "id": "trend:awslabs/aidlc-workflows",
-      "section": "trending",
-      "repo": "awslabs/aidlc-workflows",
-      "title": "awslabs/aidlc-workflows",
-      "url": "https://github.com/awslabs/aidlc-workflows",
-      "when": null,
-      "note": "TypeScript"
-    },
-    {
-      "id": "trend:davidondrej/cloudroom",
-      "section": "trending",
-      "repo": "davidondrej/cloudroom",
-      "title": "davidondrej/cloudroom",
-      "url": "https://github.com/davidondrej/cloudroom",
+      "repo": "AgnesAI-Labs/agnes-harness",
+      "title": "AgnesAI-Labs/agnes-harness",
+      "url": "https://github.com/AgnesAI-Labs/agnes-harness",
       "when": null,
       "note": "TypeScript"
     }
