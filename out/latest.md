@@ -1,6 +1,6 @@
-# GitHub Radar — 2026-12-15
+# GitHub Radar — 2026-12-16
 
-_80 new item(s) since last run · generated 2026-12-15T10:14:41.298Z_
+_54 new item(s) since last run · generated 2026-12-16T06:03:18.852Z_
 
 ## 🚀 Releases
 
@@ -8,72 +8,57 @@ _Nothing new._
 
 ## 🔨 Fresh commits
 
-- **[# v0.6.3 (2026-12-15)](https://github.com/decolua/9router/commit/44e0aa4ffabc1ea8665b12a5de2a5bfb127a9cfd)** `decolua/9router` — decolua · 2026-12-15
-- **[feat(endpoint): simplify API key editor and model access controls](https://github.com/decolua/9router/commit/44296e78fe21bff38d03b709555e9d0cb3305b2d)** `decolua/9router` — Mike · 2026-12-15
-- **[fix(usage): rank grouped rows by displayed values](https://github.com/decolua/9router/commit/285121256a7bbafb94a3c4c6aef5daa590b04507)** `decolua/9router` — kalaso · 2026-12-15
-- **[fix(models): select an allowed key for model tests](https://github.com/decolua/9router/commit/16693f0d4a672538ea2782c717314f33fa8e6a1d)** `decolua/9router` — mj10612 · 2026-12-15
-- **[fix(usage): keep topology node measurements across activity updates](https://github.com/decolua/9router/commit/5adf7123a236c6f684d67bb0ed6a28b19deb2568)** `decolua/9router` — minhtan143 · 2026-12-15
-- **[fix(commandcode): send CLI version 1.96.1 in the identity header](https://github.com/decolua/9router/commit/de47e14ac44deb01abde03d1ab7a617a0a093c60)** `decolua/9router` — Yohan Khalista · 2026-12-15
-- **[fix(ui): count oauth connections on apikey provider cards](https://github.com/decolua/9router/commit/34fffdc33c96666bf5577cb4e1c277d6f4d8dc2c)** `decolua/9router` — Hafizh Ibnu Syam · 2026-12-15
-- **[perf(dashboard): reduce lag and speed up dashboard loading](https://github.com/decolua/9router/commit/a6efec5fd63aef3783617db07556266878827543)** `decolua/9router` — decolua · 2026-12-15
+_Nothing new._
 
 ## 🆕 New repos on the radar
 
-- **[Local launchd scheduler + read-only dashboard for headless `claude -p` jobs on macOS. Bring your own skills + jobs.](https://github.com/EladNahman-LayerX/claude-jobs)** `EladNahman-LayerX/claude-jobs` — Python · ★0 · via "layerx" · 2026-12-15
+_Nothing new._
 
 ## 🧰 Fresh apps & tools
 
-- **[Stop letting AI hijack your cursor — a local-first 7-layer macOS Computer-Use Engine for AI agents (MCP + CLI + Phantom ](https://github.com/huchecher/invisible-hand)** `huchecher/invisible-hand` — Python · ★5 · #automation · 2026-12-15
-- **[A self-hosted fitness journal with training plans, personal records and optional AI coaching. English and 简体中文.](https://github.com/JerryZhang-z/formloop)** `JerryZhang-z/formloop` — JavaScript · ★2 · #pwa · 2026-12-15
-- **[Sổ Chi · Sổ thu chi cá nhân tự ghi từ thông báo ngân hàng qua Phím tắt iOS, chạy trên Cloudflare Workers, D1 và Workers ](https://github.com/MinhOmega/sochi)** `MinhOmega/sochi` — TypeScript · ★2 · #pwa · 2026-12-15
-- **[Self-hosted, open source control center for AI coding agents across all your machines. Run Claude Code and Gemini in tmu](https://github.com/scherff-hq/scherff)** `scherff-hq/scherff` — TypeScript · ★4 · #telegram-bot · 2026-12-15
-- **[100% Rust above Chromium (CEF 156) macOS browser: freeze idle tabs into instant-read HTML/image copies (6x less RAM, rel](https://github.com/PBJ-2/tabripple-desktop)** `PBJ-2/tabripple-desktop` — Rust · ★2 · #web-scraping · 2026-12-15
-- **[The open source alternative to OpenAI Skydive: audio computer use for Mac, Windows and Linux, all on your machine. Talk ](https://github.com/EschatiaLabs/localdive)** `EschatiaLabs/localdive` — Python · ★61 · #ai-agent · 2026-12-15
-- **[The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any mo](https://github.com/walidboulanouar/freefall)** `walidboulanouar/freefall` — Python · ★1169 · #ai-agent · 2026-12-15
-- **[1,073 publication-grade SVG diagram templates your AI agent can render locally from JSON. CLI, stdio MCP server, Agent S](https://github.com/tonyzedginidze/svgdiagram)** `tonyzedginidze/svgdiagram` — JavaScript · ★4 · #mcp-server · 2026-12-14
-- **[تسعيرة (Taseerah) — منصة يمنية مفتوحة المصدر لأسعار صرف صنعاء وعدن والذهب والوقود يوميًا: PWA تعمل دون اتصال، API عام، ت](https://github.com/Alqudimi/taseerah)** `Alqudimi/taseerah` — TypeScript · ★2 · #pwa · 2026-12-14
-- **[Compare the 6 best web scraping APIs for 2026, exploring features, pricing, performance, and ideal use cases.](https://github.com/harshravaldj/best-web-scraping-apis)** `harshravaldj/best-web-scraping-apis` — — · ★4 · #web-scraping · 2026-12-14
-- **[Self-hosted agentic web research: a local LLM plus Playwright turn research objectives into structured spreadsheet rows.](https://github.com/l4terna/researchgrid)** `l4terna/researchgrid` — TypeScript · ★1 · #web-scraping · 2026-12-14
-- **[微信公众号文章采集与知识库导出：搜狗发现、全文抓取，Markdown/Text/HTML/JSON 导出，支持去重、增量与 IMA / Dify / Obsidian 同步 · 开源 Agent Skill · 免费下载 ZIP | ope](https://github.com/xiaciyiding24/wechat-article-scraper)** `xiaciyiding24/wechat-article-scraper` — Python · ★2 · #web-scraping · 2026-12-14
-- **[Free, open-source, local-first macOS app for a team of AI agents: chat, tasks, scheduled jobs, memory, approvals. Bring ](https://github.com/nissohq/nisso)** `nissohq/nisso` — TypeScript · ★5 · #telegram-bot · 2026-12-14
-- **[Stealth browser automation that behaves like a person: human input, residential proxy coherence, any-dropdown selection,](https://github.com/sadiquedaniyal2/ghostium)** `sadiquedaniyal2/ghostium` — Python · ★1 · #web-scraping · 2026-12-14
-- **[Telegram channel submission & review bot on Cloudflare Workers free tier — no server needed](https://github.com/7685857/toolchecklab-bot)** `7685857/toolchecklab-bot` — JavaScript · ★2 · #telegram-bot · 2026-12-14
+- **[Compile any logged-in Chrome tab into a deterministic $0-token skill (23x–67x faster than AI sidebar browsers) — 0 Pytho](https://github.com/qinghuanandejiangshi/webfossil)** `qinghuanandejiangshi/webfossil` — Python · ★1 · #web-scraping · 2026-12-16
+- **[Kelola akun Muse, pantau kuota, dan lanjutkan obrolan dari laptop Windows atau HP.](https://github.com/ncholis/muse-workspace)** `ncholis/muse-workspace` — Rust · ★3 · #pwa · 2026-12-15
+- **[MakeMKV Blu-ray DVD Ripper is a media conversion utility that reads physical Blu-ray and DVD discs and remuxes video, au](https://github.com/Doortrosteal/makemkv-bluray-dvd-ripper)** `Doortrosteal/makemkv-bluray-dvd-ripper` — Go · ★34 · #automation · 2026-12-15
+- **[Lingxing ERP API Client is an integration library that connects e-commerce systems with the Lingxing ERP platform to aut](https://github.com/SmashBuntingCorridor/lingxing-erp-api-client)** `SmashBuntingCorridor/lingxing-erp-api-client` — Rust · ★28 · #mcp-server · 2026-12-15
+- **[PaperDownload 2.0 - download publisher PDFs, official supplementary information, and metadata from a DOI or title using ](https://github.com/K4S-r/PaperDownload)** `K4S-r/PaperDownload` — Python · ★1 · #web-scraping · 2026-12-15
+- **[Telegram cloud storage API: upload, store and preview files through your own Telegram bot. Next.js 14, TypeScript, Fireb](https://github.com/Harsh-hacker9/telegramstorageapi)** `Harsh-hacker9/telegramstorageapi` — TypeScript · ★3 · #telegram-bot · 2026-12-15
+- **[Flint · local-skills-hub — a local-first personal AI skills asset manager. Centralize, tag, deduplicate skills, and depl](https://github.com/ming1091/Flint)** `ming1091/Flint` — TypeScript · ★25 · #ai-agent · 2026-12-15
+- **[FileGuardianBot 🚀: Your ultimate data guardian on Telegram! Enjoy Time-Traveling Data with a delete timer, Password Pro](https://github.com/calang000/FileGuardianBot)** `calang000/FileGuardianBot` — JavaScript · ★13 · #telegram-bot · 2026-12-15
+- **[Open-source Etsy digital product engine: demand-validated printables, mockups, SEO and drafts. Images by Raywake](https://github.com/matekanizsai1/Etsy-Engine)** `matekanizsai1/Etsy-Engine` — Python · ★8 · #automation · 2026-12-15
+- **[Free and open-source React app to extract Amazon product details (price, specs, reviews, offers, related products, video](https://github.com/GramosoftAI/amazon-product-details-extractor)** `GramosoftAI/amazon-product-details-extractor` — JavaScript · ★2 · #web-scraping · 2026-12-15
+- **[Open-source real-time Mac control by voice or text. Works with Claude Code, DeepSeek, Kimi, OpenRouter, OpenAI, Gemini, ](https://github.com/kendrekaran/freefall)** `kendrekaran/freefall` — Swift · ★47 · #ai-agent · 2026-12-15
+- **[Open-source alternative to OpenAI Skydive: tell your computer what to do by text or voice. It sees your screen, clicks, ](https://github.com/Abhishek764/opensky)** `Abhishek764/opensky` — Python · ★24 · #ai-agent · 2026-12-15
+- **[Free hosted MCP server keeping coding agents planning, building, testing, and fixing until done. 20 tools, multi-CLI tas](https://github.com/demondevx/praxloop)** `demondevx/praxloop` — — · ★1 · #telegram-bot · 2026-12-15
+- **[How UK supermarket product listings use 31 reserved meat words, and which of them contain no meat. Data, code and report](https://github.com/inoion/uk-meat-word-index)** `inoion/uk-meat-word-index` — Python · ★1 · #web-scraping · 2026-12-15
+- **[Hybrid 2D cinema film studio Agent Skill (Antigravity, Claude Code, Cursor, Codex): 12-shot visual VFX, voiceover, Remot](https://github.com/unkronnn/dodit-film-skills)** `unkronnn/dodit-film-skills` — TypeScript · ★4 · #automation · 2026-12-15
 
 ## 📣 Show HN launches
 
-- **[Show HN: Save agent costs by better managing the context](https://contextwaise.com/demo)** `Show HN #50903033` — 1 pts · 0 comments · 2026-12-15
-- **[Show HN: Unkrillion – A zero-dependency 16-bit reverse trivia browser game](https://unkrillion.cc/)** `Show HN #50902980` — 1 pts · 0 comments · 2026-12-15
-- **[Show HN: NoteRecall – Local-first desktop notes with verbatim date-cited Q&A](https://www.zhiyuanv.com/en/noterecall.html)** `Show HN #50902879` — 4 pts · 0 comments · 2026-12-15
-- **[Show HN: UniC – pure-Rust compiler, 7 back ends (VM,C,JS,Py,Rust,WASM,x86-64)](https://github.com/SimoesCTT/UniC)** `Show HN #50902801` — 1 pts · 0 comments · 2026-12-15
-- **[Show HN: CLI pomodoro timer for agents to set your focus](https://github.com/kingo55/kettyl)** `Show HN #50902738` — 2 pts · 0 comments · 2026-12-15
-- **[Show HN: Free Background Remover – 3 PNGs Daily, No Watermark](https://removebackground.me/)** `Show HN #50902704` — 1 pts · 0 comments · 2026-12-15
-- **[Show HN: A bench for coding agents with 10 tasks and 6 break tests](https://www.minotauris.app/bench)** `Show HN #50902632` — 1 pts · 0 comments · 2026-12-15
-- **[Show HN: Metafy – Give URLs the preview they deserve](https://twitter.com/tbhaxor/status/2132117379769602454)** `Show HN #50902458` — 1 pts · 0 comments · 2026-12-15
-- **[Show HN: Browser-local bulk product photo resizer (700 images, zero upload)](https://zenvasko.ai/tools/product-photos/)** `Show HN #50902137` — 1 pts · 0 comments · 2026-12-15
-- **[Show HN: Walkthrough, a human in the loop UI review skill for Claude](https://github.com/JulioLabs/walkthrough)** `Show HN #50902133` — 1 pts · 0 comments · 2026-12-15
-- **[Show HN: Bitview – a terminal style network viewer for macOS](https://github.com/omkarkaul/bitview)** `Show HN #50902130` — 2 pts · 0 comments · 2026-12-15
-- **[Show HN: WebSockets built into the Django request cycle without Channels/Daphne](https://github.com/tanrax/django-asgi-realtime)** `Show HN #50902064` — 3 pts · 1 comments · 2026-12-15
-- **[Show HN: Convert bank CSVs to QuickBooks .qbo files in the browser](https://convertqbo.com/)** `Show HN #50902027` — 1 pts · 0 comments · 2026-12-15
-- **[Show HN: Exopack – Make Claude Code Match the Figma Design](https://exopack.dev)** `Show HN #50901979` — 1 pts · 0 comments · 2026-12-15
-- **[Show HN: BackTape – a language whose compiled programs turn back to source](https://github.com/BackTape-Language/backtape)** `Show HN #50901741` — 1 pts · 0 comments · 2026-12-15
+- **[Show HN: Free 100% offline auditor for Claude/Cursor MCP security configs](https://tranhoangtu-it.github.io/mcp-shield/)** `Show HN #50915152` — 1 pts · 0 comments · 2026-12-16
+- **[Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound](https://sparkyniner.github.io/undertone/)** `Show HN #50914988` — 11 pts · 1 comments · 2026-12-16
+- **[Show HN: MeetInk – Meeting notes that never leave your Mac](https://meetinkapp.com)** `Show HN #50914962` — 1 pts · 0 comments · 2026-12-16
+- **[Show HN: Visual Basic for the Web, in 2027](https://github.com/SafeScript/studio)** `Show HN #50914635` — 2 pts · 1 comments · 2026-12-16
+- **[Show HN: TypingChinese – Learn Mandarin by typing pinyin (FSRS, HSK 1-3, Idioms)](https://www.typingchinese.club)** `Show HN #50914588` — 1 pts · 0 comments · 2026-12-16
+- **[Show HN: I vibesweighted an AI with GPT-6.3 Astra](https://github.com/MatteoRaso/Vibesweighting/tree/master)** `Show HN #50914565` — 1 pts · 1 comments · 2026-12-16
+- **[Show HN: Ballistik – multiplayer football with ball physics, in the browser](https://ballistik.io/)** `Show HN #50914146` — 1 pts · 1 comments · 2026-12-16
+- **[Show HN: 2027 Military Pay Chart – Basic Pay, Bah and Bas Calculator](https://2027militarypaychart.com/)** `Show HN #50913787` — 7 pts · 0 comments · 2026-12-16
+- **[Show HN: A music box for your 2026 GitHub graph](https://github.burd.in/u/buburdin)** `Show HN #50913559` — 7 pts · 0 comments · 2026-12-16
+- **[Show HN: Haunts – Your Go-To Places (iOS)](https://hauntsapp.com/)** `Show HN #50913389` — 2 pts · 0 comments · 2026-12-16
+- **[Show HN: Letter4U – Make shareable digital letters with photos and music](https://letter4u.org/)** `Show HN #50913346` — 3 pts · 2 comments · 2026-12-16
+- **[Show HN: I turned coding interview prep into a 3D sightseeing tour of London](https://bigocast.com/questions/atlas/london)** `Show HN #50912917` — 4 pts · 0 comments · 2026-12-16
+- **[Show HN: RS HashGentic-CLI Coding Agent, Built by Rust, Compatible with Ollama](https://github.com/Hash-7777/HashGentic-CLI)** `Show HN #50912641` — 1 pts · 0 comments · 2026-12-15
+- **[Show HN: Short Tutorial on Turing Machines](https://www.youtube.com/playlist?list=PLPyY9nNogsws)** `Show HN #50912547` — 2 pts · 0 comments · 2026-12-15
+- **[Show HN: Spring-Mass Synthesis Autoharp](https://blog.cochlea.xyz/spring-mass-synthesis?model=autoharp)** `Show HN #50912544` — 1 pts · 0 comments · 2026-12-15
 
 ## 💌 GitHub Trending (daily)
 
-- **[horizon-rust/horizon](https://github.com/horizon-rust/horizon)** `horizon-rust/horizon` — Rust
-- **[openai/skills](https://github.com/openai/skills)** `openai/skills` — Python
-- **[qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent)** `qbittorrent/qBittorrent` — C++
-- **[openai/openai-cookbook](https://github.com/openai/openai-cookbook)** `openai/openai-cookbook` — Jupyter Notebook
-- **[Genymobile/scrcpy](https://github.com/Genymobile/scrcpy)** `Genymobile/scrcpy` — C
-- **[paperclipai/paperclip](https://github.com/paperclipai/paperclip)** `paperclipai/paperclip` — TypeScript
-- **[arjun988/blender-skills](https://github.com/arjun988/blender-skills)** `arjun988/blender-skills` — TypeScript
-- **[nexmoe/VidBee](https://github.com/nexmoe/VidBee)** `nexmoe/VidBee` — TypeScript
-- **[Marker-Inc-Korea/AutoRAG](https://github.com/Marker-Inc-Korea/AutoRAG)** `Marker-Inc-Korea/AutoRAG` — TypeScript
-- **[sponsors/callstack](https://github.com/sponsors/callstack)** `sponsors/callstack` — TypeScript
-- **[chthollyphile/folia-major](https://github.com/chthollyphile/folia-major)** `chthollyphile/folia-major` — TypeScript
-- **[sponsors/lobehub](https://github.com/sponsors/lobehub)** `sponsors/lobehub` — TypeScript
-- **[sponsors/koush](https://github.com/sponsors/koush)** `sponsors/koush` — TypeScript
-- **[millida/launcher](https://github.com/millida/launcher)** `millida/launcher` — TypeScript
-- **[immich-app/immich](https://github.com/immich-app/immich)** `immich-app/immich` — TypeScript
+- **[danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams)** `danieldaeschle/rusty-teams` — Rust
+- **[openai/plugins](https://github.com/openai/plugins)** `openai/plugins` — JavaScript
+- **[motiondivision/motion](https://github.com/motiondivision/motion)** `motiondivision/motion` — TypeScript
+- **[konvajs/konva](https://github.com/konvajs/konva)** `konvajs/konva` — TypeScript
+- **[motion-canvas/motion-canvas](https://github.com/motion-canvas/motion-canvas)** `motion-canvas/motion-canvas` — TypeScript
+- **[google/brotli](https://github.com/google/brotli)** `google/brotli` — TypeScript
+- **[ocsjs/ocsjs](https://github.com/ocsjs/ocsjs)** `ocsjs/ocsjs` — TypeScript
 
 ---
 _github-radar v1.2 · zero-dependency Node scraper_
