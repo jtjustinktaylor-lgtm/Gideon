@@ -1,6 +1,51 @@
 {
   "apps": [
     {
+      "id": "app:DanielOu1208/stardive",
+      "name": "stardive",
+      "repo": "DanielOu1208/stardive",
+      "desc": "Voice-driven agent that operates an iPhone in real time, running on the phone.",
+      "url": "https://github.com/DanielOu1208/stardive",
+      "when": "2026-12-16T10:20:02Z",
+      "note": "Swift · ★95 · #ai-agent"
+    },
+    {
+      "id": "app:huizhi-ai/AI-IAM",
+      "name": "AI-IAM",
+      "repo": "huizhi-ai/AI-IAM",
+      "desc": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX ",
+      "url": "https://github.com/huizhi-ai/AI-IAM",
+      "when": "2026-12-16T08:59:17Z",
+      "note": "Java · ★210 · #ai-agent"
+    },
+    {
+      "id": "app:ashmitkhurana/mindspace",
+      "name": "mindspace",
+      "repo": "ashmitkhurana/mindspace",
+      "desc": "A personal AI memory that lives on your computer. It saves your chats with Claude Code, Codex and ChatGPT as plain files",
+      "url": "https://github.com/ashmitkhurana/mindspace",
+      "when": "2026-12-16T08:14:04Z",
+      "note": "TypeScript · ★4 · #telegram-bot"
+    },
+    {
+      "id": "app:Lovis0329/resume-job-agent",
+      "name": "resume-job-agent",
+      "repo": "Lovis0329/resume-job-agent",
+      "desc": "Resume-driven job collector & matcher: 5 job sites, 3-level graceful fallback, hard gates, deterministic scoring. Python",
+      "url": "https://github.com/Lovis0329/resume-job-agent",
+      "when": "2026-12-16T07:05:46Z",
+      "note": "Python · ★1 · #web-scraping"
+    },
+    {
+      "id": "app:Ray-zuo/DeepDive",
+      "name": "DeepDive",
+      "repo": "Ray-zuo/DeepDive",
+      "desc": "Native Windows AI desktop agent with always-on voice, cached UIA perception, GrokBot floating pet & Fast Windows MCP. Bu",
+      "url": "https://github.com/Ray-zuo/DeepDive",
+      "when": "2026-12-16T05:45:21Z",
+      "note": "Python · ★6 · #automation"
+    },
+    {
       "id": "app:qinghuanandejiangshi/webfossil",
       "name": "webfossil",
       "repo": "qinghuanandejiangshi/webfossil",
@@ -8,6 +53,15 @@
       "url": "https://github.com/qinghuanandejiangshi/webfossil",
       "when": "2026-12-16T01:37:39Z",
       "note": "Python · ★1 · #web-scraping"
+    },
+    {
+      "id": "app:ThinkFlowLab/openSkydive",
+      "name": "openSkydive",
+      "repo": "ThinkFlowLab/openSkydive",
+      "desc": "Open-source alternative to OpenAI Skydive. Control your desktop by voice, text or MCP with any model. macOS, Windows and",
+      "url": "https://github.com/ThinkFlowLab/openSkydive",
+      "when": "2026-12-15T21:38:45Z",
+      "note": "Python · ★37 · #ai-agent"
     },
     {
       "id": "app:ncholis/muse-workspace",
@@ -26,6 +80,15 @@
       "url": "https://github.com/Doortrosteal/makemkv-bluray-dvd-ripper",
       "when": "2026-12-15T19:59:52Z",
       "note": "Go · ★34 · #automation"
+    },
+    {
+      "id": "app:Waddah0-0/gemini-pc-mcp",
+      "name": "gemini-pc-mcp",
+      "repo": "Waddah0-0/gemini-pc-mcp",
+      "desc": "Single-binary Go MCP server giving the Gemini app (and any MCP client) full control over your Windows PC: shell, files, ",
+      "url": "https://github.com/Waddah0-0/gemini-pc-mcp",
+      "when": "2026-12-15T18:40:29Z",
+      "note": "Go · ★8 · #automation"
     },
     {
       "id": "app:SmashBuntingCorridor/lingxing-erp-api-client",
@@ -62,6 +125,15 @@
       "url": "https://github.com/ming1091/Flint",
       "when": "2026-12-15T13:53:15Z",
       "note": "TypeScript · ★25 · #ai-agent"
+    },
+    {
+      "id": "app:Conconcao/qinghe-workbench",
+      "name": "qinghe-workbench",
+      "repo": "Conconcao/qinghe-workbench",
+      "desc": "青禾个人工作台 · 7 大分类，27 个工具。记账、打卡、日程、读书与创作，免注册，支持离线使用和可选的 OneDrive 同步。",
+      "url": "https://github.com/Conconcao/qinghe-workbench",
+      "when": "2026-12-15T13:30:47Z",
+      "note": "HTML · ★2 · #pwa"
     },
     {
       "id": "app:calang000/FileGuardianBot",
@@ -107,6 +179,15 @@
       "url": "https://github.com/kendrekaran/freefall",
       "when": "2026-12-15T07:32:54Z",
       "note": "Swift · ★47 · #ai-agent"
+    },
+    {
+      "id": "app:kendrekaran/glide",
+      "name": "glide",
+      "repo": "kendrekaran/glide",
+      "desc": "Open-source real-time Mac control by voice or text. Works with Claude Code, DeepSeek, Kimi, OpenRouter, OpenAI, Gemini, ",
+      "url": "https://github.com/kendrekaran/glide",
+      "when": "2026-12-15T07:32:54Z",
+      "note": "Swift · ★69 · #ai-agent"
     },
     {
       "id": "app:JerryZhang-z/formloop",
@@ -242,6 +323,15 @@
       "url": "https://github.com/saadkamal/opensky",
       "when": "2026-12-14T22:23:08Z",
       "note": "JavaScript · ★1190 · #ai-agent"
+    },
+    {
+      "id": "app:terencela/spacedive",
+      "name": "spacedive",
+      "repo": "terencela/spacedive",
+      "desc": "Open-source Skydive. Say the task, your Mac does it, in any app, with any model. Nothing risky without your OK.",
+      "url": "https://github.com/terencela/spacedive",
+      "when": "2026-12-14T21:17:15Z",
+      "note": "Python · ★8 · #automation"
     },
     {
       "id": "app:Rikinshah787/open-skydive",
@@ -388,6 +478,15 @@
       "note": "Python · ★1 · #web-scraping"
     },
     {
+      "id": "app:LambdaTest/embody",
+      "name": "embody",
+      "repo": "LambdaTest/embody",
+      "desc": "TestMu Embody: give your AI agent its own machine. Real iPhones and Android phones, Android emulators, Macs with the iOS",
+      "url": "https://github.com/LambdaTest/embody",
+      "when": "2026-12-14T10:20:03Z",
+      "note": "JavaScript · ★39 · #mcp-server"
+    },
+    {
       "id": "app:7685857/toolchecklab-bot",
       "name": "toolchecklab-bot",
       "repo": "7685857/toolchecklab-bot",
@@ -395,6 +494,15 @@
       "url": "https://github.com/7685857/toolchecklab-bot",
       "when": "2026-12-14T09:56:14Z",
       "note": "JavaScript · ★2 · #telegram-bot"
+    },
+    {
+      "id": "app:mashti-bot/mashti-bot",
+      "name": "mashti-bot",
+      "repo": "mashti-bot/mashti-bot",
+      "desc": "MashtiBot — open-source Telegram VPN sales bot with admin panel. Supports Redox, PasarGuard, Marzban, Sanaei/3x-ui, Hidd",
+      "url": "https://github.com/mashti-bot/mashti-bot",
+      "when": "2026-12-14T09:46:42Z",
+      "note": "Python · ★1 · #telegram-bot"
     },
     {
       "id": "app:henarimualimin/autoreferraltelegrambot",
@@ -431,6 +539,15 @@
       "url": "https://github.com/kpizzy812/orbit-agent-orchestrator",
       "when": "2026-12-14T08:47:44Z",
       "note": "JavaScript · ★2 · #telegram-bot"
+    },
+    {
+      "id": "app:ZSeven-W/craft-flow",
+      "name": "craft-flow",
+      "repo": "ZSeven-W/craft-flow",
+      "desc": "AI-native creative studio for Google Antigravity. Use your Google Flow credits to generate images and videos without an ",
+      "url": "https://github.com/ZSeven-W/craft-flow",
+      "when": "2026-12-14T08:46:08Z",
+      "note": "JavaScript · ★229 · #mcp-server"
     },
     {
       "id": "app:xiaciyiding24/cn-financial-scraper",
@@ -485,6 +602,15 @@
       "url": "https://github.com/iagolirapasssos/capforge",
       "when": "2026-12-14T04:41:36Z",
       "note": "JavaScript · ★2 · #pwa"
+    },
+    {
+      "id": "app:eccstartup/desktop-ai",
+      "name": "desktop-ai",
+      "repo": "eccstartup/desktop-ai",
+      "desc": "知了 · 一只停在屏幕顶端、能看懂屏幕也会动手的 macOS AI 助手；支持划词、框选、语音、自动操作与桌面多智能体协作。",
+      "url": "https://github.com/eccstartup/desktop-ai",
+      "when": "2026-12-14T04:19:09Z",
+      "note": "TypeScript · ★12 · #automation"
     },
     {
       "id": "app:darkzOGx/open-coloring-book",
@@ -1673,133 +1799,7 @@
       "url": "https://github.com/iamvista/awesome-muse-map-tw",
       "when": "2026-12-10T07:48:07Z",
       "note": "JavaScript · ★10 · #ai-agent"
-    },
-    {
-      "id": "app:ashbornofficial/Universal-Media-Downloader",
-      "name": "Universal-Media-Downloader",
-      "repo": "ashbornofficial/Universal-Media-Downloader",
-      "desc": "Ultra-fast universal social media video & MP3 downloader for YouTube (4K/1080p/Shorts), Instagram Reels, TikTok (no wate",
-      "url": "https://github.com/ashbornofficial/Universal-Media-Downloader",
-      "when": "2026-12-10T06:56:19Z",
-      "note": "TypeScript · ★2 · #pwa"
-    },
-    {
-      "id": "app:Jonnyhlkw/muse-xkit",
-      "name": "muse-xkit",
-      "repo": "Jonnyhlkw/muse-xkit",
-      "desc": "Free, login-free X toolkit for AI agents: read posts & comments, search X in 5 languages, track trends & hot lists. No A",
-      "url": "https://github.com/Jonnyhlkw/muse-xkit",
-      "when": "2026-12-10T06:37:54Z",
-      "note": "Python · ★81 · #ai-agent"
-    },
-    {
-      "id": "app:souta-lab/shell-mcp",
-      "name": "shell-mcp",
-      "repo": "souta-lab/shell-mcp",
-      "desc": "Deliberately minimal Rust MCP server: one tool (run_shell), maximum permissions, Streamable HTTP + OAuth 2.1/DCR for Gem",
-      "url": "https://github.com/souta-lab/shell-mcp",
-      "when": "2026-12-10T06:11:17Z",
-      "note": "Rust · ★3 · #mcp-server"
-    },
-    {
-      "id": "app:estoney/Transfer-Value-Predictor",
-      "name": "Transfer-Value-Predictor",
-      "repo": "estoney/Transfer-Value-Predictor",
-      "desc": "Predicts a footballer's market value from goals, assists, minutes, age, position, and league using regression on 1,762 p",
-      "url": "https://github.com/estoney/Transfer-Value-Predictor",
-      "when": "2026-12-10T02:45:47Z",
-      "note": "Jupyter Notebook · ★1 · #web-scraping"
-    },
-    {
-      "id": "app:AmirhosseinBrooklyn/naghmehr-pardakht",
-      "name": "naghmehr-pardakht",
-      "repo": "AmirhosseinBrooklyn/naghmehr-pardakht",
-      "desc": "💳 نغمه‌پرداخت: افزونه ووکامرس برای دریافت رسید کارت‌به‌کارت، تأیید توسط واحد مالی و ساخت خودکار سفارش | کاوه‌نگار، تلگر",
-      "url": "https://github.com/AmirhosseinBrooklyn/naghmehr-pardakht",
-      "when": "2026-12-10T02:08:38Z",
-      "note": "PHP · ★3 · #telegram-bot"
-    },
-    {
-      "id": "app:wfoschiera/sentinela",
-      "name": "sentinela",
-      "repo": "wfoschiera/sentinela",
-      "desc": "Monitor de lavoura com Earth Engine, Sentinel-2 e Gemini que responde no Telegram. Código da palestra do DevFest Nortão ",
-      "url": "https://github.com/wfoschiera/sentinela",
-      "when": "2026-12-10T00:42:40Z",
-      "note": "Python · ★2 · #telegram-bot"
-    },
-    {
-      "id": "app:ChenZhu50/dungeon-design-patterns",
-      "name": "dungeon-design-patterns",
-      "repo": "ChenZhu50/dungeon-design-patterns",
-      "desc": "告别枯燥玩具 Demo！AI 导师驱动的《大话设计模式》Kotlin 渐进式实战开源课程 —— 通过「3D 战棋地下城 (Three.js)」吃透 16 种设计模式 | AI-mentored Kotlin Design Patterns ",
-      "url": "https://github.com/ChenZhu50/dungeon-design-patterns",
-      "when": "2026-12-09T22:02:58Z",
-      "note": "JavaScript · ★27 · #ai-agent"
-    },
-    {
-      "id": "app:Shashwat1729/web-reader",
-      "name": "web-reader",
-      "repo": "Shashwat1729/web-reader",
-      "desc": "Claude Code skill that reads any URL as clean Markdown (APIs, PDFs, OCR, your logged-in Chrome) and honestly reports par",
-      "url": "https://github.com/Shashwat1729/web-reader",
-      "when": "2026-12-09T19:52:10Z",
-      "note": "Python · ★1 · #web-scraping"
-    },
-    {
-      "id": "app:ItsNoted/NoticeDeck",
-      "name": "NoticeDeck",
-      "repo": "ItsNoted/NoticeDeck",
-      "desc": "A self-hosted notice board with optional push alerts. Keep your community informed without another group chat.",
-      "url": "https://github.com/ItsNoted/NoticeDeck",
-      "when": "2026-12-09T18:49:07Z",
-      "note": "Python · ★1 · #pwa"
-    },
-    {
-      "id": "app:mathaix/harness203",
-      "name": "harness203",
-      "repo": "mathaix/harness203",
-      "desc": "Your personal browser assistant. An open-source Chrome extension, built on Pi, that lets you research, summarize, extrac",
-      "url": "https://github.com/mathaix/harness203",
-      "when": "2026-12-09T18:20:13Z",
-      "note": "JavaScript · ★5 · #ai-agent"
-    },
-    {
-      "id": "app:corentinjc/chess-game-review",
-      "name": "chess-game-review",
-      "repo": "corentinjc/chess-game-review",
-      "desc": "Review your Chess.com games with Stockfish 19 in the browser: move classification, accuracy, explanations, stats and tra",
-      "url": "https://github.com/corentinjc/chess-game-review",
-      "when": "2026-12-09T17:02:23Z",
-      "note": "TypeScript · ★1 · #pwa"
-    },
-    {
-      "id": "app:mghph/LiveStreamAlert",
-      "name": "LiveStreamAlert",
-      "repo": "mghph/LiveStreamAlert",
-      "desc": "Live stream monitoring and automated notifications for Twitch, Kick, YouTube & Aparat via Telegram and Discord.",
-      "url": "https://github.com/mghph/LiveStreamAlert",
-      "when": "2026-12-09T16:09:58Z",
-      "note": "— · ★1 · #telegram-bot"
-    },
-    {
-      "id": "app:providcc/local-code-mcp",
-      "name": "local-code-mcp",
-      "repo": "providcc/local-code-mcp",
-      "desc": "De-sandboxed local coding MCP server for Gemini App Task mode and any MCP client: full file access, shell, background ta",
-      "url": "https://github.com/providcc/local-code-mcp",
-      "when": "2026-12-09T16:05:09Z",
-      "note": "TypeScript · ★4 · #mcp-server"
-    },
-    {
-      "id": "app:ailtonvivaz/trail",
-      "name": "trail",
-      "repo": "ailtonvivaz/trail",
-      "desc": "Mac app, CLI and MCP server to see, drive and inspect iOS Simulators, Android emulators and real iPhones and Android pho",
-      "url": "https://github.com/ailtonvivaz/trail",
-      "when": "2026-12-09T15:54:51Z",
-      "note": "Swift · ★17 · #mcp-server"
     }
   ],
-  "updated": "2026-12-16T06:03:18.852Z"
+  "updated": "2026-12-16T21:18:32.107Z"
 }
