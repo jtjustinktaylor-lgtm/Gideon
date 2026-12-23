@@ -1,6 +1,6 @@
-# GitHub Radar — 2026-12-22
+# GitHub Radar — 2026-12-23
 
-_65 new item(s) since last run · generated 2026-12-22T19:32:42.164Z_
+_60 new item(s) since last run · generated 2026-12-23T19:13:39.755Z_
 
 ## 🚀 Releases
 
@@ -8,14 +8,7 @@ _Nothing new._
 
 ## 🔨 Fresh commits
 
-- **[# v0.6.5 (2026-12-22)](https://github.com/decolua/9router/commit/e6214d74f5830fb8f2301cdf449d471031f0e154)** `decolua/9router` — decolua · 2026-12-22
-- **[feat(models): sync and cache provider catalogs using one available account per refresh](https://github.com/decolua/9router/commit/36f6bdfd3543ddb2c73deacd04f45b9cea48296c)** `decolua/9router` — decolua · 2026-12-22
-- **[feat(providers): update model catalogs, pricing and reasoning support](https://github.com/decolua/9router/commit/5d2e921c64299e9dbd5edcd8f82038b6b125b174)** `decolua/9router` — decolua · 2026-12-22
-- **[fix(thinking): restore missing Gemini tool signatures with provider-specific fallbacks](https://github.com/decolua/9router/commit/3d81a6f6668ec5f0e89564feba78075a8dd50a3b)** `decolua/9router` — decolua · 2026-12-22
-- **[feat(thinking): configure replay scope and recovery per provider and endpoint](https://github.com/decolua/9router/commit/128e7a342dda4846cc307c36452702d1e1c6ffe6)** `decolua/9router` — decolua · 2026-12-21
-- **[feat(thinking): persist scoped Claude and Codex replay data in encrypted SQLite](https://github.com/decolua/9router/commit/2156c98985b1062c33183bb3079a5809a700627e)** `decolua/9router` — decolua · 2026-12-21
-- **[fix(providers): sort connected providers first](https://github.com/decolua/9router/commit/bf14ea92d3fb6dad4d8d5e4418d8425ba1832ce3)** `decolua/9router` — mj10612 · 2026-12-21
-- **[fix(codebuddy): align model metadata with live catalog and honor aliased caps](https://github.com/decolua/9router/commit/da8c56684b68f5452888c3a8a8cb26c9e04c32aa)** `decolua/9router` — eli · 2026-12-21
+_Nothing new._
 
 ## 🆕 New repos on the radar
 
@@ -23,57 +16,43 @@ _Nothing new._
 
 ## 🧰 Fresh apps & tools
 
-- **[AI pipeline that researches, writes, voices and renders a daily Nepali-English tech explainer reel: Gemini scripts revie](https://github.com/PuranAdhikari/explainer-engine)** `PuranAdhikari/explainer-engine` — JavaScript · ★1 · #telegram-bot · 2026-12-22
-- **[Free, zero-dependency Windows PC + iPhone landscape Stream Deck with Apple iOS frosted-glass UI (Clock, Weather, AI News](https://github.com/garybbot00/free-stream-deck)** `garybbot00/free-stream-deck` — HTML · ★3 · #pwa · 2026-12-22
-- **[App de escritorio en Python (FastAPI + SQLite + pywebview) para buscar ofertas de trabajo en 29 fuentes a la vez, filtra](https://github.com/MaLeonJ/jobfinder)** `MaLeonJ/jobfinder` — Python · ★1 · #web-scraping · 2026-12-21
-- **[AI agents build 3D parts in Blender and prove them with measurements: every dimension within 0.02 mm on the demo. MCP se](https://github.com/lordamdal/davinci3d)** `lordamdal/davinci3d` — Python · ★6 · #mcp-server · 2026-12-21
-- **[A little app for tracking feeding](https://github.com/elithrar/small-hours)** `elithrar/small-hours` — TypeScript · ★2 · #pwa · 2026-12-21
-- **[Send a word to a dog in a postman's cap and he'll make sure you remember it. Wordtails is a Telegram bot and Mini App fo](https://github.com/strix0ff-io/Wordtails)** `strix0ff-io/Wordtails` — TypeScript · ★2 · #telegram-bot · 2026-12-21
-- **[Five agent skills for Codex, Claude Code and Cursor. Configure LundProxy, select proxy gateways, diagnose connections, b](https://github.com/lundproxy/agent-skills)** `lundproxy/agent-skills` — JavaScript · ★1 · #web-scraping · 2026-12-21
-- **[Self-hosted MCP gateway & proxy: one endpoint for all your MCP servers in Claude Code, Cursor, VS Code & Claude Desktop.](https://github.com/sujay2306/mcp-orbit)** `sujay2306/mcp-orbit` — TypeScript · ★6 · #mcp-server · 2026-12-21
-- **[离线聊天截图打码组件：选消息 → 自动识别隐私 → 贴可爱胶带遮挡 → 一键生成分享长图。零依赖，可嵌入网页 / PWA / Android & iOS WebView。](https://github.com/wxynora/HushClip)** `wxynora/HushClip` — TypeScript · ★8 · #pwa · 2026-12-21
-- **[MCP server for Meta Threads API built with Java 21, Spring Boot and Spring AI. Manage posts, replies, conversations and ](https://github.com/letenkov/threads-mcp-spring-ai)** `letenkov/threads-mcp-spring-ai` — Java · ★9 · #mcp-server · 2026-12-21
-- **[Read web pages, Reddit threads, YouTube transcripts and X posts as clean, cited JSON. CLI + MCP server, with a Claude Co](https://github.com/iliekhotdogs/scrapr)** `iliekhotdogs/scrapr` — Rust · ★2 · #web-scraping · 2026-12-20
-- **[Browse an mcp server catalog from a bundled CSV, score entries and generate client config snippets for Claude Desktop, C](https://github.com/biomklfasery/mcp)** `biomklfasery/mcp` — Python · ★11 · #automation · 2026-12-20
-- **[A self-hosted personal assistant on Telegram that uses the Claude subscription you already pay for, and never sends, pay](https://github.com/marticasasn/homebird)** `marticasasn/homebird` — Python · ★1 · #telegram-bot · 2026-12-20
-- **[Music generation MCP server: AI coding agents compose songs and SFX as JSON and render WAV. Chip, retro and physically m](https://github.com/Oscilla-Sound/Oscilla)** `Oscilla-Sound/Oscilla` — TypeScript · ★5 · #mcp-server · 2026-12-20
-- **[Pay-per-call web tools for AI agents, paid with Bitcoin Lightning via L402: web-search, render-extract (sandboxed Chromi](https://github.com/satsforge-labs/satsforge-l402-api)** `satsforge-labs/satsforge-l402-api` — Python · ★1 · #web-scraping · 2026-12-20
+- **[Learn how rotating proxies, sticky sessions and TCP connection reuse work with Python Requests and HTTPX. Run the intera](https://github.com/lundproxy/rotating-proxies-with-python)** `lundproxy/rotating-proxies-with-python` — JavaScript · ★1 · #web-scraping · 2026-12-23
+- **[Telegram bot that watches Redeye Records' sale sections and alerts a collector when new vinyl drops](https://github.com/zarko-ajd/redeye-sale-bot)** `zarko-ajd/redeye-sale-bot` — Python · ★1 · #web-scraping · 2026-12-23
+- **[Open-source Telegram bot that tailors single-page LaTeX PDF resumes to any job description using Google Gemini.](https://github.com/Mohammed-Muhaimin/telegram-resume-bot)** `Mohammed-Muhaimin/telegram-resume-bot` — Python · ★1 · #telegram-bot · 2026-12-23
+- **[HeadHunter AI Job Search Agent automates resume matching, vacancy discovery, and custom cover letter submissions across ](https://github.com/sommons-1589/headhunter-ai-job-search-agent)** `sommons-1589/headhunter-ai-job-search-agent` — Rust · ★17 · #ai-agent · 2026-12-23
+- **[A self-hosted Telegram bridge for local coding agents, job status, cancellation, and durable notifications. Includes an ](https://github.com/grogon1/Telegram-Agent-Bridge)** `grogon1/Telegram-Agent-Bridge` — Python · ★1 · #telegram-bot · 2026-12-23
+- **[Madison is an open source AI agent for your Google and Meta ads](https://github.com/zernio-dev/madison)** `zernio-dev/madison` — TypeScript · ★62 · #ai-agent · 2026-12-23
+- **[🪂 Freefall for Windows — The #1 open-source OpenAI Skydive alternative, now native on Windows 10/11. Talk, it clicks. V](https://github.com/voyager67/freefall-windows)** `voyager67/freefall-windows` — Python · ★9 · #automation · 2026-12-23
+- **[Local file I/O for AI agents · Rust CLI + MCP server. Trace facts across PDF, Office, CSV/JSON, logs and ZIP. Read withi](https://github.com/yiguoyi1/SpanPaw)** `yiguoyi1/SpanPaw` — Rust · ★18 · #mcp-server · 2026-12-23
+- **[将 X / Twitter 公开帖中的动图和视频转成 Telegram 视频贴纸，自动加入个人贴纸包。](https://github.com/LaranjaPeixe/xgif-sticker-bot)** `LaranjaPeixe/xgif-sticker-bot` — Python · ★1 · #telegram-bot · 2026-12-23
+- **[Superagi is an AI agent platform that lets teams build and run autonomous assistants to automate workflows across tools.](https://github.com/oldfast1998/superagi)** `oldfast1998/superagi` — Rust · ★41 · #automation · 2026-12-22
+- **[For QA engineers testing web apps, Stagehand is the browser automation framework that drives pages with natural-language](https://github.com/Coretree25/stagehand)** `Coretree25/stagehand` — Rust · ★36 · #web-scraping · 2026-12-22
+- **[Zapier MCP is an MCP server that lets AI assistants discover and run Zapier actions across thousands of connected apps f](https://github.com/divyajones/zapier-mcp)** `divyajones/zapier-mcp` — Rust · ★37 · #web-scraping · 2026-12-22
+- **[Playwright MCP; browser automation server for AI agents; exposes Playwright controls via Model Context Protocol for web ](https://github.com/banerjee-xin623/playwright-mcp)** `banerjee-xin623/playwright-mcp` — Rust · ★39 · #mcp-server · 2026-12-22
+- **[Mcp Inspector is a debugging tool that connects to MCP servers and shows the tools and resources each one exposes.](https://github.com/alekseevgrigory/mcp-inspector)** `alekseevgrigory/mcp-inspector` — Rust · ★34 · #mcp-server · 2026-12-22
+- **[Make Mcp; MCP server toolkit for the Windows desktop; tool schema generation, stdio transport and resource routing. Deve](https://github.com/Ilhamyildiz62/make-mcp)** `Ilhamyildiz62/make-mcp` — Rust · ★33 · #mcp-server · 2026-12-22
 
 ## 📣 Show HN launches
 
-- **[Show HN: Taintwall, stop AI agents from acting on prompt-injected emails](https://github.com/avinashgaurav/taintwall)** `Show HN #51011919` — 1 pts · 0 comments · 2026-12-22
-- **[Show HN: AI Assisted Inventory Management](https://armorysystem.ai)** `Show HN #51011689` — 1 pts · 0 comments · 2026-12-22
-- **[Show HN: Kinetic · Can a rover park in six seconds?](https://rizamohamed.com/kinetic/)** `Show HN #51011674` — 1 pts · 0 comments · 2026-12-22
-- **[Show HN: A harness running on realtime models to build voice agents](https://github.com/HarnessRouter/RealtimeHarness)** `Show HN #51011610` — 1 pts · 0 comments · 2026-12-22
-- **[Show HN: YtimesY – an open source coding app that can modify itself](https://github.com/y-times-y/ytimesy)** `Show HN #51011577` — 1 pts · 0 comments · 2026-12-22
-- **[Show HN: I Add a Comment](https://cinaeva.xyz/)** `Show HN #51011513` — 1 pts · 0 comments · 2026-12-22
-- **[Show HN: Lone Lisp, a Freestanding Lisp for Linux](https://github.com/lone-lang/lone)** `Show HN #51011417` — 7 pts · 0 comments · 2026-12-22
-- **[Show HN: Hacker News-like selfhostable forum](https://district.ritam.cc)** `Show HN #51011291` — 1 pts · 0 comments · 2026-12-22
-- **[Show HN: My last bit of human-only writing?](https://www.amazon.com/Windsurfer-Walt-Lincoln-ebook/dp/B0HTS6H8JT)** `Show HN #51011267` — 1 pts · 0 comments · 2026-12-22
-- **[Show HN: Lockstead – An iPhone photo vault with its own passcode](https://apps.apple.com/us/app/lockstead-private-vault/id6833012748)** `Show HN #51011218` — 1 pts · 0 comments · 2026-12-22
-- **[Show HN: GoAISong-MCP – Pure-JS BS.1770-4 Loudness, True Peak and DSP CLI/MCP](https://github.com/goaisong/goaisong-mcp)** `Show HN #51011209` — 1 pts · 0 comments · 2026-12-22
-- **[Show HN: Knobs – High quality Browser devtool. MIT](https://knobs.dev/)** `Show HN #51011099` — 2 pts · 0 comments · 2026-12-22
-- **[Show HN: Interactive Semiconductor Supply Chain Map](https://silicon.explananda.org/)** `Show HN #51011044` — 1 pts · 0 comments · 2026-12-22
-- **[Show HN: Aultrai – C++20/Vulkan 1.4 LLM runtime (new releases, Muse support)](https://github.com/bartosl/aultrai/releases)** `Show HN #51011040` — 2 pts · 0 comments · 2026-12-22
-- **[Show HN: Play and fix your music collection via MCP with Claude or ChatGPT](https://losslesslocker.com/help/connect-an-assistant)** `Show HN #51010640` — 3 pts · 0 comments · 2026-12-22
+- **[Show HN: Modern GBA Emulator in Zig](https://github.com/braheezy/zaza)** `Show HN #51027516` — 1 pts · 0 comments · 2026-12-23
+- **[Show HN: Huddloop – Browser video calls with 48kHz audio, whiteboard, and RTMP](https://huddloop.com/)** `Show HN #51027443` — 1 pts · 0 comments · 2026-12-23
+- **[Show HN: Tillpad – Ephemeral workspaces and hard spend caps for AI agents](https://tillpad.dev/)** `Show HN #51027239` — 1 pts · 0 comments · 2026-12-23
+- **[Show HN: Better HN – Chrome extension with tldr, filtering, dark mode, etc.](https://github.com/alpha21/better-hn)** `Show HN #51027087` — 2 pts · 0 comments · 2026-12-23
+- **[Show HN: Temmo – Steer sandboxed coding agents from your phone](https://gitbub.com/bcmyguest/temmo)** `Show HN #51026903` — 1 pts · 0 comments · 2026-12-23
+- **[Show HN: Find the IR Code for Any TV with a Flipper Zero and Apple Watch](https://github.com/bcanata/flipper-smart-ir-remote)** `Show HN #51026864` — 1 pts · 0 comments · 2026-12-23
+- **[Show HN: Tummy: A local-first iOS baby tracker with WebRTC P2P and iCloud sync](https://tummy.health)** `Show HN #51026822` — 2 pts · 0 comments · 2026-12-23
+- **[Show HN: Kiri Tea Pavilion – small web Japandi walking simulator](https://kiri-pavilion.beyondcompute.net/)** `Show HN #51026672` — 1 pts · 0 comments · 2026-12-23
+- **[Show HN: Saypace – Offline 45-IPA American English Audio Lab and Android AI](https://saypace-english.github.io/american-english-ipa-chart/)** `Show HN #51026629` — 1 pts · 0 comments · 2026-12-23
+- **[Show HN: Geoquiz – photo location guessing party game](https://geo-quiz.app)** `Show HN #51026560` — 3 pts · 0 comments · 2026-12-23
+- **[Show HN: CatBox – Build your own local AI workspace (Claude, Codex, Gemini)](https://github.com/guigulaoshi/catbox)** `Show HN #51026523` — 2 pts · 0 comments · 2026-12-23
+- **[Show HN: One For All: 150M ModernBERT ONNX for zero-token routing and PII](https://ofa.ergaton.com/demo)** `Show HN #51026448` — 2 pts · 0 comments · 2026-12-23
+- **[Show HN: Setti – native Windows settings launcher, window in 47 ms](https://github.com/Balanov/setti)** `Show HN #51026426` — 3 pts · 0 comments · 2026-12-23
+- **[Show HN: Wasmtm](https://arsh.zip/tm/about/)** `Show HN #51026407` — 1 pts · 0 comments · 2026-12-23
+- **[Show HN: Tracking HN sentiment on AI labs and their models](https://www.adriankrebs.ch/hn-lab-sentiment/)** `Show HN #51026332` — 83 pts · 37 comments · 2026-12-23
 
 ## 💌 GitHub Trending (daily)
 
-- **[NVIDIA/NOCA](https://github.com/NVIDIA/NOCA)** `NVIDIA/NOCA` — Python
-- **[kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)** `kalil0321/reverse-api-engineer` — Python
-- **[google/skills](https://github.com/google/skills)** `google/skills` — Python
-- **[alibaba/open-code-review](https://github.com/alibaba/open-code-review)** `alibaba/open-code-review` — Go
-- **[sponsors/twbs](https://github.com/sponsors/twbs)** `sponsors/twbs` — JavaScript
-- **[nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)** `nextlevelbuilder/ui-ux-pro-max-skill` — Python
-- **[earendil-works/pi](https://github.com/earendil-works/pi)** `earendil-works/pi` — TypeScript
-- **[Jakubantalik/transitions.dev](https://github.com/Jakubantalik/transitions.dev)** `Jakubantalik/transitions.dev` — HTML
-- **[sponsors/vitejs](https://github.com/sponsors/vitejs)** `sponsors/vitejs` — TypeScript
-- **[sponsors/hacksider](https://github.com/sponsors/hacksider)** `sponsors/hacksider` — Python
-- **[tianma-if/edgeever](https://github.com/tianma-if/edgeever)** `tianma-if/edgeever` — TypeScript
-- **[elie222/rakazo](https://github.com/elie222/rakazo)** `elie222/rakazo` — TypeScript
-- **[chatfire-AI/huobao-drama](https://github.com/chatfire-AI/huobao-drama)** `chatfire-AI/huobao-drama` — TypeScript
-- **[vercel-labs/skills](https://github.com/vercel-labs/skills)** `vercel-labs/skills` — TypeScript
-- **[sponsors/l0ng-ai](https://github.com/sponsors/l0ng-ai)** `sponsors/l0ng-ai` — TypeScript
+_Nothing new._
 
 ---
 _github-radar v1.2 · zero-dependency Node scraper_
