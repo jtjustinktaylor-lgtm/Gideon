@@ -1,6 +1,42 @@
 {
   "apps": [
     {
+      "id": "app:AmpSoapmakerLiberate/openshorts-ai-clip-generator-free",
+      "name": "openshorts-ai-clip-generator-free",
+      "repo": "AmpSoapmakerLiberate/openshorts-ai-clip-generator-free",
+      "desc": "OpenShorts AI Clip Generator Free is an open-source tool that uses AI transcription and smart reframing to convert long ",
+      "url": "https://github.com/AmpSoapmakerLiberate/openshorts-ai-clip-generator-free",
+      "when": "2026-12-27T13:29:09Z",
+      "note": "Rust · ★14 · #mcp-server"
+    },
+    {
+      "id": "app:fuzionix/muse-os",
+      "name": "muse-os",
+      "repo": "fuzionix/muse-os",
+      "desc": "A desktop-style Muse Space with files, terminal, editor, previews, and live system status.",
+      "url": "https://github.com/fuzionix/muse-os",
+      "when": "2026-12-27T06:31:12Z",
+      "note": "— · ★34 · #ai-agent"
+    },
+    {
+      "id": "app:HFZL4444/agy-bili",
+      "name": "agy-bili",
+      "repo": "HFZL4444/agy-bili",
+      "desc": "Transcript-first Bilibili video reader plugin & MCP server for Google Antigravity, Claude Code, and Codex — persistent Q",
+      "url": "https://github.com/HFZL4444/agy-bili",
+      "when": "2026-12-27T00:37:43Z",
+      "note": "Python · ★21 · #ai-agent"
+    },
+    {
+      "id": "app:Pinchloaf/compute-on-demand-mainnet",
+      "name": "compute-on-demand-mainnet",
+      "repo": "Pinchloaf/compute-on-demand-mainnet",
+      "desc": "Decentralized peer-to-peer GPU compute marketplace on Base, with an MCP server for AI agents to buy and sell local LLM i",
+      "url": "https://github.com/Pinchloaf/compute-on-demand-mainnet",
+      "when": "2026-12-26T23:51:18Z",
+      "note": "JavaScript · ★13 · #mcp-server"
+    },
+    {
       "id": "app:lusor-ai/blood-phone",
       "name": "blood-phone",
       "repo": "lusor-ai/blood-phone",
@@ -26,6 +62,15 @@
       "url": "https://github.com/47thtechcorner/RayCodes_BloodBrowser",
       "when": "2026-12-26T11:05:13Z",
       "note": "— · ★5 · #web-scraping"
+    },
+    {
+      "id": "app:taichiia/ffr-mcp",
+      "name": "ffr-mcp",
+      "repo": "taichiia/ffr-mcp",
+      "desc": "Fast file search & Windows host-side MCP server for AI agents - 36 tools (grep/ls/find/index/report + run, registry, ser",
+      "url": "https://github.com/taichiia/ffr-mcp",
+      "when": "2026-12-26T08:26:37Z",
+      "note": "Rust · ★9 · #mcp-server"
     },
     {
       "id": "app:sahadev381/TagLedger",
@@ -118,6 +163,15 @@
       "note": "Rust · ★101 · #mcp-server"
     },
     {
+      "id": "app:Carlos21062009/ghostframe",
+      "name": "ghostframe",
+      "repo": "Carlos21062009/ghostframe",
+      "desc": "Open-source Windows AI desktop agent for goal-driven computer use, multi-agent workflows, and task automation.",
+      "url": "https://github.com/Carlos21062009/ghostframe",
+      "when": "2026-12-25T17:09:01Z",
+      "note": "PowerShell · ★9 · #ai-agent"
+    },
+    {
       "id": "app:dilmithjone/ninjaone-mcp-katalan",
       "name": "ninjaone-mcp-katalan",
       "repo": "dilmithjone/ninjaone-mcp-katalan",
@@ -125,6 +179,24 @@
       "url": "https://github.com/dilmithjone/ninjaone-mcp-katalan",
       "when": "2026-12-25T15:52:11Z",
       "note": "HTML · ★132 · #mcp-server"
+    },
+    {
+      "id": "app:AliSharjeell/BUADive",
+      "name": "BUADive",
+      "repo": "AliSharjeell/BUADive",
+      "desc": "Ultra Fast Windows Computer Use Agent Built in RUST. Speak while it works. Change your mind mid task",
+      "url": "https://github.com/AliSharjeell/BUADive",
+      "when": "2026-12-25T15:26:17Z",
+      "note": "Rust · ★238 · #ai-agent"
+    },
+    {
+      "id": "app:Zsolver1/AlphaForge-Agent",
+      "name": "AlphaForge-Agent",
+      "repo": "Zsolver1/AlphaForge-Agent",
+      "desc": "A股量化研究 Agent：从因子回测、去冗余、排名影响预览到上线与一键回滚。支持智能诊股、多策略选股、Web UI、CLI 和 MCP。",
+      "url": "https://github.com/Zsolver1/AlphaForge-Agent",
+      "when": "2026-12-25T14:56:12Z",
+      "note": "Python · ★13 · #ai-agent"
     },
     {
       "id": "app:linqiuyan22/cyber-handheld",
@@ -1727,79 +1799,7 @@
       "url": "https://github.com/luizsdev/mindsurf",
       "when": "2026-12-20T00:31:38Z",
       "note": "Swift · ★20 · #ai-agent"
-    },
-    {
-      "id": "app:SPARKY-CR/tsb",
-      "name": "tsb",
-      "repo": "SPARKY-CR/tsb",
-      "desc": "Telegram SSH bot on Cloudflare Workers: control your servers from Telegram",
-      "url": "https://github.com/SPARKY-CR/tsb",
-      "when": "2026-12-20T00:14:42Z",
-      "note": "JavaScript · ★2 · #telegram-bot"
-    },
-    {
-      "id": "app:SPARKY-CR/cab",
-      "name": "cab",
-      "repo": "SPARKY-CR/cab",
-      "desc": "Control your Cloudflare account from Telegram. Self-hosted on a free Worker + D1. Persian and English.",
-      "url": "https://github.com/SPARKY-CR/cab",
-      "when": "2026-12-19T21:37:04Z",
-      "note": "JavaScript · ★4 · #telegram-bot"
-    },
-    {
-      "id": "app:Rare-Works/game-assets",
-      "name": "game-assets",
-      "repo": "Rare-Works/game-assets",
-      "desc": "MCP server and Claude Code plugin: AI agents find, preview and place free game art that fits your game (CC0, and CC-BY w",
-      "url": "https://github.com/Rare-Works/game-assets",
-      "when": "2026-12-19T21:25:29Z",
-      "note": "Python · ★11 · #mcp-server"
-    },
-    {
-      "id": "app:Sudhendra/pretrain-index",
-      "name": "pretrain-index",
-      "repo": "Sudhendra/pretrain-index",
-      "desc": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-veri",
-      "url": "https://github.com/Sudhendra/pretrain-index",
-      "when": "2026-12-19T21:14:14Z",
-      "note": "TypeScript · ★403 · #mcp-server"
-    },
-    {
-      "id": "app:postory-io/postory",
-      "name": "postory",
-      "repo": "postory-io/postory",
-      "desc": "Open-source AI social media scheduler and AI content creator: posts, Shorts, images and carousels. Self-host with your o",
-      "url": "https://github.com/postory-io/postory",
-      "when": "2026-12-19T20:21:04Z",
-      "note": "Python · ★39 · #ai-agent"
-    },
-    {
-      "id": "app:jwadow/mcp-web-research",
-      "name": "mcp-web-research",
-      "repo": "jwadow/mcp-web-research",
-      "desc": "No API keys. Web search and full-page extraction: HTML and PDF to clean Markdown. An MCP server for any AI agent: two to",
-      "url": "https://github.com/jwadow/mcp-web-research",
-      "when": "2026-12-19T19:37:21Z",
-      "note": "Python · ★1 · #web-scraping"
-    },
-    {
-      "id": "app:Yaki-Blake/novel-downloader",
-      "name": "novel-downloader",
-      "repo": "Yaki-Blake/novel-downloader",
-      "desc": "给一个网址，自动找目录并分章下载整本小说为 TXT 的 Python 下载器",
-      "url": "https://github.com/Yaki-Blake/novel-downloader",
-      "when": "2026-12-19T19:19:49Z",
-      "note": "Python · ★1 · #web-scraping"
-    },
-    {
-      "id": "app:vreauestimare/vreauestimare-mcp",
-      "name": "vreauestimare-mcp",
-      "repo": "vreauestimare/vreauestimare-mcp",
-      "desc": "VreauEstimare pentru firme: an open-source MCP server that lets an AI assistant find a Romanian business's page on Vreau",
-      "url": "https://github.com/vreauestimare/vreauestimare-mcp",
-      "when": "2026-12-19T18:06:15Z",
-      "note": "TypeScript · ★72 · #mcp-server"
     }
   ],
-  "updated": "2026-12-26T17:47:36.734Z"
+  "updated": "2026-12-27T18:11:12.956Z"
 }
