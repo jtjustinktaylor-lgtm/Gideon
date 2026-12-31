@@ -1,6 +1,6 @@
-# GitHub Radar — 2026-12-30
+# GitHub Radar — 2026-12-31
 
-_62 new item(s) since last run · generated 2026-12-30T23:44:04.167Z_
+_62 new item(s) since last run · generated 2026-12-31T20:04:13.964Z_
 
 ## 🚀 Releases
 
@@ -8,12 +8,15 @@ _Nothing new._
 
 ## 🔨 Fresh commits
 
-- **[docs: how a program account is funded](https://github.com/Sidiora-Labs/paxeer-monorepo/commit/aefdeb6404895bbd1c270caf006134c7f36514b6)** `Sidiora-Labs/Paxeer-X-Network` — Sidiora Manager · 2026-12-30
-- **[Docs: transfer wording on the precompile, module, contract and asset pages](https://github.com/Sidiora-Labs/paxeer-monorepo/commit/7d46771c4aa4bb84e5f405641a65f5b45137252c)** `Sidiora-Labs/Paxeer-X-Network` — Sidiora Manager · 2026-12-30
-- **[tools: read retired custody records and check old proofs locally](https://github.com/Sidiora-Labs/paxeer-monorepo/commit/f2b59ccea86e2e0f67fef812f708199b87e70715)** `Sidiora-Labs/Paxeer-X-Network` — Sidiora Manager · 2026-12-30
-- **[Launchpad social and livestream: statement lists follow the shared schema check](https://github.com/Sidiora-Labs/paxeer-monorepo/commit/58d3c753a93e7a341cbef06f2b92fe042adc35dc)** `Sidiora-Labs/Paxeer-X-Network` — Sidiora Manager · 2026-12-29
-- **[LayerX platform middleware: exact payments answer pay-exact-unavailable, with an optional read of an earlier reservation](https://github.com/Sidiora-Labs/paxeer-monorepo/commit/cbef2c1fdd4667ace45474cf899cfc6f96e26e6f)** `Sidiora-Labs/Paxeer-X-Network` — Sidiora Manager · 2026-12-29
-- **[Perps toolkit and launchpad scripts: update addresses, add tests for the defaults](https://github.com/Sidiora-Labs/paxeer-monorepo/commit/88c50bc70d415d1e4d42611d2bf3c088eebb63de)** `Sidiora-Labs/Paxeer-X-Network` — Sidiora Manager · 2026-12-29
+- **[# v0.6.13 (2026-12-31)](https://github.com/decolua/9router/commit/42a5751f63e938d7d5159a2c5f6882ac182c5c66)** `decolua/9router` — decolua · 2026-12-31
+- **[fix(headroom): refine package management and dashboard controls](https://github.com/decolua/9router/commit/961ba3d830f04f95967a8626bab77a5c81691ec0)** `decolua/9router` — decolua · 2026-12-31
+- **[refactor(cli-tools): remove unused Devin CLI integration](https://github.com/decolua/9router/commit/176a4a3ff55d22ac388dddc49e2328bed40f0980)** `decolua/9router` — decolua · 2026-12-31
+- **[fix(auth): improve dashboard sign-in configuration](https://github.com/decolua/9router/commit/0850adf117a3328d16cb4aa8a2a8e4e769ff4426)** `decolua/9router` — decolua · 2026-12-31
+- **[fix(headroom): improve proxy settings and dashboard integration](https://github.com/decolua/9router/commit/6e586a7a205833cd315f9f7a4e8f4aac563a0702)** `decolua/9router` — decolua · 2026-12-31
+- **[fix(ollama): preserve OpenAI-compatible JSON and SSE replies](https://github.com/decolua/9router/commit/00cc8025ab0e001d1a5b7d1baedfa0e299ec5172)** `decolua/9router` — Mohammad Reza Kheiry · 2026-12-31
+- **[fix(fetch): parse Ollama web fetch envelopes independently of page MIME type](https://github.com/decolua/9router/commit/58658ba12e47ca8f3730d90395cea9493dcda027)** `decolua/9router` — Mikael Hugo · 2026-12-31
+- **[fix(providers): lift Vercel AI Gateway chat-lane reasoning alias](https://github.com/decolua/9router/commit/4ce08eec2d4c66c872c2baff5b35d7b4973b0c66)** `decolua/9router` — Hafizh Ibnu Syam · 2026-12-31
+- **[Take ordinary PAX payments in the seller and buyer kits](https://github.com/Sidiora-Labs/paxeer-monorepo/commit/9c958883e005a6bfaffc17b34954e7dc92e01f5c)** `Sidiora-Labs/Paxeer-X-Network` — Sidiora Manager · 2026-12-31
 
 ## 🆕 New repos on the radar
 
@@ -21,52 +24,51 @@ _Nothing new._
 
 ## 🧰 Fresh apps & tools
 
-- **[Self-hosted anti-spam bot for Telegram groups. Бот против спама для групп Telegram.](https://github.com/morcatt/straja)** `morcatt/straja` — TypeScript · ★3 · #telegram-bot · 2026-12-30
-- **[⚡ Cyberpunk-styled AI & system automation CLI tool for developers](https://github.com/garden-36/cyberpulse-cli)** `garden-36/cyberpulse-cli` — Python · ★149 · #automation · 2026-12-30
-- **[100% pure-Blood clean-room reverse engineering, x86_64/ARM64 Pseudo-C, checksec/YARA/SARIF/SBOM, Blood Browser (zero Chr](https://github.com/forgoneops/blood-craft-anything)** `forgoneops/blood-craft-anything` — Shell · ★21 · #mcp-server · 2026-12-30
-- **[OpenCode's terminal app, rewritten in Blood. Unofficial and experimental.](https://github.com/DanielOu1208/ocb)** `DanielOu1208/ocb` — Shell · ★22 · #ai-agent · 2026-12-30
-- **[FinanceBot — открытый финансовый помощник для бухгалтеров. Банковские данные, балансы, выписки и аналитика в Telegram.](https://github.com/starcraftasus/FinanceBot)** `starcraftasus/FinanceBot` — Python · ★2 · #telegram-bot · 2026-12-30
-- **[ChatGPT's computer use for any AI agent. A local Windows MCP server and JavaScript SDK for Claude, Cursor, Codex and VS ](https://github.com/vibheksoni/chatgpt-computer-use-mcp)** `vibheksoni/chatgpt-computer-use-mcp` — JavaScript · ★3 · #automation · 2026-12-30
-- **[A Telegram support assistant that answers only from your rules and calls a person when it isn't sure.](https://github.com/risujkrugi/DRUG)** `risujkrugi/DRUG` — Python · ★4 · #telegram-bot · 2026-12-30
-- **[Run ChatGPT's Skydive computer-use client against your own local server: proof of concept with Python SDK, MCP server, s](https://github.com/vibheksoni/skydive-sdk)** `vibheksoni/skydive-sdk` — Python · ★55 · #mcp-server · 2026-12-29
-- **[Per-app settings for Android. Hide Developer options and USB debugging from banking apps, set screen timeout, brightness](https://github.com/riyadmondol2006/AppSet)** `riyadmondol2006/AppSet` — Kotlin · ★4 · #automation · 2026-12-29
-- **[Offline skincare ingredient checker and INCI decoder for AI agents. Compare cosmetics and check labels for fragrance wit](https://github.com/andylow92/skincare-ingredient-checker)** `andylow92/skincare-ingredient-checker` — Python · ★20 · #mcp-server · 2026-12-29
-- **[Private, offline speech to text for calls, dictation and files. Built on Telegram's TinyASR models, 75 languages. Web an](https://github.com/MohammadMRD/earshot)** `MohammadMRD/earshot` — Kotlin · ★3 · #pwa · 2026-12-29
-- **[Local CLI, C# bridge, stdio MCP server, and extension framework for Koikatu (KK) and Koikatsu Sunshine (KKS) CharaStudio](https://github.com/RedStoneManL/kks-studio-cli)** `RedStoneManL/kks-studio-cli` — Python · ★5 · #automation · 2026-12-29
-- **[Find relevant Naukri jobs with your filters, ranked by skill match, as an HTML + Excel list to apply manually. Read-only](https://github.com/kishanrajput23/naukri-lelo)** `kishanrajput23/naukri-lelo` — Python · ★1 · #web-scraping · 2026-12-29
-- **[Self-hosted company knowledge: pages, databases, whiteboards, conversations, an assistant with cited sources and a serve](https://github.com/usesyna/syna)** `usesyna/syna` — Python · ★8 · #mcp-server · 2026-12-29
-- **[🐨 Small Telegram bots without a framework, one file each: auto like bot in 14 languages, plus welcome, captcha, moderat](https://github.com/TeleKoala/telegram-bot-examples)** `TeleKoala/telegram-bot-examples` — JavaScript · ★21 · #telegram-bot · 2026-12-29
+- **[⚡ Zero-dependency CLI tool to validate .env files against .env.example before your build breaks.](https://github.com/kelterkum/env-kestrel)** `kelterkum/env-kestrel` — Go · ★33 · #automation · 2026-12-31
+- **[Ephemeral, multi-session RAG document assistant built with FastAPI, MongoDB Atlas Vector Search, FastEmbed, Groq, and Re](https://github.com/mabroorahmad1/AskDocs-Ai)** `mabroorahmad1/AskDocs-Ai` — Python · ★1 · #web-scraping · 2026-12-31
+- **[Headless browser for web scraping and AI agents, written in Rust. A fast, lightweight alternative to headless Chrome tha](https://github.com/reverseSHA256/Rlight)** `reverseSHA256/Rlight` — Rust · ★2 · #web-scraping · 2026-12-31
+- **[Практический гид по VLESS + Reality и XHTTP через Telegram-бот в 2027 году: сравнение клиентов INCY, Happ, v2RayTun, Hid](https://github.com/watchtower667/vless-telegram-vpn-guide)** `watchtower667/vless-telegram-vpn-guide` — — · ★14 · #telegram-bot · 2026-12-31
+- **[Быстрый Telegram VPN для Windows, macOS, iPhone и Android в 2027 году: стабильные видеозвонки, 4K-стриминг, XHTTP и Hyst](https://github.com/sage-monad/fast-telegram-vpn-clients)** `sage-monad/fast-telegram-vpn-clients` — — · ★14 · #telegram-bot · 2026-12-31
+- **[Telegram VPN для России 2027: стабильное подключение на iOS, Android и Smart TV через мобильные сети (МТС, Билайн, МегаФ](https://github.com/lakepilot/tg-vpn-russia-2027)** `lakepilot/tg-vpn-russia-2027` — — · ★13 · #telegram-bot · 2026-12-31
+- **[Listen to movies in your language. Real-time audio synchronization in the browser using WebAssembly. Offline, private, o](https://github.com/ElKornacio/dubl)** `ElKornacio/dubl` — JavaScript · ★13 · #pwa · 2026-12-31
+- **[Unofficial rewrite of Hermes Agent (Nous Research) in Blood. One native binary. Work in progress.](https://github.com/duozokker/hermes-agent-blood)** `duozokker/hermes-agent-blood` — HTML · ★15 · #ai-agent · 2026-12-31
+- **[🎙️ 开源版 OpenAI SkyDive（~2MB 纯 Swift）：动口不动手控 Mac，支持语音驱动所有 AI Agent 与微信、飞书等诸多软件！免 ChatGPT Pro 每小时几毛钱，本机零 Token 语音回话 + 蓝光圈 ](https://github.com/KinGao294/voicedive)** `KinGao294/voicedive` — Swift · ★239 · #ai-agent · 2026-12-31
+- **[通用备考软件（Android / Web）：把题库和教材变成刷题、挖空背诵、自动组卷、错题复习与学习记录；支持多学段多考试，换题库即可适配，Apache-2.0 开源。](https://github.com/Zelin-xu-wy/RECUR)** `Zelin-xu-wy/RECUR` — TypeScript · ★3 · #pwa · 2026-12-31
+- **[Self-hosted, local-first Svelte 5 + Vite PWA starter template with Docker & Caddy](https://github.com/RPravinRaja/self-hosted-1-local)** `RPravinRaja/self-hosted-1-local` — Svelte · ★3 · #pwa · 2026-12-30
+- **[Local-first Svelte 5 + Vite PWA starter template for Cloudflare](https://github.com/RPravinRaja/cloudflare-1-local)** `RPravinRaja/cloudflare-1-local` — Svelte · ★3 · #pwa · 2026-12-30
+- **[VPN в Telegram 2027: настройка VLESS + Reality, XHTTP и Hysteria2 для iPhone, Android, Windows, macOS и Smart TV. Подклю](https://github.com/browservpnnow/telegram-vpn-2027)** `browservpnnow/telegram-vpn-2027` — — · ★17 · #telegram-bot · 2026-12-30
+- **[Arabic-first video editor for Windows. Turn scripts into vertical reels with Chromium, FFmpeg and Python. Local captions](https://github.com/aladawymuhammed5-ui/video-way)** `aladawymuhammed5-ui/video-way` — Python · ★27 · #mcp-server · 2026-12-30
+- **[Beginner yoga coach in the browser: camera pose tracking, rep counting and voice guidance. Runs on-device, works offline](https://github.com/sush0408/Sthira)** `sush0408/Sthira` — HTML · ★3 · #pwa · 2026-12-30
 
 ## 📣 Show HN launches
 
-- **[Show HN: WatchLog – Detect and replay server break-ins](https://demo.watchlog.io/demo?redirect=%2Fsecurity%3Fcluster%3D01a1d458-8e06-725a-b079-6c6b1fceddc7)** `Show HN #51126218` — 1 pts · 0 comments · 2026-12-30
-- **[Show HN: Benchmarking Frontier LLMs over Time Using Logic Games](https://wordspies.com/research.html)** `Show HN #51126161` — 1 pts · 1 comments · 2026-12-30
-- **[Show HN: Nudge is a design panel for your (web) codebase](https://nudgeui.com/)** `Show HN #51125915` — 1 pts · 0 comments · 2026-12-30
-- **[Show HN: Museum of Ancient Software Engineering](https://greenere.github.io/mase/)** `Show HN #51125896` — 2 pts · 0 comments · 2026-12-30
-- **[Show HN: AmpBull, keep a plugged-in MacBook awake with the lid closed](https://github.com/hassant/ampbull)** `Show HN #51125834` — 1 pts · 0 comments · 2026-12-30
-- **[Show HN: I built my ideal keyboard](https://hackaday.io/project/208016-nianzu-keyboard)** `Show HN #51125780` — 5 pts · 0 comments · 2026-12-30
-- **[Show HN: Ry – Diet Pi, a single-file coding agent in Rust](https://github.com/kodareef5/ry)** `Show HN #51125571` — 1 pts · 0 comments · 2026-12-30
-- **[Show HN: Estimate the AI token bill of any GitHub repo](https://repobankroll.com/)** `Show HN #51125497` — 2 pts · 0 comments · 2026-12-30
-- **[Show HN: Free zero-auth MCP server for live US bank, mortgage and auto rates](https://mcp.ratezip.com/)** `Show HN #51125479` — 1 pts · 0 comments · 2026-12-30
-- **[Show HN: Refactory, automated TypeScript refactoring with Lean 4 proofs](https://refactory.uriv.me/)** `Show HN #51125453` — 2 pts · 0 comments · 2026-12-30
-- **[Show HN: Clarena – memory, reasoning, ear training and mental math exercises](https://clarena.app/)** `Show HN #51125228` — 2 pts · 0 comments · 2026-12-30
-- **[Show HN: FlickToy – TikTok-style swipeable feed for playable AI mini-games](https://flicktoy.com)** `Show HN #51124856` — 2 pts · 0 comments · 2026-12-30
-- **[Show HN: Bank statement to spreadsheet converter that runs in the browser](https://toolbanyan.com/bank-statement-converter)** `Show HN #51124786` — 1 pts · 0 comments · 2026-12-30
-- **[Show HN: Loccomp – a nuanced way to compare job offers across countries](https://loccomp.com/)** `Show HN #51124778` — 1 pts · 0 comments · 2026-12-30
-- **[Show HN: Pipelai – agentic CI/CD, from containers to full virtual machines](https://pipelai.dev/)** `Show HN #51124617` — 1 pts · 0 comments · 2026-12-30
+- **[Show HN: Brainz – CPU, GPU, NPU and tasks in one terminal view, written in Blood](https://ajroas.github.io/brainz/)** `Show HN #51138088` — 1 pts · 0 comments · 2026-12-31
+- **[Show HN: Flame Fusion, a Rust-to-Ruby Compiler](https://github.com/LucasBrandt/flame-fusion)** `Show HN #51137807` — 2 pts · 0 comments · 2026-12-31
+- **[Show HN: Gnirehtet community fork brings IPv6 – reverse tethering for Android](https://github.com/DavidMANZI-093/gnirehtet)** `Show HN #51137804` — 1 pts · 0 comments · 2026-12-31
+- **[Show HN: YOLO – Build and host iPhone apps directly from your phone](https://github.com/suavesav/yolo)** `Show HN #51137730` — 1 pts · 0 comments · 2026-12-31
+- **[Show HN: Pixelbear – mini apps on a Divoom MiniToo](https://pixelbear-97350c.pages.nakarmamana.ch/)** `Show HN #51137708` — 1 pts · 0 comments · 2026-12-31
+- **[Show HN: Self-hosting Rust compiler from the Language Reference (badr)](https://github.com/kromych/badc)** `Show HN #51137639` — 2 pts · 0 comments · 2026-12-31
+- **[Show HN: Browser-only auto-caption editor for Shorts/TikTok (local Whisper WASM)](https://viewandreach.com/captions)** `Show HN #51137321` — 2 pts · 0 comments · 2026-12-31
+- **[Show HN: No-login 3D shared New Year tree and greeting cards (Three.js)](https://newyearcard.app/)** `Show HN #51137300` — 2 pts · 0 comments · 2026-12-31
+- **[Show HN: 10k Montecarlo Simulations of the Future](https://doomanalysis.com/)** `Show HN #51137172` — 3 pts · 1 comments · 2026-12-31
+- **[Show HN: I built my own perfect Discord replacement](https://p2chat.michaelwflaherty.com/)** `Show HN #51137049` — 1 pts · 0 comments · 2026-12-31
+- **[Show HN: Zero-dependency tool to audit sites for AI crawlers, MCP, SEO and GEO](https://github.com/fritzpaz/agent-web-ranker)** `Show HN #51136936` — 3 pts · 0 comments · 2026-12-31
+- **[Show HN: Wrong Number](https://onepagetoys.com/toys/wrong-number/)** `Show HN #51136763` — 1 pts · 0 comments · 2026-12-31
+- **[Show HN: I gave Claude ears on a 6 year old laptop with 6 GB RAM](https://github.com/ryman-dev/oreille-mcp)** `Show HN #51136605` — 1 pts · 0 comments · 2026-12-31
+- **[Show HN: Genealogy MCP to search and retrieve 1.4B historical records](https://novag3.com/)** `Show HN #51136144` — 2 pts · 0 comments · 2026-12-31
+- **[Show HN: SudoDate, a Vacation for Agents](https://github.com/bschreck/sudo-date)** `Show HN #51136127` — 1 pts · 1 comments · 2026-12-31
 
 ## 💌 GitHub Trending (daily)
 
-- **[OpenBMB/VoxCPM](https://github.com/OpenBMB/VoxCPM)** `OpenBMB/VoxCPM` — Python
-- **[sponsors/coreyhaines31](https://github.com/sponsors/coreyhaines31)** `sponsors/coreyhaines31` — JavaScript
-- **[firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)** `firecrawl/firecrawl` — TypeScript
-- **[physicsdolphin/nv-uefi-unlocker](https://github.com/physicsdolphin/nv-uefi-unlocker)** `physicsdolphin/nv-uefi-unlocker` — Rust
-- **[togg53192-cmd/jailbreaks](https://github.com/togg53192-cmd/jailbreaks)** `togg53192-cmd/jailbreaks` — overall
-- **[CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot)** `CopilotKit/OpenBot` — TypeScript
-- **[flyhero/antumi](https://github.com/flyhero/antumi)** `flyhero/antumi` — TypeScript
-- **[EveryInc/compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin)** `EveryInc/compound-engineering-plugin` — TypeScript
-- **[rdev/liquid-glass-react](https://github.com/rdev/liquid-glass-react)** `rdev/liquid-glass-react` — TypeScript
-- **[koala73/worldmonitor](https://github.com/koala73/worldmonitor)** `koala73/worldmonitor` — TypeScript
+- **[KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon)** `KeygraphHQ/shannon` — TypeScript
+- **[sponsors/soxoj](https://github.com/sponsors/soxoj)** `sponsors/soxoj` — Python
+- **[hatchet-dev/hatchet](https://github.com/hatchet-dev/hatchet)** `hatchet-dev/hatchet` — Go
+- **[bytedance/deer-flow](https://github.com/bytedance/deer-flow)** `bytedance/deer-flow` — Python
+- **[OpenBMB/MiniCPM-o](https://github.com/OpenBMB/MiniCPM-o)** `OpenBMB/MiniCPM-o` — Python
+- **[sponsors/withastro](https://github.com/sponsors/withastro)** `sponsors/withastro` — TypeScript
+- **[nocobase/nocobase](https://github.com/nocobase/nocobase)** `nocobase/nocobase` — TypeScript
+- **[nexu-io/openmotion](https://github.com/nexu-io/openmotion)** `nexu-io/openmotion` — TypeScript
+- **[cloudflare/kitesurf](https://github.com/cloudflare/kitesurf)** `cloudflare/kitesurf` — TypeScript
 
 ---
 _github-radar v1.2 · zero-dependency Node scraper_

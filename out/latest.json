@@ -1,428 +1,446 @@
 {
-  "date": "2026-12-30",
-  "generated": "2026-12-30T23:44:04.167Z",
+  "date": "2026-12-31",
+  "generated": "2026-12-31T20:04:13.964Z",
   "newCount": 62,
   "errors": [],
   "releases": [],
   "commits": [
     {
-      "id": "cmt:Sidiora-Labs/Paxeer-X-Network/aefdeb6404895bbd1c270caf006134c7f36514b6",
+      "id": "cmt:decolua/9router/42a5751f63e938d7d5159a2c5f6882ac182c5c66",
       "section": "commits",
-      "repo": "Sidiora-Labs/Paxeer-X-Network",
-      "title": "docs: how a program account is funded",
-      "url": "https://github.com/Sidiora-Labs/paxeer-monorepo/commit/aefdeb6404895bbd1c270caf006134c7f36514b6",
-      "when": "2026-12-30T15:12:55Z",
-      "note": "Sidiora Manager"
+      "repo": "decolua/9router",
+      "title": "# v0.6.13 (2026-12-31)",
+      "url": "https://github.com/decolua/9router/commit/42a5751f63e938d7d5159a2c5f6882ac182c5c66",
+      "when": "2026-12-31T08:44:47Z",
+      "note": "decolua"
     },
     {
-      "id": "cmt:Sidiora-Labs/Paxeer-X-Network/7d46771c4aa4bb84e5f405641a65f5b45137252c",
+      "id": "cmt:decolua/9router/961ba3d830f04f95967a8626bab77a5c81691ec0",
       "section": "commits",
-      "repo": "Sidiora-Labs/Paxeer-X-Network",
-      "title": "Docs: transfer wording on the precompile, module, contract and asset pages",
-      "url": "https://github.com/Sidiora-Labs/paxeer-monorepo/commit/7d46771c4aa4bb84e5f405641a65f5b45137252c",
-      "when": "2026-12-30T14:34:38Z",
-      "note": "Sidiora Manager"
+      "repo": "decolua/9router",
+      "title": "fix(headroom): refine package management and dashboard controls",
+      "url": "https://github.com/decolua/9router/commit/961ba3d830f04f95967a8626bab77a5c81691ec0",
+      "when": "2026-12-31T08:24:18Z",
+      "note": "decolua"
     },
     {
-      "id": "cmt:Sidiora-Labs/Paxeer-X-Network/f2b59ccea86e2e0f67fef812f708199b87e70715",
+      "id": "cmt:decolua/9router/176a4a3ff55d22ac388dddc49e2328bed40f0980",
       "section": "commits",
-      "repo": "Sidiora-Labs/Paxeer-X-Network",
-      "title": "tools: read retired custody records and check old proofs locally",
-      "url": "https://github.com/Sidiora-Labs/paxeer-monorepo/commit/f2b59ccea86e2e0f67fef812f708199b87e70715",
-      "when": "2026-12-30T02:13:28Z",
-      "note": "Sidiora Manager"
+      "repo": "decolua/9router",
+      "title": "refactor(cli-tools): remove unused Devin CLI integration",
+      "url": "https://github.com/decolua/9router/commit/176a4a3ff55d22ac388dddc49e2328bed40f0980",
+      "when": "2026-12-31T08:01:40Z",
+      "note": "decolua"
     },
     {
-      "id": "cmt:Sidiora-Labs/Paxeer-X-Network/58d3c753a93e7a341cbef06f2b92fe042adc35dc",
+      "id": "cmt:decolua/9router/0850adf117a3328d16cb4aa8a2a8e4e769ff4426",
       "section": "commits",
-      "repo": "Sidiora-Labs/Paxeer-X-Network",
-      "title": "Launchpad social and livestream: statement lists follow the shared schema check",
-      "url": "https://github.com/Sidiora-Labs/paxeer-monorepo/commit/58d3c753a93e7a341cbef06f2b92fe042adc35dc",
-      "when": "2026-12-29T15:58:06Z",
-      "note": "Sidiora Manager"
+      "repo": "decolua/9router",
+      "title": "fix(auth): improve dashboard sign-in configuration",
+      "url": "https://github.com/decolua/9router/commit/0850adf117a3328d16cb4aa8a2a8e4e769ff4426",
+      "when": "2026-12-31T07:48:06Z",
+      "note": "decolua"
     },
     {
-      "id": "cmt:Sidiora-Labs/Paxeer-X-Network/cbef2c1fdd4667ace45474cf899cfc6f96e26e6f",
+      "id": "cmt:decolua/9router/6e586a7a205833cd315f9f7a4e8f4aac563a0702",
       "section": "commits",
-      "repo": "Sidiora-Labs/Paxeer-X-Network",
-      "title": "LayerX platform middleware: exact payments answer pay-exact-unavailable, with an optional read of an earlier reservation",
-      "url": "https://github.com/Sidiora-Labs/paxeer-monorepo/commit/cbef2c1fdd4667ace45474cf899cfc6f96e26e6f",
-      "when": "2026-12-29T15:58:06Z",
-      "note": "Sidiora Manager"
+      "repo": "decolua/9router",
+      "title": "fix(headroom): improve proxy settings and dashboard integration",
+      "url": "https://github.com/decolua/9router/commit/6e586a7a205833cd315f9f7a4e8f4aac563a0702",
+      "when": "2026-12-31T07:14:43Z",
+      "note": "decolua"
     },
     {
-      "id": "cmt:Sidiora-Labs/Paxeer-X-Network/88c50bc70d415d1e4d42611d2bf3c088eebb63de",
+      "id": "cmt:decolua/9router/00cc8025ab0e001d1a5b7d1baedfa0e299ec5172",
+      "section": "commits",
+      "repo": "decolua/9router",
+      "title": "fix(ollama): preserve OpenAI-compatible JSON and SSE replies",
+      "url": "https://github.com/decolua/9router/commit/00cc8025ab0e001d1a5b7d1baedfa0e299ec5172",
+      "when": "2026-12-31T06:55:41Z",
+      "note": "Mohammad Reza Kheiry"
+    },
+    {
+      "id": "cmt:decolua/9router/58658ba12e47ca8f3730d90395cea9493dcda027",
+      "section": "commits",
+      "repo": "decolua/9router",
+      "title": "fix(fetch): parse Ollama web fetch envelopes independently of page MIME type",
+      "url": "https://github.com/decolua/9router/commit/58658ba12e47ca8f3730d90395cea9493dcda027",
+      "when": "2026-12-31T06:55:37Z",
+      "note": "Mikael Hugo"
+    },
+    {
+      "id": "cmt:decolua/9router/4ce08eec2d4c66c872c2baff5b35d7b4973b0c66",
+      "section": "commits",
+      "repo": "decolua/9router",
+      "title": "fix(providers): lift Vercel AI Gateway chat-lane reasoning alias",
+      "url": "https://github.com/decolua/9router/commit/4ce08eec2d4c66c872c2baff5b35d7b4973b0c66",
+      "when": "2026-12-31T06:55:33Z",
+      "note": "Hafizh Ibnu Syam"
+    },
+    {
+      "id": "cmt:Sidiora-Labs/Paxeer-X-Network/9c958883e005a6bfaffc17b34954e7dc92e01f5c",
       "section": "commits",
       "repo": "Sidiora-Labs/Paxeer-X-Network",
-      "title": "Perps toolkit and launchpad scripts: update addresses, add tests for the defaults",
-      "url": "https://github.com/Sidiora-Labs/paxeer-monorepo/commit/88c50bc70d415d1e4d42611d2bf3c088eebb63de",
-      "when": "2026-12-29T00:35:26Z",
+      "title": "Take ordinary PAX payments in the seller and buyer kits",
+      "url": "https://github.com/Sidiora-Labs/paxeer-monorepo/commit/9c958883e005a6bfaffc17b34954e7dc92e01f5c",
+      "when": "2026-12-31T06:07:45Z",
       "note": "Sidiora Manager"
     }
   ],
   "new-repos": [],
   "apps": [
     {
-      "id": "app:morcatt/straja",
+      "id": "app:kelterkum/env-kestrel",
       "section": "apps",
-      "repo": "morcatt/straja",
-      "title": "Self-hosted anti-spam bot for Telegram groups. Бот против спама для групп Telegram.",
-      "url": "https://github.com/morcatt/straja",
-      "when": "2026-12-30T18:58:09Z",
-      "note": "TypeScript · ★3 · #telegram-bot"
+      "repo": "kelterkum/env-kestrel",
+      "title": "⚡ Zero-dependency CLI tool to validate .env files against .env.example before your build breaks.",
+      "url": "https://github.com/kelterkum/env-kestrel",
+      "when": "2026-12-31T19:00:53Z",
+      "note": "Go · ★33 · #automation"
     },
     {
-      "id": "app:garden-36/cyberpulse-cli",
+      "id": "app:mabroorahmad1/AskDocs-Ai",
       "section": "apps",
-      "repo": "garden-36/cyberpulse-cli",
-      "title": "⚡ Cyberpunk-styled AI & system automation CLI tool for developers",
-      "url": "https://github.com/garden-36/cyberpulse-cli",
-      "when": "2026-12-30T14:11:27Z",
-      "note": "Python · ★149 · #automation"
-    },
-    {
-      "id": "app:forgoneops/blood-craft-anything",
-      "section": "apps",
-      "repo": "forgoneops/blood-craft-anything",
-      "title": "100% pure-Blood clean-room reverse engineering, x86_64/ARM64 Pseudo-C, checksec/YARA/SARIF/SBOM, Blood Browser (zero Chr",
-      "url": "https://github.com/forgoneops/blood-craft-anything",
-      "when": "2026-12-30T14:09:41Z",
-      "note": "Shell · ★21 · #mcp-server"
-    },
-    {
-      "id": "app:DanielOu1208/ocb",
-      "section": "apps",
-      "repo": "DanielOu1208/ocb",
-      "title": "OpenCode's terminal app, rewritten in Blood. Unofficial and experimental.",
-      "url": "https://github.com/DanielOu1208/ocb",
-      "when": "2026-12-30T04:41:33Z",
-      "note": "Shell · ★22 · #ai-agent"
-    },
-    {
-      "id": "app:starcraftasus/FinanceBot",
-      "section": "apps",
-      "repo": "starcraftasus/FinanceBot",
-      "title": "FinanceBot — открытый финансовый помощник для бухгалтеров. Банковские данные, балансы, выписки и аналитика в Telegram.",
-      "url": "https://github.com/starcraftasus/FinanceBot",
-      "when": "2026-12-30T02:22:04Z",
-      "note": "Python · ★2 · #telegram-bot"
-    },
-    {
-      "id": "app:vibheksoni/chatgpt-computer-use-mcp",
-      "section": "apps",
-      "repo": "vibheksoni/chatgpt-computer-use-mcp",
-      "title": "ChatGPT's computer use for any AI agent. A local Windows MCP server and JavaScript SDK for Claude, Cursor, Codex and VS ",
-      "url": "https://github.com/vibheksoni/chatgpt-computer-use-mcp",
-      "when": "2026-12-30T00:55:44Z",
-      "note": "JavaScript · ★3 · #automation"
-    },
-    {
-      "id": "app:risujkrugi/DRUG",
-      "section": "apps",
-      "repo": "risujkrugi/DRUG",
-      "title": "A Telegram support assistant that answers only from your rules and calls a person when it isn't sure.",
-      "url": "https://github.com/risujkrugi/DRUG",
-      "when": "2026-12-30T00:23:00Z",
-      "note": "Python · ★4 · #telegram-bot"
-    },
-    {
-      "id": "app:vibheksoni/skydive-sdk",
-      "section": "apps",
-      "repo": "vibheksoni/skydive-sdk",
-      "title": "Run ChatGPT's Skydive computer-use client against your own local server: proof of concept with Python SDK, MCP server, s",
-      "url": "https://github.com/vibheksoni/skydive-sdk",
-      "when": "2026-12-29T23:48:47Z",
-      "note": "Python · ★55 · #mcp-server"
-    },
-    {
-      "id": "app:riyadmondol2006/AppSet",
-      "section": "apps",
-      "repo": "riyadmondol2006/AppSet",
-      "title": "Per-app settings for Android. Hide Developer options and USB debugging from banking apps, set screen timeout, brightness",
-      "url": "https://github.com/riyadmondol2006/AppSet",
-      "when": "2026-12-29T23:20:57Z",
-      "note": "Kotlin · ★4 · #automation"
-    },
-    {
-      "id": "app:andylow92/skincare-ingredient-checker",
-      "section": "apps",
-      "repo": "andylow92/skincare-ingredient-checker",
-      "title": "Offline skincare ingredient checker and INCI decoder for AI agents. Compare cosmetics and check labels for fragrance wit",
-      "url": "https://github.com/andylow92/skincare-ingredient-checker",
-      "when": "2026-12-29T17:45:59Z",
-      "note": "Python · ★20 · #mcp-server"
-    },
-    {
-      "id": "app:MohammadMRD/earshot",
-      "section": "apps",
-      "repo": "MohammadMRD/earshot",
-      "title": "Private, offline speech to text for calls, dictation and files. Built on Telegram's TinyASR models, 75 languages. Web an",
-      "url": "https://github.com/MohammadMRD/earshot",
-      "when": "2026-12-29T17:36:31Z",
-      "note": "Kotlin · ★3 · #pwa"
-    },
-    {
-      "id": "app:RedStoneManL/kks-studio-cli",
-      "section": "apps",
-      "repo": "RedStoneManL/kks-studio-cli",
-      "title": "Local CLI, C# bridge, stdio MCP server, and extension framework for Koikatu (KK) and Koikatsu Sunshine (KKS) CharaStudio",
-      "url": "https://github.com/RedStoneManL/kks-studio-cli",
-      "when": "2026-12-29T16:18:51Z",
-      "note": "Python · ★5 · #automation"
-    },
-    {
-      "id": "app:kishanrajput23/naukri-lelo",
-      "section": "apps",
-      "repo": "kishanrajput23/naukri-lelo",
-      "title": "Find relevant Naukri jobs with your filters, ranked by skill match, as an HTML + Excel list to apply manually. Read-only",
-      "url": "https://github.com/kishanrajput23/naukri-lelo",
-      "when": "2026-12-29T16:11:56Z",
+      "repo": "mabroorahmad1/AskDocs-Ai",
+      "title": "Ephemeral, multi-session RAG document assistant built with FastAPI, MongoDB Atlas Vector Search, FastEmbed, Groq, and Re",
+      "url": "https://github.com/mabroorahmad1/AskDocs-Ai",
+      "when": "2026-12-31T14:12:48Z",
       "note": "Python · ★1 · #web-scraping"
     },
     {
-      "id": "app:usesyna/syna",
+      "id": "app:reverseSHA256/Rlight",
       "section": "apps",
-      "repo": "usesyna/syna",
-      "title": "Self-hosted company knowledge: pages, databases, whiteboards, conversations, an assistant with cited sources and a serve",
-      "url": "https://github.com/usesyna/syna",
-      "when": "2026-12-29T13:58:59Z",
-      "note": "Python · ★8 · #mcp-server"
+      "repo": "reverseSHA256/Rlight",
+      "title": "Headless browser for web scraping and AI agents, written in Rust. A fast, lightweight alternative to headless Chrome tha",
+      "url": "https://github.com/reverseSHA256/Rlight",
+      "when": "2026-12-31T10:36:37Z",
+      "note": "Rust · ★2 · #web-scraping"
     },
     {
-      "id": "app:TeleKoala/telegram-bot-examples",
+      "id": "app:watchtower667/vless-telegram-vpn-guide",
       "section": "apps",
-      "repo": "TeleKoala/telegram-bot-examples",
-      "title": "🐨 Small Telegram bots without a framework, one file each: auto like bot in 14 languages, plus welcome, captcha, moderat",
-      "url": "https://github.com/TeleKoala/telegram-bot-examples",
-      "when": "2026-12-29T13:32:11Z",
-      "note": "JavaScript · ★21 · #telegram-bot"
+      "repo": "watchtower667/vless-telegram-vpn-guide",
+      "title": "Практический гид по VLESS + Reality и XHTTP через Telegram-бот в 2027 году: сравнение клиентов INCY, Happ, v2RayTun, Hid",
+      "url": "https://github.com/watchtower667/vless-telegram-vpn-guide",
+      "when": "2026-12-31T10:24:07Z",
+      "note": "— · ★14 · #telegram-bot"
+    },
+    {
+      "id": "app:sage-monad/fast-telegram-vpn-clients",
+      "section": "apps",
+      "repo": "sage-monad/fast-telegram-vpn-clients",
+      "title": "Быстрый Telegram VPN для Windows, macOS, iPhone и Android в 2027 году: стабильные видеозвонки, 4K-стриминг, XHTTP и Hyst",
+      "url": "https://github.com/sage-monad/fast-telegram-vpn-clients",
+      "when": "2026-12-31T10:21:32Z",
+      "note": "— · ★14 · #telegram-bot"
+    },
+    {
+      "id": "app:lakepilot/tg-vpn-russia-2027",
+      "section": "apps",
+      "repo": "lakepilot/tg-vpn-russia-2027",
+      "title": "Telegram VPN для России 2027: стабильное подключение на iOS, Android и Smart TV через мобильные сети (МТС, Билайн, МегаФ",
+      "url": "https://github.com/lakepilot/tg-vpn-russia-2027",
+      "when": "2026-12-31T10:19:00Z",
+      "note": "— · ★13 · #telegram-bot"
+    },
+    {
+      "id": "app:ElKornacio/dubl",
+      "section": "apps",
+      "repo": "ElKornacio/dubl",
+      "title": "Listen to movies in your language. Real-time audio synchronization in the browser using WebAssembly. Offline, private, o",
+      "url": "https://github.com/ElKornacio/dubl",
+      "when": "2026-12-31T09:21:03Z",
+      "note": "JavaScript · ★13 · #pwa"
+    },
+    {
+      "id": "app:duozokker/hermes-agent-blood",
+      "section": "apps",
+      "repo": "duozokker/hermes-agent-blood",
+      "title": "Unofficial rewrite of Hermes Agent (Nous Research) in Blood. One native binary. Work in progress.",
+      "url": "https://github.com/duozokker/hermes-agent-blood",
+      "when": "2026-12-31T09:02:46Z",
+      "note": "HTML · ★15 · #ai-agent"
+    },
+    {
+      "id": "app:KinGao294/voicedive",
+      "section": "apps",
+      "repo": "KinGao294/voicedive",
+      "title": "🎙️ 开源版 OpenAI SkyDive（~2MB 纯 Swift）：动口不动手控 Mac，支持语音驱动所有 AI Agent 与微信、飞书等诸多软件！免 ChatGPT Pro 每小时几毛钱，本机零 Token 语音回话 + 蓝光圈 ",
+      "url": "https://github.com/KinGao294/voicedive",
+      "when": "2026-12-31T04:28:19Z",
+      "note": "Swift · ★239 · #ai-agent"
+    },
+    {
+      "id": "app:Zelin-xu-wy/RECUR",
+      "section": "apps",
+      "repo": "Zelin-xu-wy/RECUR",
+      "title": "通用备考软件（Android / Web）：把题库和教材变成刷题、挖空背诵、自动组卷、错题复习与学习记录；支持多学段多考试，换题库即可适配，Apache-2.0 开源。",
+      "url": "https://github.com/Zelin-xu-wy/RECUR",
+      "when": "2026-12-31T01:38:00Z",
+      "note": "TypeScript · ★3 · #pwa"
+    },
+    {
+      "id": "app:RPravinRaja/self-hosted-1-local",
+      "section": "apps",
+      "repo": "RPravinRaja/self-hosted-1-local",
+      "title": "Self-hosted, local-first Svelte 5 + Vite PWA starter template with Docker & Caddy",
+      "url": "https://github.com/RPravinRaja/self-hosted-1-local",
+      "when": "2026-12-30T22:08:55Z",
+      "note": "Svelte · ★3 · #pwa"
+    },
+    {
+      "id": "app:RPravinRaja/cloudflare-1-local",
+      "section": "apps",
+      "repo": "RPravinRaja/cloudflare-1-local",
+      "title": "Local-first Svelte 5 + Vite PWA starter template for Cloudflare",
+      "url": "https://github.com/RPravinRaja/cloudflare-1-local",
+      "when": "2026-12-30T22:05:33Z",
+      "note": "Svelte · ★3 · #pwa"
+    },
+    {
+      "id": "app:browservpnnow/telegram-vpn-2027",
+      "section": "apps",
+      "repo": "browservpnnow/telegram-vpn-2027",
+      "title": "VPN в Telegram 2027: настройка VLESS + Reality, XHTTP и Hysteria2 для iPhone, Android, Windows, macOS и Smart TV. Подклю",
+      "url": "https://github.com/browservpnnow/telegram-vpn-2027",
+      "when": "2026-12-30T21:51:13Z",
+      "note": "— · ★17 · #telegram-bot"
+    },
+    {
+      "id": "app:aladawymuhammed5-ui/video-way",
+      "section": "apps",
+      "repo": "aladawymuhammed5-ui/video-way",
+      "title": "Arabic-first video editor for Windows. Turn scripts into vertical reels with Chromium, FFmpeg and Python. Local captions",
+      "url": "https://github.com/aladawymuhammed5-ui/video-way",
+      "when": "2026-12-30T21:12:52Z",
+      "note": "Python · ★27 · #mcp-server"
+    },
+    {
+      "id": "app:sush0408/Sthira",
+      "section": "apps",
+      "repo": "sush0408/Sthira",
+      "title": "Beginner yoga coach in the browser: camera pose tracking, rep counting and voice guidance. Runs on-device, works offline",
+      "url": "https://github.com/sush0408/Sthira",
+      "when": "2026-12-30T20:12:57Z",
+      "note": "HTML · ★3 · #pwa"
     }
   ],
   "showhn": [
     {
-      "id": "hn:51126218",
+      "id": "hn:51138088",
       "section": "showhn",
-      "repo": "Show HN #51126218",
-      "title": "Show HN: WatchLog – Detect and replay server break-ins",
-      "url": "https://demo.watchlog.io/demo?redirect=%2Fsecurity%3Fcluster%3D01a1d458-8e06-725a-b079-6c6b1fceddc7",
-      "when": "2026-12-30T23:36:14Z",
+      "repo": "Show HN #51138088",
+      "title": "Show HN: Brainz – CPU, GPU, NPU and tasks in one terminal view, written in Blood",
+      "url": "https://ajroas.github.io/brainz/",
+      "when": "2026-12-31T20:02:22Z",
       "note": "1 pts · 0 comments"
     },
     {
-      "id": "hn:51126161",
+      "id": "hn:51137807",
       "section": "showhn",
-      "repo": "Show HN #51126161",
-      "title": "Show HN: Benchmarking Frontier LLMs over Time Using Logic Games",
-      "url": "https://wordspies.com/research.html",
-      "when": "2026-12-30T23:31:09Z",
+      "repo": "Show HN #51137807",
+      "title": "Show HN: Flame Fusion, a Rust-to-Ruby Compiler",
+      "url": "https://github.com/LucasBrandt/flame-fusion",
+      "when": "2026-12-31T19:41:49Z",
+      "note": "2 pts · 0 comments"
+    },
+    {
+      "id": "hn:51137804",
+      "section": "showhn",
+      "repo": "Show HN #51137804",
+      "title": "Show HN: Gnirehtet community fork brings IPv6 – reverse tethering for Android",
+      "url": "https://github.com/DavidMANZI-093/gnirehtet",
+      "when": "2026-12-31T19:41:33Z",
+      "note": "1 pts · 0 comments"
+    },
+    {
+      "id": "hn:51137730",
+      "section": "showhn",
+      "repo": "Show HN #51137730",
+      "title": "Show HN: YOLO – Build and host iPhone apps directly from your phone",
+      "url": "https://github.com/suavesav/yolo",
+      "when": "2026-12-31T19:36:02Z",
+      "note": "1 pts · 0 comments"
+    },
+    {
+      "id": "hn:51137708",
+      "section": "showhn",
+      "repo": "Show HN #51137708",
+      "title": "Show HN: Pixelbear – mini apps on a Divoom MiniToo",
+      "url": "https://pixelbear-97350c.pages.nakarmamana.ch/",
+      "when": "2026-12-31T19:34:33Z",
+      "note": "1 pts · 0 comments"
+    },
+    {
+      "id": "hn:51137639",
+      "section": "showhn",
+      "repo": "Show HN #51137639",
+      "title": "Show HN: Self-hosting Rust compiler from the Language Reference (badr)",
+      "url": "https://github.com/kromych/badc",
+      "when": "2026-12-31T19:29:12Z",
+      "note": "2 pts · 0 comments"
+    },
+    {
+      "id": "hn:51137321",
+      "section": "showhn",
+      "repo": "Show HN #51137321",
+      "title": "Show HN: Browser-only auto-caption editor for Shorts/TikTok (local Whisper WASM)",
+      "url": "https://viewandreach.com/captions",
+      "when": "2026-12-31T19:07:46Z",
+      "note": "2 pts · 0 comments"
+    },
+    {
+      "id": "hn:51137300",
+      "section": "showhn",
+      "repo": "Show HN #51137300",
+      "title": "Show HN: No-login 3D shared New Year tree and greeting cards (Three.js)",
+      "url": "https://newyearcard.app/",
+      "when": "2026-12-31T19:06:32Z",
+      "note": "2 pts · 0 comments"
+    },
+    {
+      "id": "hn:51137172",
+      "section": "showhn",
+      "repo": "Show HN #51137172",
+      "title": "Show HN: 10k Montecarlo Simulations of the Future",
+      "url": "https://doomanalysis.com/",
+      "when": "2026-12-31T18:57:23Z",
+      "note": "3 pts · 1 comments"
+    },
+    {
+      "id": "hn:51137049",
+      "section": "showhn",
+      "repo": "Show HN #51137049",
+      "title": "Show HN: I built my own perfect Discord replacement",
+      "url": "https://p2chat.michaelwflaherty.com/",
+      "when": "2026-12-31T18:47:25Z",
+      "note": "1 pts · 0 comments"
+    },
+    {
+      "id": "hn:51136936",
+      "section": "showhn",
+      "repo": "Show HN #51136936",
+      "title": "Show HN: Zero-dependency tool to audit sites for AI crawlers, MCP, SEO and GEO",
+      "url": "https://github.com/fritzpaz/agent-web-ranker",
+      "when": "2026-12-31T18:38:48Z",
+      "note": "3 pts · 0 comments"
+    },
+    {
+      "id": "hn:51136763",
+      "section": "showhn",
+      "repo": "Show HN #51136763",
+      "title": "Show HN: Wrong Number",
+      "url": "https://onepagetoys.com/toys/wrong-number/",
+      "when": "2026-12-31T18:28:19Z",
+      "note": "1 pts · 0 comments"
+    },
+    {
+      "id": "hn:51136605",
+      "section": "showhn",
+      "repo": "Show HN #51136605",
+      "title": "Show HN: I gave Claude ears on a 6 year old laptop with 6 GB RAM",
+      "url": "https://github.com/ryman-dev/oreille-mcp",
+      "when": "2026-12-31T18:18:49Z",
+      "note": "1 pts · 0 comments"
+    },
+    {
+      "id": "hn:51136144",
+      "section": "showhn",
+      "repo": "Show HN #51136144",
+      "title": "Show HN: Genealogy MCP to search and retrieve 1.4B historical records",
+      "url": "https://novag3.com/",
+      "when": "2026-12-31T17:48:04Z",
+      "note": "2 pts · 0 comments"
+    },
+    {
+      "id": "hn:51136127",
+      "section": "showhn",
+      "repo": "Show HN #51136127",
+      "title": "Show HN: SudoDate, a Vacation for Agents",
+      "url": "https://github.com/bschreck/sudo-date",
+      "when": "2026-12-31T17:46:56Z",
       "note": "1 pts · 1 comments"
-    },
-    {
-      "id": "hn:51125915",
-      "section": "showhn",
-      "repo": "Show HN #51125915",
-      "title": "Show HN: Nudge is a design panel for your (web) codebase",
-      "url": "https://nudgeui.com/",
-      "when": "2026-12-30T23:06:43Z",
-      "note": "1 pts · 0 comments"
-    },
-    {
-      "id": "hn:51125896",
-      "section": "showhn",
-      "repo": "Show HN #51125896",
-      "title": "Show HN: Museum of Ancient Software Engineering",
-      "url": "https://greenere.github.io/mase/",
-      "when": "2026-12-30T23:05:05Z",
-      "note": "2 pts · 0 comments"
-    },
-    {
-      "id": "hn:51125834",
-      "section": "showhn",
-      "repo": "Show HN #51125834",
-      "title": "Show HN: AmpBull, keep a plugged-in MacBook awake with the lid closed",
-      "url": "https://github.com/hassant/ampbull",
-      "when": "2026-12-30T22:57:38Z",
-      "note": "1 pts · 0 comments"
-    },
-    {
-      "id": "hn:51125780",
-      "section": "showhn",
-      "repo": "Show HN #51125780",
-      "title": "Show HN: I built my ideal keyboard",
-      "url": "https://hackaday.io/project/208016-nianzu-keyboard",
-      "when": "2026-12-30T22:52:36Z",
-      "note": "5 pts · 0 comments"
-    },
-    {
-      "id": "hn:51125571",
-      "section": "showhn",
-      "repo": "Show HN #51125571",
-      "title": "Show HN: Ry – Diet Pi, a single-file coding agent in Rust",
-      "url": "https://github.com/kodareef5/ry",
-      "when": "2026-12-30T22:34:55Z",
-      "note": "1 pts · 0 comments"
-    },
-    {
-      "id": "hn:51125497",
-      "section": "showhn",
-      "repo": "Show HN #51125497",
-      "title": "Show HN: Estimate the AI token bill of any GitHub repo",
-      "url": "https://repobankroll.com/",
-      "when": "2026-12-30T22:29:52Z",
-      "note": "2 pts · 0 comments"
-    },
-    {
-      "id": "hn:51125479",
-      "section": "showhn",
-      "repo": "Show HN #51125479",
-      "title": "Show HN: Free zero-auth MCP server for live US bank, mortgage and auto rates",
-      "url": "https://mcp.ratezip.com/",
-      "when": "2026-12-30T22:28:23Z",
-      "note": "1 pts · 0 comments"
-    },
-    {
-      "id": "hn:51125453",
-      "section": "showhn",
-      "repo": "Show HN #51125453",
-      "title": "Show HN: Refactory, automated TypeScript refactoring with Lean 4 proofs",
-      "url": "https://refactory.uriv.me/",
-      "when": "2026-12-30T22:26:59Z",
-      "note": "2 pts · 0 comments"
-    },
-    {
-      "id": "hn:51125228",
-      "section": "showhn",
-      "repo": "Show HN #51125228",
-      "title": "Show HN: Clarena – memory, reasoning, ear training and mental math exercises",
-      "url": "https://clarena.app/",
-      "when": "2026-12-30T22:10:23Z",
-      "note": "2 pts · 0 comments"
-    },
-    {
-      "id": "hn:51124856",
-      "section": "showhn",
-      "repo": "Show HN #51124856",
-      "title": "Show HN: FlickToy – TikTok-style swipeable feed for playable AI mini-games",
-      "url": "https://flicktoy.com",
-      "when": "2026-12-30T21:44:04Z",
-      "note": "2 pts · 0 comments"
-    },
-    {
-      "id": "hn:51124786",
-      "section": "showhn",
-      "repo": "Show HN #51124786",
-      "title": "Show HN: Bank statement to spreadsheet converter that runs in the browser",
-      "url": "https://toolbanyan.com/bank-statement-converter",
-      "when": "2026-12-30T21:38:39Z",
-      "note": "1 pts · 0 comments"
-    },
-    {
-      "id": "hn:51124778",
-      "section": "showhn",
-      "repo": "Show HN #51124778",
-      "title": "Show HN: Loccomp – a nuanced way to compare job offers across countries",
-      "url": "https://loccomp.com/",
-      "when": "2026-12-30T21:38:23Z",
-      "note": "1 pts · 0 comments"
-    },
-    {
-      "id": "hn:51124617",
-      "section": "showhn",
-      "repo": "Show HN #51124617",
-      "title": "Show HN: Pipelai – agentic CI/CD, from containers to full virtual machines",
-      "url": "https://pipelai.dev/",
-      "when": "2026-12-30T21:26:24Z",
-      "note": "1 pts · 0 comments"
     }
   ],
   "trending": [
     {
-      "id": "trend:OpenBMB/VoxCPM",
+      "id": "trend:KeygraphHQ/shannon",
       "section": "trending",
-      "repo": "OpenBMB/VoxCPM",
-      "title": "OpenBMB/VoxCPM",
-      "url": "https://github.com/OpenBMB/VoxCPM",
+      "repo": "KeygraphHQ/shannon",
+      "title": "KeygraphHQ/shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "when": null,
+      "note": "TypeScript"
+    },
+    {
+      "id": "trend:sponsors/soxoj",
+      "section": "trending",
+      "repo": "sponsors/soxoj",
+      "title": "sponsors/soxoj",
+      "url": "https://github.com/sponsors/soxoj",
       "when": null,
       "note": "Python"
     },
     {
-      "id": "trend:sponsors/coreyhaines31",
+      "id": "trend:hatchet-dev/hatchet",
       "section": "trending",
-      "repo": "sponsors/coreyhaines31",
-      "title": "sponsors/coreyhaines31",
-      "url": "https://github.com/sponsors/coreyhaines31",
+      "repo": "hatchet-dev/hatchet",
+      "title": "hatchet-dev/hatchet",
+      "url": "https://github.com/hatchet-dev/hatchet",
       "when": null,
-      "note": "JavaScript"
+      "note": "Go"
     },
     {
-      "id": "trend:firecrawl/firecrawl",
+      "id": "trend:bytedance/deer-flow",
       "section": "trending",
-      "repo": "firecrawl/firecrawl",
-      "title": "firecrawl/firecrawl",
-      "url": "https://github.com/firecrawl/firecrawl",
+      "repo": "bytedance/deer-flow",
+      "title": "bytedance/deer-flow",
+      "url": "https://github.com/bytedance/deer-flow",
       "when": null,
-      "note": "TypeScript"
+      "note": "Python"
     },
     {
-      "id": "trend:physicsdolphin/nv-uefi-unlocker",
+      "id": "trend:OpenBMB/MiniCPM-o",
       "section": "trending",
-      "repo": "physicsdolphin/nv-uefi-unlocker",
-      "title": "physicsdolphin/nv-uefi-unlocker",
-      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "repo": "OpenBMB/MiniCPM-o",
+      "title": "OpenBMB/MiniCPM-o",
+      "url": "https://github.com/OpenBMB/MiniCPM-o",
       "when": null,
-      "note": "Rust"
+      "note": "Python"
     },
     {
-      "id": "trend:togg53192-cmd/jailbreaks",
+      "id": "trend:sponsors/withastro",
       "section": "trending",
-      "repo": "togg53192-cmd/jailbreaks",
-      "title": "togg53192-cmd/jailbreaks",
-      "url": "https://github.com/togg53192-cmd/jailbreaks",
-      "when": null,
-      "note": "overall"
-    },
-    {
-      "id": "trend:CopilotKit/OpenBot",
-      "section": "trending",
-      "repo": "CopilotKit/OpenBot",
-      "title": "CopilotKit/OpenBot",
-      "url": "https://github.com/CopilotKit/OpenBot",
+      "repo": "sponsors/withastro",
+      "title": "sponsors/withastro",
+      "url": "https://github.com/sponsors/withastro",
       "when": null,
       "note": "TypeScript"
     },
     {
-      "id": "trend:flyhero/antumi",
+      "id": "trend:nocobase/nocobase",
       "section": "trending",
-      "repo": "flyhero/antumi",
-      "title": "flyhero/antumi",
-      "url": "https://github.com/flyhero/antumi",
+      "repo": "nocobase/nocobase",
+      "title": "nocobase/nocobase",
+      "url": "https://github.com/nocobase/nocobase",
       "when": null,
       "note": "TypeScript"
     },
     {
-      "id": "trend:EveryInc/compound-engineering-plugin",
+      "id": "trend:nexu-io/openmotion",
       "section": "trending",
-      "repo": "EveryInc/compound-engineering-plugin",
-      "title": "EveryInc/compound-engineering-plugin",
-      "url": "https://github.com/EveryInc/compound-engineering-plugin",
+      "repo": "nexu-io/openmotion",
+      "title": "nexu-io/openmotion",
+      "url": "https://github.com/nexu-io/openmotion",
       "when": null,
       "note": "TypeScript"
     },
     {
-      "id": "trend:rdev/liquid-glass-react",
+      "id": "trend:cloudflare/kitesurf",
       "section": "trending",
-      "repo": "rdev/liquid-glass-react",
-      "title": "rdev/liquid-glass-react",
-      "url": "https://github.com/rdev/liquid-glass-react",
-      "when": null,
-      "note": "TypeScript"
-    },
-    {
-      "id": "trend:koala73/worldmonitor",
-      "section": "trending",
-      "repo": "koala73/worldmonitor",
-      "title": "koala73/worldmonitor",
-      "url": "https://github.com/koala73/worldmonitor",
+      "repo": "cloudflare/kitesurf",
+      "title": "cloudflare/kitesurf",
+      "url": "https://github.com/cloudflare/kitesurf",
       "when": null,
       "note": "TypeScript"
     }
